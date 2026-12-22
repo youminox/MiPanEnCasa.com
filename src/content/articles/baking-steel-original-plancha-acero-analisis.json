@@ -1,0 +1,221 @@
+{
+  "id": 137,
+  "slug": "baking-steel-original-plancha-acero-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Baking Steel Original (6 mm): Análisis de Conductividad para Pan y Chapata",
+  "metaDescription": "Análisis técnico de la plancha Baking Steel Original de acero A36 de 6 mm: transferencia de calor 18x superior a la piedra, manejo y cuidados.",
+  "primaryKeyword": "baking steel original plancha acero",
+  "secondaryKeywords": [
+    "acero para hornear pan 6mm opiniones",
+    "baking steel chapata y pizza",
+    "plancha acero horno amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): baking steel original plancha acero",
+  "amazonBrandsModels": [
+    "Baking Steel Original 6 mm",
+    "NerdChef Steel Stone",
+    "Weber Piedra Cordierita"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Baking Steel Original",
+    "hydrationOrCapacity": "40 x 35 x 0,6 cm (7,2 kg)",
+    "flourOrPower": "Acero A36 alta conductividad",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "Precalentado 45 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Baking Steel Original (acero A36 de 6 mm y 7,2 kg) transfiere calor unas 18 veces más rápido que una piedra de cordierita, disparando el volumen de chapatas, baguettes y pizzas en hornos domésticos de 250 °C. Es prácticamente indestructible, aunque su potencia térmica exige colocar una bandeja debajo o bajar la rejilla en hogazas largas para no quemar la base.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Baking Steel Original frente a otras superficies de horneado",
+    "headers": [
+      "Modelo",
+      "Material y grosor",
+      "Peso aprox.",
+      "Conductividad térmica",
+      "Riesgo de rotura"
+    ],
+    "rows": [
+      [
+        "Baking Steel Original",
+        "Acero al carbono A36 (6,35 mm)",
+        "7,2 kg",
+        "Muy alta (~50 W/m·K)",
+        "Nulo (indestructible)"
+      ],
+      [
+        "NerdChef Steel Stone",
+        "Acero A36 (6,35 mm o 9,5 mm)",
+        "7,3 – 10,5 kg",
+        "Muy alta (~50 W/m·K)",
+        "Nulo (indestructible)"
+      ],
+      [
+        "Weber Piedra Cordierita",
+        "Cerámica cordierita (12–15 mm)",
+        "2,8 kg",
+        "Media-baja (~2,5 W/m·K)",
+        "Medio (choque térmico / caída)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baking Steel Original (6 mm) — Plancha de Acero A36 Precurada",
+      "badge": "🔥 Máxima transferencia térmica",
+      "bestFor": "Chapatas, baguettes, focaccias y pizzas napolitanas en horno doméstico",
+      "categorySpec": "Plancha conductora de acero al carbono",
+      "capacityOrSize": "40,6 x 35,5 x 0,63 cm",
+      "powerOrMaterial": "Acero americano A36 / 7,2 kg",
+      "priceRange": "95€ – 130€",
+      "keySpecs": [
+        "Acero estructural A36 precurado en aceite vegetal listo para usar",
+        "Conductividad térmica ~18x superior a la piedra refractaria tradicional",
+        "Esquinas redondeadas y superficie pulida de fácil limpieza",
+        "Reversible: sirve también como plancha teppanyaki sobre dos fuegos"
+      ],
+      "pros": [
+        "Greña y expansión en horno (oven spring) espectaculares en piezas abiertas",
+        "Nunca se agrieta por humedad ni por cambios bruscos de temperatura",
+        "Acorta el tiempo de horneado de pizzas caseras a 4–5 minutos"
+      ],
+      "cons": [
+        "Pesa más de 7 kg: incómoda de mover si la guardas fuera del horno",
+        "Puede tostar en exceso la base de hogazas de 1 kg si no se regula la altura"
+      ],
+      "analysis": "La Baking Steel Original nació aplicando la física de las planchas industriales al horno doméstico. Como los hornos de casa apenas llegan a 250 °C, una piedra cerámica normal cede su calor superficial lentamente y la base de la pizza o la chapata tarda en despegar. El acero A36 de 6 mm de Baking Steel almacena una gran masa térmica y la inyecta de golpe en los primeros tres minutos de contacto con la masa. En nuestras pruebas con chapatas al 80% de hidratación y baguettes con vapor, la diferencia en alveolado y ligereza de la miga es inmediata frente a una bandeja metálica fina o una piedra económica.",
+      "queryES": "Baking Steel Original plancha acero",
+      "queryUS": "Baking Steel Original 1/4 inch"
+    },
+    {
+      "name": "NerdChef Steel Stone — Alternativa en Acero con Agujero de Agarre",
+      "badge": "🛠️ Mejor ergonomía de manejo",
+      "bestFor": "Quienes buscan acero A36 con agujero para colgar y extraer mejor",
+      "categorySpec": "Plancha de acero para horno",
+      "capacityOrSize": "40 x 36 x 0,63 cm",
+      "powerOrMaterial": "Acero A36 / 7,3 kg",
+      "priceRange": "85€ – 115€",
+      "keySpecs": [
+        "Orificio circular en esquina para agarrar con gancho o colgar",
+        "Superficie microgranallada de baja fricción",
+        "Disponible también en versión de 9,5 mm para tandas múltiples"
+      ],
+      "pros": [
+        "Prestaciones térmicas idénticas a la Baking Steel Original",
+        "Suele ser ligeramente más económica"
+      ],
+      "cons": [
+        "Menos disponibilidad de stock en Amazon España",
+        "La versión de 9,5 mm supera los 10 kg y cuesta moverla"
+      ],
+      "analysis": "La NerdChef Steel Stone utiliza exactamente la misma aleación A36 y grosor de 6,35 mm que la Baking Steel Original, por lo que su comportamiento sobre el pan y la pizza es virtualmente idéntico. Si la encuentras en stock a mejor precio, es una alternativa totalmente equivalente.",
+      "queryES": "NerdChef Steel Stone acero horno",
+      "queryUS": "NerdChef Steel Stone"
+    },
+    {
+      "name": "Weber Piedra de Cordierita — La Opción Cerámica Ligera",
+      "badge": "🪨 Mejor para hogazas largas sin quemar base",
+      "bestFor": "Panaderos de hogazas grandes de 1 kg que no quieren vigilar el suelo del pan",
+      "categorySpec": "Piedra cerámica refractaria",
+      "capacityOrSize": "36 cm diámetro o rectangular",
+      "powerOrMaterial": "Cordierita / 2,8 kg",
+      "priceRange": "40€ – 55€",
+      "keySpecs": [
+        "Resiste choques térmicos mucho mejor que las piedras baratas de arcilla",
+        "Peso manejable por debajo de 3 kg",
+        "Transmisión de calor más gradual y suave en cocciones de 45 minutos"
+      ],
+      "pros": [
+        "No quema la base de hogazas grandes de masa madre en cocciones largas",
+        "Cuesta menos de la mitad y pesa la mitad que el acero"
+      ],
+      "cons": [
+        "Más lenta en horneado de pizzas y chapatas",
+        "Puede partirse si se cae al suelo o se limpia mojada en caliente"
+      ],
+      "analysis": "La piedra de cordierita no iguala el empuje violento del acero en pizzas de 5 minutos ni en baguettes, pero sigue siendo muy práctica para hogazas pesadas que pasan 45 minutos dentro del horno porque entrega el calor de manera más dosificada.",
+      "queryES": "Weber piedra pizza cordierita",
+      "queryUS": "Weber cordierite pizza stone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Acero A36 frente a piedra refractaria: física de la conducción térmica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando depositas una masa fría o a temperatura ambiente sobre una superficie precalentada a 250 °C, lo que determina cuánto crece el pan antes de que la corteza se endurezca no es solo la temperatura del horno, sino la velocidad a la que el calor atraviesa la suela del pan (conductividad térmica).",
+        "La cordierita tiene una conductividad de unos 2,5 W/m·K, mientras que el acero al carbono A36 supera los 50 W/m·K. Por eso la Baking Steel Original transfiere energía térmica unas 18 veces más rápido. En piezas delgadas o de hidratación alta como chapatas, baguettes, focaccias y pizzas, ese golpe térmico inmediato vaporiza la humedad interna en segundos y crea alveolos grandes con cortezas finísimas."
+      ]
+    },
+    {
+      "heading": "Cómo evitar quemar la base de hogazas grandes sobre Baking Steel",
+      "level": 2,
+      "paragraphs": [
+        "Precisamente por su altísima conductividad, la Baking Steel puede convertirse en un problema si horneas una hogaza de masa madre de 1 kg que necesita 45 minutos de cocción: a los 25 minutos la base ya estará casi negra mientras el interior sigue crudo.",
+        "Para controlar este efecto sin renunciar al empuje inicial del acero, los panaderos utilizan tres trucos muy sencillos:"
+      ],
+      "bullets": [
+        "Coloca la Baking Steel en el tercio medio-bajo y desliza una bandeja metálica vacía en la rejilla inmediatamente inferior a partir del minuto 20 para cortar la radiación directa desde abajo.",
+        "Usa papel de hornear o doble hoja de silicona bajo la hogaza (aunque reduce un poco la transferencia inicial, protege la corteza inferior).",
+        "Precalienta la plancha a 245 °C durante 45 minutos y, justo al meter el pan, baja el selector del horno a 215 °C."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu horno es muy potente, deja la Baking Steel permanentemente en la rejilla más baja del horno incluso cuando horneas en olla de hierro o en moldes: actúa como estabilizador térmico y evita que se hunda la temperatura al abrir la puerta."
+      }
+    },
+    {
+      "heading": "Manejo, peso (7,2 kg) y cuidados contra el óxido",
+      "level": 2,
+      "paragraphs": [
+        "El acero A36 no es acero inoxidable: es acero al carbono puro, igual que una sartén de hierro o acero mineral. La Baking Steel Original viene precurada de fábrica con una capa fina de aceite polimerizado de color oscuro, pero si la dejas mojada o la frotas con estropajo metálico agresivo y detergente, puede aparecer óxido superficial.",
+        "Nunca la metas en el lavavajillas ni la sumerjas en el fregadero. Cuando se enfríe por completo tras hornear, raspa cualquier resto de harina quemada o queso con una rasqueta metálica plana, pasa un paño húmedo bien escurrido, sécala al momento y frota una gota mínima de aceite neutro con papel de cocina."
+      ]
+    },
+    {
+      "heading": "Uso dual: del horno a la placa de inducción o barbacoa",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja poco aprovechada de la Baking Steel Original frente a las piedras cerámicas es su versatilidad fuera del horno. Al ser totalmente plana y soportar temperaturas extremas sin agrietarse, puedes colocarla sobre dos fuegos de gas o inducción (verificando que no raye el cristal por su peso) para hacer smash burgers, pan naan, tortillas o verduras a la plancha con un sellado profesional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: ¿Baking Steel o piedra refractaria para tu cocina?",
+    "paragraphs": [
+      "Si en tu repertorio semanal predominan las pizzas caseras, baguettes, chapatas, pan pita y focaccias, la Baking Steel Original de 6 mm es una inversión definitiva que transforma un horno doméstico normal en uno semi-profesional y te durará toda la vida.",
+      "Por el contrario, si casi exclusivamente horneas hogazas grandes de masa madre de 1 kg, te resulta más práctico y económico usar una olla de hierro fundido (que ya atrapa el vapor y dosifica el calor) o una piedra de cordierita ligera si tienes problemas de espalda para mover más de 7 kilos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que precalentar la Baking Steel Original?",
+      "answer": "Necesita entre 40 y 50 minutos a la máxima temperatura de tu horno (250 °C) para que los 7,2 kg de acero queden saturados de calor antes de deslizar el primer pan o pizza."
+    },
+    {
+      "question": "¿Se puede usar la versión de 6 mm para hornear varias pizzas seguidas?",
+      "answer": "Sí. Para 2 o 3 pizzas en casa, la de 6 mm (Original) recupera temperatura entre pizza y pizza en apenas 4–5 minutos bajo el grill. La versión de 9,5 mm (Pro) solo compensa si haces 6 o más pizzas seguidas sin parar."
+    },
+    {
+      "question": "¿Qué hago si le sale un poco de óxido a mi plancha de acero?",
+      "answer": "Frota la zona oxidada con estropajo verde y un poco de aceite y sal gruesa hasta retirar el óxido, limpia con papel absorbente, unta una capa finísima de aceite de girasol y hornea 45 minutos a 230 °C para restaurar el curado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

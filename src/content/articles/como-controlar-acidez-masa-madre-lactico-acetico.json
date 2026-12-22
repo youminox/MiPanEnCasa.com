@@ -1,0 +1,189 @@
+{
+  "id": 90,
+  "slug": "como-controlar-acidez-masa-madre-lactico-acetico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Cómo Controlar la Acidez del Pan de Masa Madre (Láctico vs Acético)",
+  "metaDescription": "Manipula hidratación, temperatura de refresco y edad del levain para pasar de un pan suavemente lácteo a un perfil intenso tipo San Francisco.",
+  "primaryKeyword": "controlar acidez masa madre pan",
+  "secondaryKeywords": [
+    "pan masa madre muy acido solucion",
+    "equilibrio acido lactico y acetico"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: controlar acidez masa madre pan",
+  "amazonBrandsModels": [
+    "Brod & Taylor Fermentadora Plegable FP-205",
+    "ThermoPro TP19H"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bioquímica de Fermentación",
+    "hydrationOrCapacity": "50 % - 125 % hidratación levain",
+    "flourOrPower": "Temp. clave 21 °C - 30 °C",
+    "skillLevel": "Intermedio a Avanzado",
+    "bakingTime": "Control en refrescos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1283,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar la acidez del pan de masa madre debes equilibrar las bacterias lácticas (que producen ácido láctico, suave y cremoso) frente a las acéticas (ácido acético, avinagrado y punzante). Si buscas un pan dulce y lácteo, trabaja con levain líquido (100-125 %), fermenta a 27-30 °C y úsalo joven antes de que colapse. Para un perfil intenso y ácido, usa masa madre sólida (50-65 %), fermenta en frío y alarga la maduración.",
+  "products": [
+    {
+      "name": "Brod & Taylor Fermentadora Plegable FP-205 — Control Térmico Exacto",
+      "badge": "🏆 Estabilidad de laboratorio",
+      "bestFor": "Fijar 28 °C para perfil láctico dulce o 21 °C para potenciar notas acéticas",
+      "categorySpec": "Cámara de fermentación plegable eléctrica",
+      "capacityOrSize": "Admite boles grandes, cubetas o 2 moldes de pan",
+      "powerOrMaterial": "200 W · Aluminio y policarbonato plegable",
+      "priceRange": "190 € - 240 €",
+      "keySpecs": [
+        "Rango térmico continuo de 21 °C a 49 °C",
+        "Bandeja inferior para mantener humedad relativa constante",
+        "Se pliega a menos de 7 cm de grosor para guardarla en un cajón"
+      ],
+      "pros": [
+        "Elimina por completo las variaciones estacionales entre verano e invierno",
+        "Permite repetir exactamente el mismo perfil aromático cada semana"
+      ],
+      "cons": [
+        "Precio elevado si solo horneas una vez al mes"
+      ],
+      "analysis": "La temperatura es el interruptor más rápido entre una hogaza láctica estilo francés y un pan muy ácido. Con la Brod & Taylor FP-205 puedes refrescar tu prefermento a 28-29 °C constantes durante cuatro horas: a esa temperatura las bacterias homofermentativas multiplican el ácido láctico y frenan el acético, logrando panes de corteza dorada y miga aromática sin acidez agresiva.",
+      "queryES": "Brod Taylor fermentadora plegable FP-205",
+      "queryUS": "Brod Taylor folding proofer FP-205"
+    },
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital Instantáneo de Sonda",
+      "badge": "🌡️ Lectura en 2 segundos",
+      "bestFor": "Medir la temperatura exacta del agua de refresco, del levain y del centro de la masa",
+      "categorySpec": "Termómetro de sonda impermeable",
+      "capacityOrSize": "Rango -50 °C a 300 °C (precisión ±0,5 °C)",
+      "powerOrMaterial": "Sonda de acero inoxidable y cuerpo IP65",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Pantalla retroiluminada giratoria automática",
+        "Imán trasero para tenerlo siempre a mano en la nevera o campana",
+        "Sirve tanto para temperatura de masa como para comprobar cocción a 96 °C"
+      ],
+      "pros": [
+        "Rápido, preciso y lavable bajo el grifo",
+        "Imprescindible para ajustar la temperatura deseada de la masa (TDM)"
+      ],
+      "cons": [
+        "Requiere pila AAA estándar cada cierto tiempo"
+      ],
+      "analysis": "No puedes controlar la producción de ácido láctico y acético a ojo. Pinchar tu masa madre o el agua de amasado con el ThermoPro TP19H te confirma en dos segundos si estás fermentando a 22 °C (donde manda el acético) o a 27 °C (donde domina el láctico).",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H meat thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ácido láctico vs. ácido acético: la química detrás del sabor",
+      "level": 2,
+      "paragraphs": [
+        "El sabor característico de un pan de masa madre nace de la convivencia simbiótica entre levaduras salvajes y bacterias ácido-lácticas (LAB). Mientras las levaduras producen principalmente dióxido de carbono y etanol para hacer subir la masa, las bacterias generan dos ácidos orgánicos principales: ácido láctico y ácido acético.",
+        "El ácido láctico aporta una acidez amable, redondeada, con notas a yogur fresco o mantequilla fermentada que casi no pican en el paladar. El ácido acético, en cambio, es el mismo compuesto presente en el vinagre: resulta volátil, punzante y mucho más agresivo en boca. La proporción normal en un buen pan equilibrado suele rondar entre 3:1 y 5:1 a favor del láctico, pero basta cambiar dos variables para inclinar la balanza hacia un extremo u otro."
+      ]
+    },
+    {
+      "heading": "Las 4 palancas reales para modular la acidez de tu pan",
+      "level": 2,
+      "paragraphs": [
+        "No existe una masa madre «buena» y otra «mala» por nacimiento; casi cualquier cultivo sano cambia su perfil ácido en apenas dos refrescos si ajustas las cuatro palancas que regulan el metabolismo bacteriano."
+      ],
+      "table": {
+        "caption": "Cómo ajustar cada variable según el perfil de sabor buscado",
+        "headers": [
+          "Variable de control",
+          "Para pan SUAVE y lácteo",
+          "Para pan ÁCIDO e intenso (San Francisco)"
+        ],
+        "rows": [
+          [
+            "Hidratación del levain",
+            "Líquida (100 % - 125 % agua)",
+            "Sólida / pasta madre (50 % - 65 % agua)"
+          ],
+          [
+            "Temperatura del refresco",
+            "Cálida (27 °C - 30 °C)",
+            "Fresca (18 °C - 22 °C)"
+          ],
+          [
+            "Momento de uso del levain",
+            "Joven (justo antes o en el pico)",
+            "Maduro (pasado el pico, empezando a bajar)"
+          ],
+          [
+            "Tipo de harina y retardo",
+            "Harina blanca + poco tiempo en nevera (8-10 h)",
+            "Integral / centeno + frío largo (18-36 h a 4 °C)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué un exceso de acidez destruye el gluten y deja la miga gomosa",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la acidez no es solo una cuestión de gusto gastronómico, sino de física estructural. Cuando el pH de la masa cae demasiado por debajo de 3,9-4,0 debido a una acumulación descontrolada de ácidos, las enzimas proteasas presentes en la harina se activan con fuerza y empiezan a cortar las cadenas de gluten.",
+        "El síntoma en el obrador es inconfundible: la masa que parecía firme tras el amasado se vuelve flácida, pegajosa, se desparrama al volcarla del banneton y no consigue greñar bien en el horno, dejando una miga húmeda y apretada con sabor avinagrado."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu masa madre huele fuerte a acetona o vinagre tras pasar días en la nevera, no la uses directa. Haz dos refrescos seguidos a 1:3:3 o 1:4:4 a 27 °C antes de amasar para limpiar el cultivo y devolverle vigor."
+      }
+    },
+    {
+      "heading": "Cómo corregir una masa madre demasiado ácida en 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cultivo lleva semanas refrescándose en proporciones pequeñas (por ejemplo 1:1:1) o guardado en frío con poca rotación, la población bacteriana supera ampliamente a las levaduras y el tarro se acidifica en exceso.",
+        "Para recuperar el equilibrio dulce y lácteo en un solo día, aplica un protocolo de limpieza por dilución:"
+      ],
+      "bullets": [
+        "Toma una cantidad mínima de tu cultivo ácido (por ejemplo, 10 gramos) y descarta o reserva el resto para tortitas.",
+        "Alimenta con una proporción alta de harina fresca y agua templada: 10 g de madre + 50 g de agua a 30 °C + 50 g de harina panadera blanca (1:5:5).",
+        "Deja fermentar en un lugar cálido (27-28 °C) hasta que triplique su volumen y muestre superficie abombada.",
+        "Repite un segundo refresco 1:3:3 justo antes de preparar el levain final de tu receta; notarás un aroma a fruta madura y yogur mucho más limpio."
+      ]
+    },
+    {
+      "heading": "El papel del retardo en frío y las harinas integrales",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fermentación final en nevera (entre 3 °C y 5 °C), las levaduras prácticamente detienen su actividad por debajo de los 4 °C, pero las bacterias acéticas siguen trabajando lentamente. Por eso una hogaza horneada tras 18 horas de frío tiene siempre un punto más ácido y complejo que la misma masa fermentada a temperatura ambiente durante tres horas.",
+        "Del mismo modo, el salvado y los minerales de las harinas integrales y de centeno actúan como tampón químico (buffer): permiten que las bacterias produzcan mucha más cantidad total de ácido antes de que el pH frene su metabolismo. Si quieres un pan integral que no resulte excesivamente ácido, reduce el porcentaje de levain en la receta al 12-15 % y utiliza un prefermento joven y líquido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pan de masa madre sale muy ácido si lo fermento poco tiempo?",
+      "answer": "Casi siempre ocurre porque la masa madre de partida ya estaba muy ácida (pasada de pico o con refrescos cortos en nevera) o porque usaste un porcentaje demasiado alto de levain (más del 25-30 % respecto a la harina)."
+    },
+    {
+      "question": "¿Añadir una pizca de azúcar quita la acidez del pan de masa madre?",
+      "answer": "No de forma real: las levaduras y bacterias consumen rápidamente ese azúcar añadido generando más CO2 y más ácido. La única forma fiable de reducir la acidez es usar un levain joven refrescado en caliente (27-29 °C) y con proporción alta de harina nueva."
+    },
+    {
+      "question": "¿Qué porcentaje de hidratación tiene la pasta madre italiana para panettone y por qué es dulce?",
+      "answer": "La pasta madre sólida se mantiene alrededor del 45-50 % de hidratación y se somete a baños tibios y refrescos seguidos a 28 °C. Aunque la baja hidratación suele asociarse a más acético, la temperatura cálida constante y los refrescos frecuentes al triple antes del pico mantienen un equilibrio láctico muy dulce."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

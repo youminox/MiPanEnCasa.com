@@ -1,0 +1,206 @@
+{
+  "id": 59,
+  "slug": "receta-pan-100-integral-trigo-esponjoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Pan 100% Integral de Trigo Que No Queda Denso: Autólisis e Hidratación",
+  "metaDescription": "Por qué el salvado corta la red de gluten y cómo una autólisis larga de 90 minutos con hidratación al 82% produce una hogaza integral ligera y tierna.",
+  "primaryKeyword": "receta pan 100 integral esponjoso",
+  "secondaryKeywords": [
+    "como evitar pan integral denso",
+    "hidratacion y autolisis harina integral"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan 100 integral esponjoso",
+  "amazonBrandsModels": [
+    "Mockmill 100",
+    "Lodge Cast Iron Loaf Pan BW8LP"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan 100% integral",
+    "hydrationOrCapacity": "82% hidratación",
+    "flourOrPower": "Autólisis 90 min",
+    "skillLevel": "Intermedio",
+    "bakingTime": "45 min horneado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1435,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un pan 100% integral de trigo quede esponjoso y no parezca un ladrillo, necesitas hidratar la harina entre el 80% y el 85% y hacer una autólisis previa de 60 a 90 minutos solo con harina y agua. Ese reposo ablanda las aristas cortantes del salvado y evita que seccionen la red de gluten durante el amasado.",
+  "products": [
+    {
+      "name": "Mockmill 100 — Molino de Piedra Doméstico (360 W)",
+      "badge": "🏆 Máximo Sabor Integral",
+      "bestFor": "Obtener harina integral viva con germen intacto sin aromas rancios de saco viejo",
+      "categorySpec": "Muelas de corindón-cerámica de 90 mm con ajuste continuo",
+      "capacityOrSize": "100 g/min de harina integral fina",
+      "powerOrMaterial": "360 W — tolva de 1,1 kg",
+      "priceRange": "280 - 340 €",
+      "keySpecs": [
+        "Muele trigo de fuerza en harina integral superfina en pocos minutos",
+        "Conserva intactos los aceites del germen de trigo",
+        "Regulación rápida de grosor para alternar integral fina y sémola",
+        "Fácil limpieza en seco sin herramientas"
+      ],
+      "pros": [
+        "La harina integral fresca tiene un sabor dulce a avellana incomparable",
+        "Mayor actividad enzimática que acelera una fermentación sana",
+        "Permite elegir trigo duro de alta proteína (13%-14%) para panes altos"
+      ],
+      "cons": [
+        "Inversión inicial superior a comprar paquetes en tienda",
+        "Requiere espacio en cocina y comprar grano limpio en sacos"
+      ],
+      "analysis": "Muchos panes 100% integrales fracasan simplemente porque la harina de supermercado lleva meses molida: su germen está oxidado (amargo) o directamente se ha retirado para que no se enrancie, dejando una mezcla muerta de harina blanca con salvado grueso añadido. Moler trigo panificable de fuerza en casa con el Mockmill 100 garantiza un polvo fino, aromático y muy absorbente que transforma por completo la textura del pan integral.",
+      "queryES": "Mockmill 100 molino cereales",
+      "queryUS": "Mockmill 100 grain mill"
+    },
+    {
+      "name": "Lodge Cast Iron Loaf Pan BW8LP — Molde Rectangular de Hierro Fundido",
+      "badge": "🔥 Mejor Horno en Molde",
+      "bestFor": "Panes 100% integrales de hidratación alta (82%-85%) con máxima altura",
+      "categorySpec": "Molde de hierro fundido curado de 21,5 x 11,5 cm con asas laterales",
+      "capacityOrSize": "21,5 x 11,5 x 6,5 cm (ideal para hogazas de 800-950 g)",
+      "powerOrMaterial": "Hierro fundido macizo precurado con aceite vegetal",
+      "priceRange": "30 - 42 €",
+      "keySpecs": [
+        "Paredes gruesas que acumulan calor y empujan la subida hacia arriba",
+        "Evita que las masas integrales blandas se abran a lo ancho",
+        "Produce corteza crujiente y bien tostada por los cuatro costados",
+        "Prácticamente eterno si se seca bien tras cada uso"
+      ],
+      "pros": [
+        "Garantiza rebanadas altas y uniformes para tostadas diarias",
+        "No tiene recubrimientos antiadherentes sintéticos que se pelen",
+        "Sirve tanto para pan integral como para pan de molde o bizcochos"
+      ],
+      "cons": [
+        "Pesa más de 2 kg vacío y tarda más en enfriarse",
+        "Hay que engrasarlo con mantequilla o aceite antes de hornear"
+      ],
+      "analysis": "Aunque puedes hornear esta receta como hogaza libre en olla de hierro, trabajar masas 100% integrales al 82% de hidratación exige cierta práctica de formado. Un molde pesado de hierro fundido como el Lodge BW8LP sostiene lateralmente la masa mientras irradia calor constante desde las paredes, logrando que toda la fuerza de la fermentación se traduzca en altura y una miga sorprendentemente aérea.",
+      "queryES": "Lodge Cast Iron Loaf Pan molde pan",
+      "queryUS": "Lodge seasoned cast iron loaf pan"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el pan 100% integral suele quedar denso y bajo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas de una hogaza blanca a una 100% integral usando la misma receta (70% de agua y 15 minutos de amasado directo), el resultado casi siempre es un bloque compacto. Hay tres razones físicas y bioquímicas detrás de ese fallo. Primero, el salvado de trigo actúa como una esponja sedienta que roba agua libre al gluten; al 70% de hidratación, las proteínas del trigo quedan literalmente secas y no pueden estirarse.",
+        "Segundo, las láminas fibrosas del salvado tienen bordes duros que actúan como microcuchillas: si amasas con fuerza desde el minuto cero, rasgan las finas membranas de gluten antes de que se formen. Y tercero, el germen y el salvado contienen mucha más actividad enzimática y minerales, lo que acelera la fermentación alrededor de un 30% respecto a la harina blanca: mucha gente sobrefermenta su pan integral sin darse cuenta."
+      ],
+      "callout": {
+        "label": "Clave de Textura",
+        "text": "Una masa 100% integral nunca superará la prueba de la membrana fina translúcida igual que una masa blanca. Busca una masa elástica, sedosa y sin grumos secos, pero no la sobre-amases."
+      }
+    },
+    {
+      "heading": "Fórmula exacta para 1 hogaza de pan 100% integral esponjoso (950 g)",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula está calibrada al 82% de hidratación real. Si usas harina integral de fuerza (13% de proteína o más), absorberá el 82% sin problemas; si tu harina es panificable integral media (11% proteína), reserva 25 g de agua al principio y añádelos poco a poco tras la autólisis solo si la masa los admite."
+      ],
+      "table": {
+        "caption": "Fórmula en gramos y porcentaje panadero (100% trigo integral)",
+        "headers": [
+          "Ingrediente",
+          "Porcentaje panadero",
+          "Peso exacto",
+          "Notas de preparación"
+        ],
+        "rows": [
+          [
+            "Harina 100% integral de trigo (fuerza)",
+            "100%",
+            "480 g",
+            "Idealmente molida fina o con alto contenido proteico"
+          ],
+          [
+            "Agua templada (TDM 25 °C)",
+            "82%",
+            "394 g",
+            "Reservar 20 g para disolver la sal al final"
+          ],
+          [
+            "Masa madre activa (100% hidratación)",
+            "20%",
+            "96 g",
+            "Alimentada 4-5 h antes, en su pico de actividad"
+          ],
+          [
+            "Sal marina fina",
+            "2%",
+            "9,6 g",
+            "Se añade tras la autólisis junto a los 20 g de agua"
+          ],
+          [
+            "Miel cruda o malta (opcional)",
+            "2%",
+            "10 g",
+            "Suaviza el amargor del salvado y mejora la miga"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso: autólisis de 90 minutos y fermentación controlada",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de este pan se decide en los primeros 90 minutos, antes incluso de que entre la sal. Mezcla únicamente los 480 g de harina integral con 374 g de agua hasta que no quede harina seca, tapa el bol herméticamente y deja reposar entre 60 y 90 minutos a temperatura ambiente. Durante esa autólisis, el salvado se empapa de agua, se ablanda y deja de ser cortante mientras el gluten se auto-organiza sin fricción.",
+        "Pasada la autólisis, añade la masa madre activa (y la miel si la usas), estruja suavemente con las manos mojadas o usa el gancho 2 minutos, deja reposar 10 minutos y agrega la sal con los 20 g de agua restantes. Amasa con método francés o pliegues suaves durante 4-5 minutos hasta que la masa se despegue de los dedos."
+      ],
+      "bullets": [
+        "Haz 3 tandas de pliegues suaves (coil folds) cada 30 minutos durante la primera hora y media de fermentación en bloque.",
+        "Corta la fermentación en bloque cuando la masa haya subido un 40% - 45% (suele tardar solo 3 a 4 horas a 25 °C; no esperes a que doble).",
+        "Preforma con suavidad sin desgasificar en exceso, deja reposar 15 minutos y forma con buena tensión superficial hacia el banneton o molde engrasado.",
+        "Retarda en nevera a 4 °C durante 10 a 14 horas (o fermenta 90 min a temperatura ambiente si horneas en el día)."
+      ]
+    },
+    {
+      "heading": "Horneado con vapor y enfriado obligatorio",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno a 245 °C durante 40 minutos (con la olla de hierro dentro si haces hogaza libre, o con bandeja de vapor si usas molde). Hornea los primeros 20 minutos a 235 °C con tapa o vapor abundante para que la corteza permanezca húmeda y permita la expansión máxima de la miga integral.",
+        "Destapa o retira el vapor, baja el horno a 210 °C y hornea otros 22 a 25 minutos hasta que el termómetro de sonda marque 97 °C en el centro del pan. Déjalo enfriar por completo sobre rejilla al menos 3 horas antes de cortar: el pan integral retiene mucha agua y, si lo cortas caliente, la miga se apelmazará bajo el cuchillo."
+      ]
+    },
+    {
+      "heading": "Cómo convertir esta receta a versión con levadura seca",
+      "level": 2,
+      "paragraphs": [
+        "Si aún no tienes masa madre o prefieres una versión más rápida con levadura comercial, puedes adaptar la fórmula en segundos manteniendo la autólisis de 90 minutos intacta. Sustituye los 96 g de masa madre por 50 g extra de harina integral, 50 g extra de agua y apenas 2 g de levadura seca instantánea (o 6 g de levadura fresca).",
+        "Añade la levadura disuelta en un poco del agua reservada justo después de la autólisis. Con levadura comercial, la fermentación en bloque será más rápida (unas 2 horas a 25 °C) y puedes hornear el mismo día tras 1 hora de reposo en el molde o banneton."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer autólisis de 90 minutos en verano si hace 28 °C en mi cocina?",
+      "answer": "En verano, una autólisis larga de harina integral fuera de la nevera activa demasiado las enzimas proteasas y puede ablandar la masa. Haz la autólisis dentro de la nevera o redúcela a 45 minutos."
+    },
+    {
+      "question": "¿Por qué se me desparramó la masa integral al volcarla del banneton?",
+      "answer": "Casi siempre ocurre por pasarse en la fermentación en bloque (el trigo integral fermenta más rápido que el blanco) o por falta de fuerza en la harina integral elegida. Prueba a cortar el bloque al 35% de subida o usa un molde rectangular."
+    },
+    {
+      "question": "¿Sirve esta misma hidratación del 82% para harina 100% integral de espelta?",
+      "answer": "No. La espelta absorbe menos agua y tiene un gluten mucho más extensible que el trigo común. Para 100% espelta integral, baja la hidratación al 70%-72% y acorta la autólisis a 30 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-harinas-de-fuerza-gran-fuerza-amazon",
+    "harina-caputo-manitoba-oro-analisis",
+    "king-arthur-unbleached-bread-flour-analisis",
+    "levadura-saf-instant-roja-vs-oro-analisis"
+  ]
+}

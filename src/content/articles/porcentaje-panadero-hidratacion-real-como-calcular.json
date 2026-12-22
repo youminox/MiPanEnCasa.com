@@ -1,0 +1,201 @@
+{
+  "id": 50,
+  "slug": "porcentaje-panadero-hidratacion-real-como-calcular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Porcentaje de Panadero e Hidratación Real: Cómo Calcular Cualquier Receta",
+  "metaDescription": "Domina el lenguaje universal de los panaderos para escalar fórmulas a cualquier peso y calcular la hidratación exacta sumando el agua de tu masa madre.",
+  "primaryKeyword": "porcentaje de panadero como calcular hidratacion",
+  "secondaryKeywords": [
+    "formula porcentaje panadero masa madre",
+    "escalar receta pan en gramos"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: porcentaje de panadero como calcular hidratacion",
+  "amazonBrandsModels": [
+    "My Weigh KD-8000",
+    "OXO Good Grips Pull-Out 5 kg"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Fórmula panadera",
+    "hydrationOrCapacity": "Base harina = 100%",
+    "flourOrPower": "Escala exacta en g",
+    "skillLevel": "Básico / Intermedio",
+    "bakingTime": "Cálculo en 2 min"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1507,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de panadero expresa cada ingrediente respecto al peso total de la harina, que siempre equivale al 100%. Para calcular la hidratación real de un pan con masa madre, debes sumar el agua y la harina contenidas dentro del prefermento a los totales de la receta antes de dividir agua total entre harina total.",
+  "products": [
+    {
+      "name": "My Weigh KD-8000 — Báscula Digital con Función de Porcentaje Panadero",
+      "badge": "🏆 Favorita de Panaderos",
+      "bestFor": "Escalar recetas automáticamente y pesar masas grandes sin apagado molesto",
+      "categorySpec": "Capacidad de 8 kg con resolución de 1 g y cálculo nativo de porcentajes",
+      "capacityOrSize": "8.000 g (resolución 1 g) — plataforma de acero inoxidable",
+      "powerOrMaterial": "Acero inoxidable desmontable + pantalla protectora abatible",
+      "priceRange": "45 - 60 €",
+      "keySpecs": [
+        "Modo exclusivo Baker's Math para introducir porcentajes directamente",
+        "Autoapagado desactivable para sesiones largas de autólisis y amasado",
+        "Protector transparente contra salpicaduras de harina y agua",
+        "Funciona con pilas o adaptador de corriente incluido"
+      ],
+      "pros": [
+        "Escala cualquier fórmula en segundos sin calculadora externa",
+        "Respuesta rápida sin retardo al añadir sal o levadura gramo a gramo",
+        "Plataforma amplia donde cabe un bol grande sin tapar la pantalla"
+      ],
+      "cons": [
+        "No mide décimas de gramo (0,1 g) para dosis mínimas de levadura",
+        "Diseño industrial sobrio y algo voluminoso"
+      ],
+      "analysis": "La My Weigh KD-8000 es un clásico de obrador por una razón práctica: su función de porcentaje de panadero. Basta con pesar la cantidad de harina que tengas disponible —por ejemplo 630 gramos— para que la báscula calcule al instante el 75% de agua o el 2% de sal sin necesidad de sacar el móvil con las manos enharinadas. Además, permite desactivar el apagado automático, evitando el clásico disgusto de que la pantalla se apague justo cuando estás vertiendo el agua.",
+      "queryES": "My Weigh KD 8000 bascula panaderia",
+      "queryUS": "My Weigh KD-8000 baker scale"
+    },
+    {
+      "name": "OXO Good Grips Pull-Out Display 5 kg — Báscula Compacta",
+      "badge": "💡 Mejor para Cocinas Pequeñas",
+      "bestFor": "Pesar boles anchos sin perder de vista la pantalla",
+      "categorySpec": "Báscula de 5 kg con pantalla extraíble y resolución de 1 g",
+      "capacityOrSize": "5.000 g (bandeja de acero extraíble)",
+      "powerOrMaterial": "Acero inoxidable antihuellas y cuerpo de ABS",
+      "priceRange": "45 - 55 €",
+      "keySpecs": [
+        "Pantalla retroiluminada que se desliza hacia afuera con cable",
+        "Indicador de capacidad disponible en pantalla",
+        "Botón de tara instantánea y cambio rápido entre gramos y onzas",
+        "Base fina fácil de guardar en vertical"
+      ],
+      "pros": [
+        "La pantalla extraíble resuelve el problema de las cubetas grandes",
+        "Limpieza comodísima al desmontar la placa superior",
+        "Lectura muy nítida con poca luz"
+      ],
+      "cons": [
+        "No tiene modo automático de porcentaje panadero",
+        "Se apaga tras unos minutos de inactividad"
+      ],
+      "analysis": "Si trabajas con cubetas anchas o boles grandes para hacer dos hogazas a la vez, la mayoría de básculas domésticas quedan inutilizables porque el recipiente tapa los números. La OXO Good Grips soluciona esto con una pantalla retráctil que tiras hacia ti antes de empezar a pesar. Su precisión de un gramo es estable desde los primeros 2 gramos, ideal para cuadrar fórmulas por porcentaje panadero sin errores.",
+      "queryES": "OXO Good Grips bascula cocina 5 kg",
+      "queryUS": "OXO Good Grips 11 lb food scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es el porcentaje de panadero y por qué no suma 100%",
+      "level": 2,
+      "paragraphs": [
+        "En cocina convencional, las recetas suelen expresarse en tazas, cucharadas o porcentajes sobre el peso total del plato. En panadería profesional eso sería un caos: si cambias un 2% de agua en una fórmula clásica, cambiarían los porcentajes de todos los demás ingredientes. Por eso los panaderos fijaron una referencia inamovible: la suma de todas las harinas de la receta siempre vale 100%.",
+        "Cada ingrediente restante se divide entre el peso total de la harina y se multiplica por 100. De ahí que la suma total de porcentajes en una fórmula panadera sea siempre superior al 100%, normalmente entre el 165% y el 195%. Si lees 'harina 100%, agua 75%, masa madre 20%, sal 2%', significa que por cada kilo de harina usarás 750 g de agua, 200 g de masa madre y 20 g de sal. Cambiar la receta de una hogaza de 900 gramos a tres barras de 400 gramos se reduce a una simple multiplicación."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si usas mezcla de harinas (por ejemplo, 400 g de fuerza y 100 g de centeno integral), el 100% equivale a los 500 g totales: 80% de fuerza y 20% de centeno."
+      }
+    },
+    {
+      "heading": "Cómo calcular la hidratación real incluyendo la masa madre",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al leer recetas de internet es confundir el porcentaje de agua añadida con la hidratación real de la masa. Si mezclas 500 g de harina con 350 g de agua, parece una hidratación del 70%. Sin embargo, si además añades 100 g de masa madre líquida (al 100% de hidratación), estás incorporando 50 g extra de harina y 50 g extra de agua.",
+        "En el cálculo real, tu masa tiene 550 g de harina total y 400 g de agua total. Al dividir 400 entre 550 obtenemos un 72,7% de hidratación real. Cuando trabajas con prefermentos sólidos (como una biga al 50% o pasta madre dura italiana al 45%), el efecto es el contrario: la hidratación real baja respecto al agua añadida."
+      ],
+      "table": {
+        "caption": "Ejemplo de cálculo de hidratación real con 500 g de harina y 350 g de agua",
+        "headers": [
+          "Tipo de prefermento (100 g)",
+          "Harina aportada",
+          "Agua aportada",
+          "Hidratación real resultante"
+        ],
+        "rows": [
+          [
+            "Sin prefermento (levadura directa)",
+            "0 g (Total: 500 g)",
+            "0 g (Total: 350 g)",
+            "70,0%"
+          ],
+          [
+            "Masa madre líquida (100%)",
+            "50 g (Total: 550 g)",
+            "50 g (Total: 400 g)",
+            "72,7%"
+          ],
+          [
+            "Poolish (100%)",
+            "50 g (Total: 550 g)",
+            "50 g (Total: 400 g)",
+            "72,7%"
+          ],
+          [
+            "Masa madre sólida / Lievito madre (50%)",
+            "66,7 g (Total: 566,7 g)",
+            "33,3 g (Total: 383,3 g)",
+            "67,6%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo escalar una receta al peso exacto de tus moldes o bannetons",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que tienes una fórmula excelente que suma 185% (100% harina + 73% agua + 10% harina de masa madre + 2% sal —ya con fermento integrado— o bien 100% + 75% + 20% + 2% = 197%) y quieres hornear dos hogazas de 850 gramos cada una, es decir, 1.700 gramos de masa total.",
+        "No hace falta probar al tanteo. Divide el peso total deseado de masa entre la suma total de porcentajes expresada en decimal (1,97). El resultado (1.700 / 1,97 = 863 gramos) es la cantidad exacta de harina seca que necesitas para clavar el peso de tus dos bannetons sin que sobre ni falte un gramo."
+      ],
+      "bullets": [
+        "Paso 1: Suma todos los porcentajes de la receta (ejemplo: 100 + 75 + 20 + 2 = 197%).",
+        "Paso 2: Convierte esa suma a decimal dividiendo entre 100 (1,97).",
+        "Paso 3: Divide el peso total de masa que deseas (1.700 g) entre 1,97 = 863 g de harina.",
+        "Paso 4: Multiplica 863 g por el porcentaje de cada ingrediente (agua: 863 x 0,75 = 647 g; masa madre: 863 x 0,20 = 173 g; sal: 863 x 0,02 = 17 g)."
+      ]
+    },
+    {
+      "heading": "Otros líquidos y grasas: ¿cuentan en la hidratación?",
+      "level": 2,
+      "paragraphs": [
+        "Cuando horneas brioche, pan de molde con leche o focaccia con aceite de oliva, surge la duda de si esos ingredientes suman hidratación. La leche entera contiene aproximadamente un 87% de agua y un 13% de sólidos (lactosa, proteínas y grasa); por tanto, si sustituyes 100 g de agua por 100 g de leche, tu hidratación efectiva baja ligeramente, aunque en porcentaje panadero se suele anotar como 'leche 65%'.",
+        "Los huevos enteros aportan alrededor de un 75% de agua (las claras casi un 88% y las yemas cerca de un 50%). El aceite de oliva o la mantequilla pura no aportan hidratación al gluten porque son grasas hidrófobas; de hecho, lubrican la red proteica y hacen que la masa parezca más húmeda al tacto aunque su contenido acuoso real sea cero (o apenas 16% en el caso de la mantequilla)."
+      ]
+    },
+    {
+      "heading": "Porcentajes de referencia para improvisar sin receta",
+      "level": 2,
+      "paragraphs": [
+        "Una vez interiorizas el porcentaje de panadero, dejas de depender de recetas cerradas y empiezas a diseñar tus propios panes según la harina que tengas en la despensa. La sal se mueve casi siempre entre el 1,8% y el 2,2% del peso de la harina; bajar del 1,5% deja un pan soso y con gluten demasiado blando, mientras que subir del 2,3% frena la fermentación.",
+        "La masa madre madura suele dosificarse al 20% para fermentaciones diurnas estándar, bajando al 10%-15% en verano o subiendo al 25%-30% en días fríos. La levadura seca instantánea se mueve entre el 0,5% y el 1% para panes directos, y la hidratación oscila entre el 62% (bagels, pan candeal) y el 85% (chapata o pan de cristal)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué algunas recetas ponen 20% de masa madre y otras 10%?",
+      "answer": "Ese porcentaje regula la velocidad de fermentación, no el peso final del pan. Con 20% fermentas en unas 4-5 horas a 25 °C; con 10% puedes alargar la fermentación en bloque a 8-10 horas a temperatura templada, ideal para dejarla toda la noche fuera de la nevera en invierno."
+    },
+    {
+      "question": "¿Qué porcentaje de sal es el estándar en panadería?",
+      "answer": "El estándar universal es el 2% sobre el peso total de la harina (20 g de sal por cada 1.000 g de harina). Si usas harinas integrales con mucho sabor o añades queso y aceitunas, puedes bajar a 1,8%."
+    },
+    {
+      "question": "¿Cómo cuento la hidratación si hago un escaldado o tangzhong?",
+      "answer": "El agua y la harina que cocinas en el tangzhong forman parte del 100% de harina y de la hidratación total de la receta. Aunque el almidón gelatinizado retenga el agua y la masa se sienta más seca al amasar, matemáticamente sigue sumando en el porcentaje total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

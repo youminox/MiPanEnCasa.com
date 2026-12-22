@@ -1,0 +1,200 @@
+{
+  "id": 120,
+  "slug": "como-hornear-dos-hogazas-a-la-vez-horno-domestico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Cómo Hornear Dos Hogazas a la Vez en un Horno Estándar Sin Perder Volumen",
+  "metaDescription": "Distribución de bandejas, uso de Baking Steel + vapor o doble cocotte en diagonal, y cuántos minutos recargar calor entre tandas consecutivas.",
+  "primaryKeyword": "como hornear dos hogazas a la vez",
+  "secondaryKeywords": [
+    "hornear dos panes horno casa",
+    "recuperacion termica entre horneados"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como hornear dos hogazas a la vez",
+  "amazonBrandsModels": [
+    "Baking Steel Original 6 mm",
+    "Lodge Combo Cooker LCC3"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cocción simultánea",
+    "hydrationOrCapacity": "2 hogazas (1.6 - 2 kg)",
+    "flourOrPower": "Acero 6 mm o doble cocotte",
+    "skillLevel": "Intermedio a avanzado",
+    "bakingTime": "+15 min recarga entre tandas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1365,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear dos hogazas a la vez en un horno doméstico estándar de 60 cm sin perder volumen ni quemar cortezas, tienes dos vías fiables: colocar dos batards en paralelo sobre un acero de hornear (Baking Steel) con generación de vapor en la base, o situar dos cocottes medianas en diagonal sobre la misma rejilla.",
+  "products": [
+    {
+      "name": "Baking Steel Original 6 mm — Plancha de Acero para Horno",
+      "badge": "🏆 Mejor para dos batards simultáneos",
+      "bestFor": "Hornear dos panes alargados a la vez con máxima transferencia térmica en la base",
+      "categorySpec": "Acero al carbono precurado de 6 mm",
+      "capacityOrSize": "40.5 x 35.5 x 0.6 cm (~10.4 kg)",
+      "powerOrMaterial": "Acero al carbono de grado alimentario",
+      "priceRange": "110 € - 140 €",
+      "keySpecs": [
+        "Conductividad térmica 18 veces superior a la piedra cerámica",
+        "Superficie amplia para dos batards de 800 g en paralelo",
+        "Prácticamente indestructible frente a choques térmicos o caídas",
+        "Precurado de fábrica listo para usar"
+      ],
+      "pros": [
+        "Permite hornear dos hogazas abiertas a la vez sin manipular ollas pesadas",
+        "Recupera temperatura entre tandas mucho más rápido que una piedra",
+        "También ofrece resultados espectaculares en pizza napolitana casera"
+      ],
+      "cons": [
+        "Pesa más de 10 kg y exige parrilla resistente",
+        "Requiere generar vapor por separado en el horno"
+      ],
+      "analysis": "Cuando pasas de hornear un pan a hornear dos, el sistema de piedra más olla empieza a quedarse estrecho. Un Baking Steel Original de 6 mm te da una superficie plana continua de 40 x 35 cm donde caben cómodamente dos batards medianos separados por 5 cm. Al transferir el calor mucho más rápido que la piedra cordierita, compensa la caída térmica inicial al abrir la puerta para cargar dos masas frías de nevera al mismo tiempo.",
+      "queryES": "Baking Steel Original 6 mm plancha horno",
+      "queryUS": "Baking Steel Original 6mm"
+    },
+    {
+      "name": "Lodge Combo Cooker LCC3 — Olla Doble de Hierro Fundido",
+      "badge": "🔥 Campeona en tandas o pareja",
+      "bestFor": "Hornear en formato doble cocotte compacta o tandas consecutivas rápidas",
+      "categorySpec": "Sartén honda + tapa plana (26 cm)",
+      "capacityOrSize": "3 litros / 26 cm de diámetro",
+      "powerOrMaterial": "Hierro fundido precurado",
+      "priceRange": "65 € - 85 €",
+      "keySpecs": [
+        "Diseño invertido: cargas la masa en la tapa plana sin quemarte",
+        "Diámetro compacto de 26 cm que permite encajar dos en diagonal en hornos de 60 cm",
+        "Sellado natural del vapor de la propia masa",
+        "Apta para gas, inducción, horno y brasa"
+      ],
+      "pros": [
+        "Cero necesidad de bandejas de vapor adicionales",
+        "Más fácil de encajar en pareja que dos ollas altas con asas anchas",
+        "Acabado de corteza uniforme en los 360 grados"
+      ],
+      "cons": [
+        "Manejar dos ollas a 250 °C requiere buenos guantes ignífugos",
+        "Diámetro justo para hogazas de hasta 950 g"
+      ],
+      "analysis": "Si prefieres el microclima cerrado de la olla de hierro fundido, el diseño invertido del Lodge Combo Cooker LCC3 tiene dos ventajas para hornear por pares: sus asas cortas permiten colocar dos unidades en diagonal en la mayoría de hornos europeos de 60 cm, y su baja altura facilita cargar las dos masas en menos de 20 segundos sin perder todo el calor de la cavidad.",
+      "queryES": "Lodge Combo Cooker LCC3",
+      "queryUS": "Lodge Cast Iron Combo Cooker LCC3"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes hornear dos hogazas en dos alturas distintas",
+      "level": 2,
+      "paragraphs": [
+        "El instinto natural cuando ves que dos panes no caben en una bandeja es poner uno en el nivel inferior y otro en el superior. En un horno doméstico, esa distribución casi siempre arruina al menos una de las piezas.",
+        "La bandeja inferior bloquea la radiación hacia arriba, dejando el pan superior con la base pálida y cruda, mientras que el pan de abajo recibe el calor directo de la solera y quema su corteza inferior antes de expandir. Incluso activando el ventilador de convección, la circulación de aire caliente reseca la superficie de las masas antes de que greñen. La regla de oro es hornear siempre en un único plano horizontal."
+      ],
+      "callout": {
+        "label": "Regla de Espacio",
+        "text": "Deja siempre al menos 4-5 cm libres entre las dos hogazas y respecto a las paredes del horno para que el aire caliente circule y no se formen laterales crudos y pálidos."
+      }
+    },
+    {
+      "heading": "Método 1: Dos batards en paralelo sobre Baking Steel o piedra ancha",
+      "level": 2,
+      "paragraphs": [
+        "Es la técnica más cómoda y productiva para hornear dos hogazas a la vez. Los batards (panes ovalados alargados) aprovechan mucho mejor el fondo rectangular de un horno estándar que las hogazas redondas (boules).",
+        "Precalienta el acero de 6 mm en el segundo carril desde abajo durante 45 minutos a 250 °C, junto con una bandeja metálica vacía en el suelo del horno. Carga los dos batards en paralelo sobre papel de horno usando una pala, vierte 150 ml de agua hirviendo en la bandeja inferior y cierra la puerta rápido. Tras 20 minutos, retira la bandeja de vapor y termina 20-25 minutos a 210 °C."
+      ]
+    },
+    {
+      "heading": "Método 2: Dos cocottes en diagonal vs horneado en dos tandas",
+      "level": 2,
+      "paragraphs": [
+        "Si solo horneas en olla de hierro fundido, comprueba en frío si dos ollas de 24-26 cm caben en diagonal sobre la misma rejilla sin tocar los cristales ni el fondo. Si caben, tendrás el mismo resultado de panadería profesional en ambos panes sin depender de bandejas de vapor.",
+        "Si no caben dos ollas a la vez, la alternativa más fiable sigue siendo hornear una tanda tras otra, pero respetando el tiempo de recuperación térmica para que la segunda hogaza no entre en una olla templada."
+      ],
+      "table": {
+        "caption": "Comparativa de estrategias para hornear 2 hogazas (900 g cada una)",
+        "headers": [
+          "Estrategia",
+          "Tiempo total de horno",
+          "Consumo eléctrico",
+          "Riesgo de fallo"
+        ],
+        "rows": [
+          [
+            "2 batards sobre Baking Steel + vapor",
+            "45 min precal. + 42 min cocción",
+            "Medio (~1.8 kWh)",
+            "Bajo si el vapor es abundante"
+          ],
+          [
+            "2 cocottes en diagonal (misma rejilla)",
+            "45 min precal. + 45 min cocción",
+            "Medio (~1.9 kWh)",
+            "Muy bajo (vapor perfecto en ambas)"
+          ],
+          [
+            "1 cocotte en 2 tandas consecutivas",
+            "45 min + 45 min + 15 min recarga + 45 min",
+            "Alto (~2.6 kWh)",
+            "Bajo si esperas los 15 min de recarga"
+          ],
+          [
+            "2 niveles distintos con ventilador",
+            "30 min precal. + 45 min cocción",
+            "Medio",
+            "Alto (suelas quemadas o migas desiguales)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuántos minutos recargar el calor si horneas en tandas seguidas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sacas la primera hogaza tras 20-25 minutos destapada a 200-210 °C, tanto la piedra como la olla han perdido entre 35 °C y 45 °C respecto a los 250 °C iniciales.",
+        "Si metes la segunda masa fría inmediatamente, el pan se expandirá menos y la greña quedará cerrada. Sube el termostato de nuevo a 250 °C, mete la olla vacía (tapa incluida) y espera entre 15 y 20 minutos completos antes de cargar la segunda pieza. Mientras tanto, mantén la segunda masa tapada dentro de la nevera para que no sobrefermente."
+      ],
+      "bullets": [
+        "Retrasa la fermentación de la segunda pieza manteniéndola a 4 °C mientras se hornea la primera.",
+        "Cambia el papel de horno entre tanda y tanda: el papel usado a 250 °C se vuelve quebradizo y puede quemarse.",
+        "Comprueba la temperatura de la superficie con un termómetro infrarrojo si tienes dudas antes de meter el segundo lote."
+      ]
+    },
+    {
+      "heading": "Errores típicos al duplicar la carga del horno doméstico",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al meter dos masas frías de 900 g al mismo tiempo es olvidar que suman casi dos kilos de agua y harina a 5 °C absorbiendo energía de golpe. Si tu horno no ha precalentado al menos 45 minutos para saturar de calor las paredes metálicas, la temperatura interna se desplomará 40 °C en dos minutos.",
+        "El segundo error habitual es quedarse corto de vapor cuando se usa Baking Steel con dos piezas: dos hogazas tienen el doble de superficie expuesta, así que asegúrate de tener una bandeja precalentada con piedras volcánicas o tornillos de acero inoxidable para generar vapor denso durante los primeros 15 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos hogazas juntas en una misma olla ovalada grande?",
+      "answer": "Es posible si la olla mide más de 32-34 cm de largo y las piezas son pequeñas (500 g cada una), pero en cuanto expandan se tocarán por el centro formando un pan unido por un lateral blando sin corteza."
+    },
+    {
+      "question": "¿Es mejor moldear dos batards o dos boules si van sobre Baking Steel?",
+      "answer": "Sin duda dos batards (forma alargada). Aprovechan mucho mejor el ancho y fondo del acero de hornear dejando un pasillo central amplio para que circule el aire caliente entre ambos panes."
+    },
+    {
+      "question": "¿Afecta a la segunda masa esperar 60 minutos extra en la nevera mientras horneo la primera?",
+      "answer": "A 4 °C en la parte baja de la nevera, la actividad de las levaduras casi se detiene por completo. Una hora adicional en frío apenas cambia el punto de fermentación y hasta mejora ligeramente el greñado al mantener la masa más firme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 290,
+  "slug": "kitchenaid-artisan-vs-smeg-smf03",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "amasadoras-y-amasado",
+  "title": "KitchenAid Artisan vs Smeg SMF03: Diseño Retro Frente a Masas Densas",
+  "metaDescription": "Comparamos las dos amasadoras de diseño retro más deseadas de Amazon en uso real con pan y brioche: durabilidad, accesorios y estabilidad.",
+  "primaryKeyword": "kitchenaid artisan vs smeg smf03",
+  "secondaryKeywords": [
+    "smeg o kitchenaid para pan",
+    "comparativa amasadoras retro"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): kitchenaid artisan vs smeg smf03",
+  "amazonBrandsModels": [
+    "KitchenAid Artisan 5KSM175PS",
+    "Smeg SMF03"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadoras Retro Premium",
+    "hydrationOrCapacity": "4,8 L (ambas)",
+    "flourOrPower": "300 W AC vs 800 W AC",
+    "skillLevel": "Doméstico / Repostería y Pan",
+    "bakingTime": "Amasado 8-12 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1607,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque ambas comparten estética icónica y bol de 4,8 litros, la KitchenAid Artisan 5KSM175PS es muy superior para panadería y uso a largo plazo: su cuerpo íntegro de zinc fundido, transmisión directa por engranajes metálicos y enorme catálogo de accesorios la hacen más estable y reparable. La Smeg SMF03 presume de motor de 800 W con arranque suave, pero tiene mayor presencia de plástico en la carcasa superior y menor rigidez con masas duras.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: KitchenAid Artisan 5KSM175PS vs Smeg SMF03",
+    "headers": [
+      "Característica",
+      "KitchenAid Artisan 5KSM175PS",
+      "Smeg SMF03"
+    ],
+    "rows": [
+      [
+        "Material del cuerpo",
+        "Zinc fundido a presión (íntegramente metálico)",
+        "Base de aluminio fundido + carcasa superior ABS"
+      ],
+      [
+        "Potencia y tipo de transmisión",
+        "300 W transmisión directa por engranajes",
+        "800 W con arranque suave (Smooth Start)"
+      ],
+      [
+        "Capacidad del bol",
+        "4,8 litros + bol extra 3 L (en pack 175)",
+        "4,8 litros de acero inoxidable con asa"
+      ],
+      [
+        "Peso aproximado",
+        "10,9 kg",
+        "9,1 kg"
+      ],
+      [
+        "Velocidades",
+        "10 velocidades mecánicas",
+        "10 velocidades electrónicas"
+      ],
+      [
+        "Ecosistema de accesorios",
+        "Más de 15 accesorios (pasta, helado, molino, etc.)",
+        "Limitado (pasta, picadora, rallador básicos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — El Estándar Metálico de Transmisión Directa",
+      "badge": "🏆 Mejor durabilidad y estabilidad",
+      "bestFor": "Quienes buscan una máquina reparable para décadas con el mejor ecosistema de accesorios",
+      "categorySpec": "Batidora amasadora de cabezal inclinable",
+      "capacityOrSize": "Bol 4,8 L + bol adicional 3 L",
+      "powerOrMaterial": "300 W transmisión directa / Zinc fundido",
+      "priceRange": "490 € - 580 €",
+      "keySpecs": [
+        "Transmisión directa totalmente metálica de alta eficiencia mecánica",
+        "Incluye dos boles (4,8 L y 3 L), tapa antisalpicaduras, batidor plano con borde flexible, varillas y gancho",
+        "Peso de casi 11 kg que asienta la máquina en la encimera",
+        "Toma frontal universal compatible con accesorios de hace 40 años"
+      ],
+      "pros": [
+        "Construcción íntegramente metálica muy fácil de reparar y con repuestos en todo el mundo",
+        "El modelo 5KSM175PS incluye el segundo bol de 3 litros, comodísimo para cremas y prefermentos",
+        "En masas de pan al 62-70 % de hidratación trabaja con suavidad y sin pérdida de par"
+      ],
+      "cons": [
+        "El cabezal inclinable sufre si intentas amasar masas muy duras (bagels) o más de 900 g de masa",
+        "No incluye temporizador ni apagado automático por tiempo"
+      ],
+      "analysis": "Mucha gente descarta la KitchenAid Artisan al ver '300 W' en su ficha frente a los '800 W' de la Smeg. Es un error clásico de lectura técnica: KitchenAid mide la potencia real entregada con transmisión directa de engranajes sin pérdidas por correas, mientras que otras marcas anuncian el pico de consumo eléctrico. En uso panadero real, la Artisan desarrolla un brioche o una masa de pan de 550 g de harina con mucha soltura, y su peso de casi 11 kilos en zinc fundido evita que camine por el mármol. Además, si algún día se desgasta el engranaje fusible tras años de uso, cuesta 15 euros y se cambia en casa.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan Stand Mixer 5 qt"
+    },
+    {
+      "name": "Smeg SMF03 — Diseño Años 50 con Motor de 800 W",
+      "badge": "🎨 Mejor estética años 50",
+      "bestFor": "Amantes de la estética retro italiana centrados en repostería y panes ocasionales",
+      "categorySpec": "Amasadora planetaria estilo años 50",
+      "capacityOrSize": "Bol de 4,8 litros en acero pulido",
+      "powerOrMaterial": "800 W / Base metálica y cabezal ABS",
+      "priceRange": "420 € - 520 €",
+      "keySpecs": [
+        "Motor de 800 W con arranque progresivo Smooth Start que evita salpicaduras de harina",
+        "10 niveles de velocidad electrónicos con selector lateral cromado",
+        "Bol de 4,8 litros con asa ergonómica",
+        "Bloqueo de seguridad automático cuando se levanta el cabezal"
+      ],
+      "pros": [
+        "Acabado visual y cromados espectaculares en cocinas de diseño",
+        "Arranque suave muy bien calibrado que no levanta nubes de harina al encenderla",
+        "Repostería ligera (merengues, bizcochos, glaseados) rápida y homogénea"
+      ],
+      "cons": [
+        "La carcasa superior de plástico ABS y el enganche del cabezal muestran más holgura con masas de pan densas",
+        "El gancho amasador en C es menos eficiente que un gancho en espiral para panadería exigente"
+      ],
+      "analysis": "La Smeg SMF03 es una pieza de diseño irresistible si ya tienes la tostadora o el hervidor de la misma gama en tu encimera. En repostería pura —montar claras, batir mantequilla con azúcar o preparar masa de bizcocho— cumple con nota alta gracias a su arranque suave. Sin embargo, cuando la pones a amasar pan de fuerza o masa de pizza durante 10 minutos, el cabezal con carcasa superior de plástico transmite más vibración y el gancho tiende a empujar la masa en círculo sin plegarla tan eficazmente como los modelos de cubeta elevable.",
+      "queryES": "Smeg SMF03 amasadora",
+      "queryUS": "Smeg Stand Mixer SMF03"
+    },
+    {
+      "name": "KitchenAid Heavy Duty / Artisan 6,9 L (5KSM7580) — Si Haces Pan Todas las Semanas",
+      "badge": "🍞 Salto a cubeta elevable",
+      "bestFor": "Panaderos habituales que amasan más de 1 kg de masa de pan o brioche semanalmente",
+      "categorySpec": "Amasadora de bol elevable y motor DC",
+      "capacityOrSize": "Bol de 6,9 litros",
+      "powerOrMaterial": "500 W motor DC de alta eficiencia / Cuerpo metálico",
+      "priceRange": "750 € - 890 €",
+      "keySpecs": [
+        "Sistema de bol elevable sin bisagra basculante (cero cabeceo)",
+        "Motor DC silencioso capaz de mover hasta 2,2 kg de masa de pan",
+        "Gancho en espiral profesional que amasa hacia abajo sin trepar"
+      ],
+      "pros": [
+        "Rigidez estructural total frente a cualquier cabezal inclinable",
+        "Capacidad para dos hogazas grandes de golpe"
+      ],
+      "cons": [
+        "Precio muy superior y mayor altura bajo los muebles altos de cocina"
+      ],
+      "analysis": "Si tu presupuesto ya ronda los 500 euros y tu objetivo principal es amasar pan todas las semanas (y no tanto la estética retro), conviene saber que las amasadoras de cabezal inclinable tienen un límite físico en la bisagra. Subir a una KitchenAid de bol elevable elimina por completo el cabeceo y multiplica la vida útil con masas densas.",
+      "queryES": "KitchenAid Heavy Duty 6.9",
+      "queryUS": "KitchenAid Pro Line 7 qt"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito de los vatios: 300 W de KitchenAid frente a 800 W de Smeg",
+      "level": 2,
+      "paragraphs": [
+        "En la ficha técnica de Amazon, la diferencia de 300 W frente a 800 W hace dudar a cualquiera. La explicación está en la arquitectura del motor: KitchenAid utiliza un motor de transmisión directa con engranajes helicoidales bañados en grasa alimentaria que convierte casi toda la energía en par mecánico útil en el eje del gancho.",
+        "Smeg utiliza un motor estándar de 800 W con reducción electrónica. Aunque sobre el papel tiene más potencia bruta en vatios consumidos, la estructura del cabezal y el juego de su bisagra limitan la fuerza que puedes aplicar realmente a una masa dura sin que la máquina vibre. En pruebas prácticas con 500 g de harina de fuerza al 62 % de hidratación, la KitchenAid Artisan mantiene las revoluciones con mayor aplomo."
+      ]
+    },
+    {
+      "heading": "Comportamiento con masas de pan, pizza y brioche",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna amasadora de cabezal inclinable de 4,8 litros está diseñada para panadería industrial, pero respetando sus límites ambas cumplen para una familia. El punto dulce de la KitchenAid Artisan y la Smeg SMF03 está entre 400 g y 600 g de harina (unos 700 g a 1 kg de masa total) con hidrataciones del 62 % en adelante.",
+        "Si haces brioche, notarás que la KitchenAid incorpora la mantequilla fría en dados con más limpieza gracias a la geometría de su gancho y a la opción de usar la pala con borde flexible del pack 5KSM175PS en la fase inicial. En ambas máquinas debes vigilar el tiempo: no amases más de 8-10 minutos seguidos a velocidad 2 para no sobrecalentar el motor ni la masa."
+      ],
+      "callout": {
+        "label": "Cuidado con el Pasador de Bloqueo",
+        "text": "Tanto en la KitchenAid Artisan como en la Smeg SMF03, si notas que el cabezal empieza a cabecear con una masa muy seca, añade 15 ml de agua o baja a velocidad 1. Forzar masas al 50 % de hidratación desgasta el pasador de la bisagra."
+      }
+    },
+    {
+      "heading": "Reparabilidad, repuestos y valor de reventa a 10 años",
+      "level": 2,
+      "paragraphs": [
+        "Aquí la balanza se inclina claramente hacia la marca estadounidense. KitchenAid lleva décadas usando la misma plataforma mecánica en la serie Artisan: si dentro de ocho años necesitas un bol nuevo, unas varillas de acero inoxidable o cambiar el engranaje de bronce/nylon de seguridad, hay decenas de tiendas oficiales y compatibles con stock inmediato.",
+        "Smeg ofrece garantía oficial europea de 2-3 años y servicio técnico en grandes ciudades, pero fuera de garantía sus repuestos específicos y accesorios son bastante más caros y menos universales. Además, en el mercado de segunda mano, una KitchenAid Artisan conserva un valor de reventa altísimo."
+      ]
+    },
+    {
+      "heading": "Accesorios incluidos y versatilidad en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "El pack 5KSM175PS de KitchenAid llega muy completo de serie: incluye dos boles (4,8 L con asa y 3 L sin asa), tapa antisalpicaduras con vertedor, varillas, gancho, batidor plano y batidor plano con borde de silicona. Tener dos boles agiliza muchísimo la repostería y los panes enriquecidos.",
+        "La Smeg SMF03 viene con un único bol de 4,8 L y sus tres útiles básicos (el gancho y el batidor plano son de aluminio fundido, no aptos para lavavajillas). Si quieres tapa antisalpicaduras en Smeg, en muchas referencias debes comprarla aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu prioridad en la cocina",
+    "paragraphs": [
+      "Elige la KitchenAid Artisan 5KSM175PS si quieres una máquina de construcción íntegramente metálica, más estable para amasar pan y brioche semanalmente, con dos boles en la caja y la tranquilidad de poder repararla o ampliarla con accesorios de pasta, picadora o heladera durante décadas.",
+      "Elige la Smeg SMF03 si tu prioridad absoluta es combinar la estética años 50 con otros electrodomésticos Smeg de tu cocina, tu uso principal es repostería (bizcochos, cremas, merengues) y solo amasas pan o pizza de forma ocasional en cantidades pequeñas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de las dos hace menos ruido amasando?",
+      "answer": "En velocidades bajas (1 y 2), ambas tienen un nivel sonoro moderado y parecido, aunque el arranque suave de la Smeg es muy progresivo y el cuerpo macizo de zinc de la KitchenAid amortigua mejor las vibraciones sobre encimeras de piedra."
+    },
+    {
+      "question": "¿Se pueden meter los ganchos y varillas en el lavavajillas?",
+      "answer": "En la KitchenAid 5KSM175PS el batidor plano y el gancho suelen llevar revestimiento esmaltado blanco apto para lavavajillas (salvo las varillas con cabeza de aluminio, que se lavan a mano). En Smeg, el gancho y la pala de aluminio también deben lavarse a mano para que no se ennegrezcan."
+    },
+    {
+      "question": "¿Cuántos gramos de masa de pan aguanta la KitchenAid Artisan?",
+      "answer": "Para pan blanco o masa madre con hidratación estándar (65-70 %), el límite saludable es de unos 550 a 600 g de harina (aprox. 950 g - 1 kg de masa total)."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 225,
+  "slug": "amasadoras-pan-baratas-menos-130-euros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasadoras para Pan Baratas (Menos de 130 € / $150) con Buen Par Motor",
+  "metaDescription": "Qué modelos económicos en Amazon (Cecotec Cecomixer, Clatronic KM 3709, Bomann y Taurus) resisten masas de 600–800 g de pan sin sobrecalentarse.",
+  "primaryKeyword": "amasadora pan barata menos de 130 euros",
+  "secondaryKeywords": [
+    "batidora amasadora economica masas pesadas",
+    "amasadora buena barata amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): amasadora pan barata menos de 130 euros",
+  "amazonBrandsModels": [
+    "Cecotec Cecomixer Merengue 5L",
+    "Clatronic KM 3709",
+    "Bomann KM 6009 CB",
+    "Taurus Mixing Chef Compact"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadoras económicas < 130 €",
+    "hydrationOrCapacity": "Bol 4 L – 5 L (hasta 800 g masa)",
+    "flourOrPower": "1.000 W – 1.200 W (AC)",
+    "skillLevel": "Principiante / Ocasional",
+    "bakingTime": "6 – 10 min de amasado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1752,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las amasadoras planetarias de menos de 130 € no están pensadas para cargas industriales de dos kilos, pero modelos como la Cecotec Cecomixer Merengue 5L, la Clatronic KM 3709, la Bomann KM 6009 CB y la Taurus Mixing Chef Compact amasan con solvencia hogazas de 600 a 800 g siempre que se respeten velocidades bajas (1–2) y pausas térmicas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de amasadoras económicas por debajo de 130 € en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad bol",
+      "Potencia nominal",
+      "Engranajes",
+      "Carga pan realista",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cecotec Cecomixer Merengue 5L",
+        "5 litros (inox)",
+        "1.200 W",
+        "Mixto metal/nylon",
+        "Hasta 800 g de masa",
+        "75 € – 99 €"
+      ],
+      [
+        "Clatronic KM 3709",
+        "5 litros (inox)",
+        "1.000 W",
+        "Transmisión reforzada",
+        "Hasta 750 g de masa",
+        "70 € – 95 €"
+      ],
+      [
+        "Bomann KM 6009 CB",
+        "5 litros (inox)",
+        "1.000 W",
+        "Sistema planetario estándar",
+        "Hasta 750 g de masa",
+        "69 € – 90 €"
+      ],
+      [
+        "Taurus Mixing Chef Compact",
+        "4 litros (inox)",
+        "1.000 W",
+        "Compacto para uso ligero",
+        "Hasta 600 g de masa",
+        "85 € – 115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Cecomixer Merengue 5L — Amasadora Planetaria 1.200 W",
+      "badge": "🏆 Mejor Potencia bajo 100 €",
+      "bestFor": "Panaderos caseros que hacen una hogaza semanal de 700–800 g y repostería",
+      "categorySpec": "Batidora amasadora de cabezal abatible",
+      "capacityOrSize": "Bol de acero inoxidable de 5 L",
+      "powerOrMaterial": "1.200 W | 6 velocidades + Pulse",
+      "priceRange": "75 € – 99 €",
+      "keySpecs": [
+        "Motor de 1.200 W con protector térmico automático",
+        "Bol de 5 litros con asa ergonómica y tapa antisalpicaduras",
+        "Incluye gancho amasador, varillas y mezclador de aluminio fundido",
+        "Base con ventosas de sujeción firme en encimera"
+      ],
+      "pros": [
+        "Excelente empuje en masas de pan blanco e hidrataciones medias (65%)",
+        "El asa del bol facilita muchísimo volcar la masa sobre la mesa",
+        "Repuestos de ganchos y boles fáciles de encontrar en España"
+      ],
+      "cons": [
+        "El cabezal vibra algo si se intenta amasar más de 900 g de masa densa",
+        "Nivel sonoro alto en velocidades 4 a 6"
+      ],
+      "analysis": "Dentro de la franja económica, la Cecotec Cecomixer Merengue 5L destaca por ofrecer un bol amplio con asa real y una reserva de potencia suficiente para mover masas de 500 g de harina más agua sin atascamientos. No tiene el par constante de una KitchenAid Heavy Duty ni de una Ankarsrum, pero si trabajas en velocidades 1 y 2 tras una autólisis previa de 30 minutos, desarrolla el gluten de una hogaza estándar en unos 8 minutos sin que el cabezal sufra tirones excesivos.",
+      "queryES": "Cecotec Cecomixer Merengue 5L",
+      "queryUS": "Cecotec Cecomixer 5L stand mixer"
+    },
+    {
+      "name": "Clatronic KM 3709 — Clásica Alemana Sencilla y Fiable",
+      "badge": "⚙️ Mejor Estabilidad de Chasis",
+      "bestFor": "Masas de pizza, focaccias y panes diarios de hasta 750 g",
+      "categorySpec": "Amasadora planetaria de 5 litros",
+      "capacityOrSize": "Bol de acero fino de 5 L",
+      "powerOrMaterial": "1.000 W | Regulación electrónica de velocidad",
+      "priceRange": "70 € – 95 €",
+      "keySpecs": [
+        "Control electrónico que evita caídas bruscas de revoluciones",
+        "Brazo multifunción pivotante a 35°",
+        "Gancho de aluminio fundido a presión para masas pesadas",
+        "Circuito de seguridad si se levanta el cabezal"
+      ],
+      "pros": [
+        "Arranque progresivo que no escupe la harina seca al empezar",
+        "Buena sujeción sobre encimeras de granito o silestone",
+        "Precio muy estable durante todo el año en Amazon"
+      ],
+      "cons": [
+        "El gancho tiene recubrimiento pintado: no meter en lavavajillas",
+        "Con masas muy duras (<58% hidratación) conviene dividir en dos tandas"
+      ],
+      "analysis": "La Clatronic KM 3709 es una vieja conocida de las cocinas europeas por su sencillez mecánica. Su control electrónico mantiene un giro bastante constante cuando la masa ofrece resistencia en velocidad 2, algo que se agradece al amasar masas de pizza napolitana o pan de molde con mantequilla. Si respetas el límite de unos 500 g de harina seca por ciclo y dejas descansar el motor si encadenas dos tandas, cumple sobradamente por menos de cien euros.",
+      "queryES": "Clatronic KM 3709 amasadora",
+      "queryUS": "Clatronic KM 3709 stand mixer"
+    },
+    {
+      "name": "Bomann KM 6009 CB — Alternativa Económica Muy Ligera",
+      "badge": "💰 Mejor Precio de Entrada",
+      "bestFor": "Cocinas pequeñas y usuarios que alternan bizcochos con pan ocasional",
+      "categorySpec": "Amasadora planetaria 5 L",
+      "capacityOrSize": "Bol de acero inoxidable de 5 L",
+      "powerOrMaterial": "1.000 W | 8 niveles de potencia",
+      "priceRange": "69 € – 90 €",
+      "keySpecs": [
+        "8 velocidades con función Pulse",
+        "Gancho especial para masas de levadura",
+        "Tapa transparente con boca de llenado amplia",
+        "Ventosas antideslizantes en la base"
+      ],
+      "pros": [
+        "Muy económica y ligera para guardar en un armario tras usarla",
+        "La boca de la tapa permite añadir agua o mantequilla en marcha sin parar",
+        "Fácil limpieza de todas las piezas desmontables"
+      ],
+      "cons": [
+        "Su ligereza hace que cabecee algo con masas secas de centeno",
+        "Ruido perceptible por encima de velocidad 3"
+      ],
+      "analysis": "Bomann comparte buena parte de su arquitectura práctica con Clatronic, ofreciendo en la KM 6009 CB una amasadora muy accesible para quien quiere dejar de amasar a mano sus primeras barras o brioches sin hacer un desembolso grande. Sus 8 escalones de velocidad permiten arrancar muy despacio para integrar ingredientes sin nubes de harina, aunque para panadería conviene trabajar siempre entre el nivel 1 y el 3 para proteger la transmisión.",
+      "queryES": "Bomann KM 6009 CB amasadora",
+      "queryUS": "Bomann KM 6009 stand mixer"
+    },
+    {
+      "name": "Taurus Mixing Chef Compact — Diseño Compacto para Encimeras Cortas",
+      "badge": "📐 Mejor Formato Compacto",
+      "bestFor": "Pisos pequeños y hogazas individuales de 450 a 600 g",
+      "categorySpec": "Batidora amasadora compacta",
+      "capacityOrSize": "Bol de acero inoxidable de 4 L",
+      "powerOrMaterial": "1.000 W | 6 velocidades + Pulse",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Bol de 4 litros compacto y fácil de manejar",
+        "Motor de 1.000 W con diseño reducido",
+        "Accesorios de amasado, batido y mezcla incluidos",
+        "Acabado sobrio fácil de integrar en la cocina"
+      ],
+      "pros": [
+        "Ocupa bastante menos espacio que una amasadora de 5 o 6 litros",
+        "Buena relación de giro en masas blandas como brioche o pan de leche",
+        "Servicio técnico nacional accesible en España"
+      ],
+      "cons": [
+        "Bol de 4 L justo si quieres hacer dos hogazas a la vez",
+        "No recomendable para masas pesadas de más de 600 g"
+      ],
+      "analysis": "Si tu problema no es solo el presupuesto sino el espacio en la encimera, la Taurus Mixing Chef Compact reduce el volumen de la carcasa gracias a su bol de 4 litros. Es ideal para hornear un pan de molde semanal, una masa de pizza para dos personas o bollos tiernos, donde la capacidad contenida juega a favor porque el gancho recoge mejor las pequeñas cantidades de masa sin dejar harina sin mezclar en el fondo.",
+      "queryES": "Taurus Mixing Chef Compact amasadora",
+      "queryUS": "Taurus Mixing Chef Compact"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La verdad sobre los vatios en amasadoras baratas (1.000 W vs par real)",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar una amasadora por debajo de 130 €, el primer error habitual es dejarse llevar por cifras llamativas de '1.500 W' o '1.800 W' frente a una KitchenAid de 300 W. Esas cifras en modelos económicos corresponden casi siempre a la potencia máxima absorbida de pico con motores de corriente alterna (AC) y transmisiones de engranajes mixtos, no al par mecánico continuo en el gancho.",
+        "Un motor AC rápido necesita multiplicar su fuerza mediante engranajes reductores, lo que genera calor y ruido. Por eso, una máquina económica de 1.000–1.200 W tiene fuerza de sobra para amasar una hogaza casera de 500 g de harina, pero nunca debe compararse con una amasadora de transmisión directa o motor DC de gama alta pensada para tandas diarias de dos kilos."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "En amasadoras económicas, no pases nunca de velocidad 2 (o 3 como máximo en masas muy blandas) con el gancho amasador. Las velocidades altas multiplican el desgaste de los engranajes sin amasar mejor el pan."
+      }
+    },
+    {
+      "heading": "Cómo alargar la vida útil de una amasadora económica con pan",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de averías en amasadoras de menos de 130 € no ocurren por un defecto de fábrica, sino por exigirles amasados continuos de 15 minutos con masas secas o por añadir la mantequilla fría en bloque. Con tres hábitos sencillos de obrador doméstico, estas máquinas rinden durante años sin olor a motor caliente:"
+      ],
+      "bullets": [
+        "Aplica autólisis previa: mezcla a mano en el propio bol la harina y el agua, espera 30 minutos y enciende la máquina después. La masa ya estará hidratada y ofrecerá la mitad de resistencia.",
+        "Trabaja por intervalos: amasa 4 minutos en velocidad 1–2, detén la máquina 3 minutos para que el gluten se relaje y el motor disipe calor, y amasa otros 3 o 4 minutos.",
+        "Respeta la carga máxima real: aunque el bol sea de 5 litros, mantente entre 400 g y 550 g de harina seca para panes de hidratación media (60%–68%)."
+      ]
+    },
+    {
+      "heading": "Qué masas manejan bien y dónde empiezan a sufrir",
+      "level": 2,
+      "paragraphs": [
+        "Las amasadoras de esta gama se comportan de maravilla con masas de pan blanco común, pizza al 62–65% de hidratación, pan de molde, focaccia y masas dulces tipo brioche o roscón (siempre integrando la mantequilla pomada poco a poco). En ese terreno, te ahorran el esfuerzo físico más duro y dejan la masa lista para fermentar.",
+        "Donde empiezan a mostrar sus límites es en los extremos: masas muy secas y tenaces como bagels al 52% de hidratación o pastas al huevo muy duras hacen vibrar el cabezal abatible; y masas muy líquidas al 80% con el gancho en C clásico suelen patinar en el fondo sin generar suficiente tensión, por lo que ahí conviene terminar con un par de pliegues manuales en bol."
+      ]
+    },
+    {
+      "heading": "Amasadora barata vs amasado con pliegues o panificadora",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es hacer exclusivamente hogazas rústicas de masa madre al 75–80% de hidratación una vez por semana, quizá ni siquiera necesites una amasadora planetaria: cuatro series de pliegues cada 30 minutos desarrollan el gluten con cero ruido y cero gasto. En cambio, si haces pan de molde, brioche, pizza o masas enriquecidas donde integrar grasas y huevos a mano resulta pesado y pegajoso, una amasadora de menos de 130 € amortiza su coste desde el primer mes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir tu amasadora por debajo de 130 €",
+    "paragraphs": [
+      "Fíjate en tres detalles prácticos de la ficha del producto: que el bol sea de acero inoxidable con al menos 4,5 o 5 litros (los de plástico se rayan y absorben olores), que la base cuente con ventosas potentes para no 'caminar' por la encimera y que el fabricante venda ganchos y boles de repuesto por separado.",
+      "También conviene comprobar si el gancho tiene algún recubrimiento pintado o es de acero inoxidable macizo. Si es de aluminio fundido pintado o anodizado, lávalo siempre a mano con agua templada y jabón neutro; meterlo en el lavavajillas oxida la aleación y deja una película grisácea que mancha la masa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta masa de pan puedo amasar sin riesgo en una amasadora de 100 €?",
+      "answer": "Lo más prudente es limitar cada tanda a 500 g de harina (unos 800–850 g de masa total ya hidratada). Si necesitas dos hogazas grandes, es mucho mejor hacer dos amasados seguidos dejando descansar la máquina 10 minutos entre ambos."
+    },
+    {
+      "question": "¿Por qué la masa sube por el gancho hasta el cabezal?",
+      "answer": "Es habitual en ganchos en forma de C cuando la masa está poco hidratada o demasiado fría. Para evitarlo, para la máquina cada 2–3 minutos, baja la masa con una rasqueta flexible y sube la hidratación un 2–3% si la notas muy dura."
+    },
+    {
+      "question": "¿Vale la pena comprar una amasadora barata si ya tengo panificadora?",
+      "answer": "Si tu panificadora tiene programa de solo amasado y hace panes de 700–800 g sin problema, ya cubres esa función. La amasadora planetaria solo aporta ventaja real si también quieres montar claras, cremas o mantequilla para repostería con varillas."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 154,
+  "slug": "receta-pan-leche-japones-hokkaido-shokupan-tangzhong",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Pan de Leche Japonés Hokkaido Shokupan con Tangzhong Paso a Paso",
+  "metaDescription": "Fórmula exacta en gramos para lograr la miga fibrosa tipo nube del Hokkaido Shokupan usando técnica tangzhong, amasadora y molde Pullman.",
+  "primaryKeyword": "receta hokkaido shokupan tangzhong",
+  "secondaryKeywords": [
+    "pan de leche japones esponjoso molde pullman",
+    "shokupan miga hebras"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta hokkaido shokupan tangzhong",
+  "amazonBrandsModels": [
+    "USA Pan Pullman Loaf Pan 9x4",
+    "KitchenAid Artisan 5KSM175PS"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Hokkaido Shokupan",
+    "hydrationOrCapacity": "72% hidratación total + Tangzhong",
+    "flourOrPower": "Harina de fuerza (12%–13%)",
+    "skillLevel": "Intermedio",
+    "bakingTime": "35 – 38 min a 180 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1411,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hokkaido Shokupan logra su miga algodonosa que se deshace en hebras largas combinando dos técnicas: un tangzhong cocido a 65 °C con el 6% de la harina total, un amasado intenso hasta superar la prueba de la membrana y un formado en tres o cuatro rollos en espiral dentro de un molde Pullman antes del horneado a 180 °C.",
+  "products": [
+    {
+      "name": "USA Pan Pullman Loaf Pan 9x4 — El Molde Clásico de Shokupan",
+      "badge": "🍞 Medidas exactas 23 x 10 cm",
+      "bestFor": "Hornear un shokupan de 500 g de harina con paredes rectas y cúpula alta",
+      "categorySpec": "Molde rectangular profesional con tapa deslizante",
+      "capacityOrSize": "23 x 10 x 10 cm (9x4 pulgadas)",
+      "powerOrMaterial": "Acero aluminizado con antiadherente de silicona",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Tamaño exacto calibrado para la receta estándar de 500 g de harina",
+        "Paredes altas y verticales que obligan a la masa a crecer hacia arriba",
+        "Tapa opcional incluida para versión cuadrada de sándwich japonés",
+        "Desmoldado limpio sin pegarse incluso en masas con leche y azúcar"
+      ],
+      "pros": [
+        "Logra la silueta icónica de las panaderías japonesas",
+        "Transmisión rápida del calor para una corteza fina y dorada",
+        "Sirve tanto destapado (en colinas) como tapado (cuadrado)"
+      ],
+      "cons": [
+        "Lavar siempre a mano y secar bien para evitar oxidación en los bordes",
+        "Algo más estrecho que los moldes europeos de 30 cm"
+      ],
+      "analysis": "El éxito visual y estructural del Hokkaido Shokupan depende muchísimo de la geometría del molde. Si usas un molde muy ancho y bajo, la masa se expande hacia los lados y pierde esa altura esbelta de hebras verticales. El USA Pan Pullman 9x4 (23 x 10 x 10 cm) tiene exactamente el volumen necesario para un shokupan hecho con 450–500 g de harina, permitiendo que los tres rollos de masa suban pegados unos a otros hasta coronar el molde con tres cúpulas suaves y doradas.",
+      "queryES": "USA Pan Pullman 9x4 molde",
+      "queryUS": "USA Pan Pullman Loaf Pan 9x4"
+    },
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — Amasado Fino para Masas Enriquecidas",
+      "badge": "⚙️ Ideal para brioche y shokupan",
+      "bestFor": "Integrar mantequilla fría poco a poco y lograr prueba de la membrana",
+      "categorySpec": "Amasadora planetaria de cabezal inclinable 4,8 L",
+      "capacityOrSize": "Bol 4,8 L (perfecto para 500 g de harina)",
+      "powerOrMaterial": "300 W transmisión directa en metal · Cabezal inclinable",
+      "priceRange": "480 € – 560 €",
+      "keySpecs": [
+        "Engranajes metálicos de transmisión directa para amasados largos",
+        "Bol de 4,8 L dimensionado al milímetro para tandas de 500–700 g de harina",
+        "Control de 10 velocidades para emulsionar la mantequilla sin romper el gluten",
+        "Gancho amasador recubierto fácil de limpiar"
+      ],
+      "pros": [
+        "Amasa masas blandas y pegajosas con mucha facilidad",
+        "No se calienta en exceso en ciclos de 12–15 minutos con 500 g de harina",
+        "Movimiento planetario muy eficaz para recoger los restos del fondo"
+      ],
+      "cons": [
+        "Inversión elevada si solo la quieres para panes ocasionales",
+        "El gancho en C requiere bajar la masa manualmente una o dos veces al inicio"
+      ],
+      "analysis": "Hacer shokupan a mano es un ejercicio exigente porque la masa es blanda, hidratada con leche y nata, y lleva mantequilla añadida al final. La KitchenAid Artisan 5KSM175PS trabaja en su zona de confort absoluta con esta cantidad exacta de masa (~900 g totales): sus engranajes metálicos permiten amasar en velocidad 2–3 durante 12–15 minutos hasta que la masa se despega completamente de las paredes del bol y pasa la prueba de la membrana translúcida sin calentarse demasiado.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan 5KSM175"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula exacta en gramos para un molde Pullman de 23 x 10 cm",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta está calibrada para un molde estándar de 23 x 10 x 10 cm (aproximadamente 900 g de masa final). Es fundamental respetar los pesos en báscula y usar una harina de fuerza con al menos un 12%–13% de proteína para que soporte la leche, el huevo y la mantequilla sin hundirse."
+      ],
+      "table": {
+        "caption": "Ingredientes en gramos y porcentaje panadero para Hokkaido Shokupan",
+        "headers": [
+          "Fase / Ingrediente",
+          "Peso exacto",
+          "Porcentaje sobre harina total",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "Tangzhong: Harina de fuerza",
+            "25 g",
+            "5,5%",
+            "Parte de la harina total (450 g)"
+          ],
+          [
+            "Tangzhong: Leche o agua",
+            "125 g",
+            "27,7%",
+            "Cocer a 65 °C y enfriar a 25 °C"
+          ],
+          [
+            "Masa: Harina de fuerza",
+            "425 g",
+            "94,5%",
+            "Total harina receta = 450 g"
+          ],
+          [
+            "Masa: Leche entera tibia",
+            "150 g",
+            "33,3%",
+            "A 24–26 °C"
+          ],
+          [
+            "Masa: Nata para montar (35% MG)",
+            "50 g",
+            "11,1%",
+            "Aporta la sedosidad láctea típica"
+          ],
+          [
+            "Masa: Huevo batido",
+            "50 g",
+            "11,1%",
+            "1 huevo mediano L"
+          ],
+          [
+            "Masa: Azúcar blanco",
+            "40 g",
+            "8,9%",
+            "Dulzor equilibrado y dorado"
+          ],
+          [
+            "Masa: Levadura seca instantánea",
+            "6 g",
+            "1,3%",
+            "O 18 g de levadura fresca"
+          ],
+          [
+            "Masa: Sal fina",
+            "8 g",
+            "1,8%",
+            "Añadir tras los primeros 3 min"
+          ],
+          [
+            "Masa: Mantequilla sin sal",
+            "40 g",
+            "8,9%",
+            "Fría o pomada, al final del amasado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso 1: Cocción del Tangzhong y amasado hasta la membrana",
+      "level": 2,
+      "paragraphs": [
+        "En un cazo pequeño disuelve los 25 g de harina en los 125 g de leche o agua con varillas sin grumos. Lleva a fuego medio-bajo removiendo sin parar durante 2–3 minutos hasta que espese formando surcos visibles y alcance 65 °C. Pasa la pasta a un platito, tápala a piel con film y deja que enfríe por completo.",
+        "En el bol de la amasadora mezcla el tangzhong frío con los 425 g de harina, la leche, la nata, el huevo, el azúcar y la levadura. Amasa 3 minutos en velocidad 1–2, añade la sal y sigue amasando 6–7 minutos hasta que el gluten coja cuerpo. Incorpora entonces la mantequilla en cuatro tandas pequeñas; al principio parecerá que la masa se corta, pero tras 5–6 minutos más quedará lisa, brillante, elástica y superará la prueba de la membrana sin romperse."
+      ],
+      "callout": {
+        "label": "Punto Clave",
+        "text": "Si no desarrollas el gluten al 100% antes de fermentar, el shokupan quedará como un bizcocho denso en lugar de abrirse en hebras suaves."
+      }
+    },
+    {
+      "heading": "Paso 2: Primera fermentación y el formado en tres rollos",
+      "level": 2,
+      "paragraphs": [
+        "Bolea la masa suavemente, métela en un bol ligeramente engrasado y tapa hasta que duplique su volumen (unos 60–75 minutos a 25–26 °C). Vuelca la masa sobre la encimera sin apenas harina, desgasifica con suavidad y divídela en tres porciones iguales de unos 310 g cada una. Forma tres bolas, tápalas 15 minutos para que el gluten se relaje.",
+        "Estira cada bola con rodillo en un óvalo alargado de unos 30 cm de largo por 10 cm de ancho, dobla los dos laterales hacia el centro como un tríptico y vuelve a pasar el rodillo suavemente para dejar una tira uniforme. Enrolla la tira sobre sí misma desde un extremo formando un cilindro apretado pero sin rasgar la superficie. Coloca los tres rollos juntos en el molde Pullman engrasado, con la costura hacia abajo y el sentido del enrollado alineado transversalmente."
+      ],
+      "bullets": [
+        "Pesa las tres porciones con báscula para que las tres cúpulas suban a la misma altura.",
+        "Asegúrate de sacar todas las burbujas grandes de aire con el rodillo durante el estirado.",
+        "Si vas a hornear con tapa Pullman, deja fermentar hasta que falten 2 cm para el borde; si horneas destapado, espera hasta que la masa asome 1 cm por encima del borde."
+      ]
+    },
+    {
+      "heading": "Paso 3: Segunda fermentación y horneado exacto",
+      "level": 2,
+      "paragraphs": [
+        "Cubre el molde con un paño húmedo o film engrasado y deja fermentar otros 50–70 minutos. Mientras tanto, precalienta el horno a 180 °C con calor arriba y abajo (sin ventilador fuerte, o baja a 170 °C si usas aire). Si horneas destapado, pincela la superficie con leche o huevo batido justo antes de meterlo.",
+        "Hornea en la rejilla inferior-media durante 35 a 38 minutos. A los 18 minutos, si ves que la cúpula ya está muy dorada, cubre la parte superior con un trozo suelto de papel de aluminio para que no se queme el azúcar. El pan estará listo cuando su centro alcance 93–95 °C."
+      ]
+    },
+    {
+      "heading": "Enfriado correcto para que la miga no se encoja",
+      "level": 2,
+      "paragraphs": [
+        "Saca el molde del horno y da un golpe seco de dos centímetros sobre la encimera (el truco japonés para liberar vapor interno y evitar que las paredes se hundan hacia dentro al enfriarse). Desmolda al instante sobre una rejilla y deja enfriar al menos dos horas antes de cortar.",
+        "Si lo cortas caliente, la miga húmeda del tangzhong se aplastará bajo el cuchillo; frío, podrás separar las rebanadas con los dedos en largas fibras algodonosas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir la nata (crema de leche) por más leche entera?",
+      "answer": "Sí. Si no tienes nata, pon 200 g de leche entera en total y sube la mantequilla de 40 g a 50 g para compensar la grasa láctea."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta tierno el Hokkaido Shokupan?",
+      "answer": "Gracias al tangzhong y a la grasa láctea, guardado en bolsa hermética o envuelto a temperatura ambiente se mantiene esponjoso y suave durante 4 o 5 días sin endurecerse."
+    },
+    {
+      "question": "¿Se puede hacer con masa madre en lugar de levadura seca?",
+      "answer": "Sí, sustituyendo la levadura por unos 120–140 g de masa madre dulce muy activa al 100%, reduciendo ligeramente la leche. Los tiempos de levado subirán a unas 4–5 horas por fase."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

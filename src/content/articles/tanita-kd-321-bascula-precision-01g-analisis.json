@@ -1,0 +1,232 @@
+{
+  "id": 101,
+  "slug": "tanita-kd-321-bascula-precision-01g-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Tanita KD-321 / KJ-212: Análisis de Precisión Japonesa 0.1 g para Levadura",
+  "metaDescription": "Análisis de las básculas japonesas Tanita KD-321 y KJ-212 con resolución de 0.1 g para pesar levadura seca y sal sin renunciar a 3 kg de capacidad.",
+  "primaryKeyword": "tanita kd-321 bascula precision",
+  "secondaryKeywords": [
+    "balanza japonesa 0.1g panaderia",
+    "tanita kj-212 pesar levadura sal"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): tanita kd-321 bascula precision",
+  "amazonBrandsModels": [
+    "Tanita KD-321",
+    "Tanita KJ-212",
+    "My Weigh KD-8000"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Báscula digital de doble rango",
+    "hydrationOrCapacity": "Hasta 3.000 g (KD-321) / 2.000 g (KJ-212)",
+    "flourOrPower": "Resolución 0,1 g / Modo ml agua y leche",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Respuesta inmediata"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1687,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas japonesas Tanita KD-321 y KJ-212 resuelven el mayor dilema del panadero casero: medir harina y agua en kilos sin perder precisión de décimas de gramo para levadura seca, sal o malta. La KD-321 alcanza los 3 kg con saltos de 0,1 g hasta los 300 g, ofreciendo una fiabilidad de sensor muy superior a las balanzas económicas.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de precisión para panadería casera",
+    "headers": [
+      "Modelo",
+      "Capacidad máxima",
+      "Resolución mínima",
+      "Plataforma lavable",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Tanita KD-321",
+        "3.000 g",
+        "0,1 g (0-300 g) / 0,5 g / 1 g",
+        "Acero inoxidable extraíble",
+        "2 pilas AA"
+      ],
+      [
+        "Tanita KJ-212",
+        "2.000 g",
+        "0,1 g (0-200 g) / 0,5 g / 1 g",
+        "Funda silicona lavable",
+        "2 pilas AAA"
+      ],
+      [
+        "My Weigh KD-8000",
+        "8.000 g",
+        "1 g en todo el rango",
+        "Acero inoxidable + protector",
+        "3 pilas AA / Adaptador"
+      ],
+      [
+        "Báscula joyero 0,01 g",
+        "500 g",
+        "0,01 g",
+        "Acero fijo pequeño",
+        "2 pilas AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tanita KD-321 — Doble precisión japonesa de hasta 3 kg",
+      "badge": "🏆 Referencia Panadera",
+      "bestFor": "Panaderos que quieren una sola báscula para harina, masa madre y 1,5 g de levadura",
+      "categorySpec": "Báscula digital multirango de alta precisión",
+      "capacityOrSize": "3.000 g (plataforma 15 x 15 cm)",
+      "powerOrMaterial": "Cuerpo ABS + plato de acero inoxidable extraíble",
+      "priceRange": "45 € - 58 €",
+      "keySpecs": [
+        "Resolución de 0,1 g de 0 a 300 g; 0,5 g de 300 a 1.500 g; 1 g hasta 3.000 g",
+        "Modo directo para medir mililitros de agua y leche por densidad",
+        "Plato de acero inoxidable desmontable apto para lavado rápido",
+        "Sensor de respuesta rápida sin retardo al verter harina"
+      ],
+      "pros": [
+        "Elimina la necesidad de tener una segunda minibáscula de joyero para la levadura",
+        "Lectura estable incluso cuando añades harina poco a poco con cuchara",
+        "Función tara instantánea y apagado automático prolongado"
+      ],
+      "cons": [
+        "La pantalla no es retroiluminada",
+        "Con boles muy anchos (más de 26 cm) puede tapar parcialmente el visor"
+      ],
+      "analysis": "La Tanita KD-321 es un clásico silencioso en obradores de prueba y cocinas exigentes por una razón práctica: su celda de carga japonesa detecta de inmediato variaciones de una décima de gramo sin el molesto efecto de congelación que sufren las básculas baratas cuando espolvoreas levadura seca instantánea. Su rango de 0,1 g cubre hasta los 300 gramos, más que suficiente para pesar sal, malta, levadura y pequeños prefermentos directamente sobre un plato de acero extraíble que se limpia en segundos.",
+      "queryES": "Tanita KD-321 bascula cocina precision 0.1g",
+      "queryUS": "Tanita KD-321 digital kitchen scale"
+    },
+    {
+      "name": "Tanita KJ-212 — Versión compacta con funda de silicona lavable",
+      "badge": "💡 Mejor Compacta",
+      "bestFor": "Cocinas pequeñas o masas individuales de hasta 2 kg totales",
+      "categorySpec": "Báscula digital compacta con modo micro",
+      "capacityOrSize": "2.000 g (13 x 19,6 cm)",
+      "powerOrMaterial": "Plástico ABS + funda de silicona extraíble",
+      "priceRange": "32 € - 42 €",
+      "keySpecs": [
+        "Resolución de 0,1 g hasta 200 g en modo micro",
+        "Incluye funda de silicona lavable que amortigua golpes y harina",
+        "Gancho trasero integrado para colgarla en la pared",
+        "Pantalla LCD amplia de alto contraste"
+      ],
+      "pros": [
+        "Más económica y ligera que la KD-321 manteniendo la misma fiabilidad Tanita",
+        "La funda de silicona evita que los boles metálicos resbalen al pesar",
+        "Ocupa el espacio de un cuaderno pequeño en cualquier cajón"
+      ],
+      "cons": [
+        "Tope de 2 kg que puede quedarse corto si pesas dentro de una olla de hierro o bol pesado",
+        "El cambio al modo de 0,1 g requiere pulsar el botón específico Micro"
+      ],
+      "analysis": "Si trabajas con boles ligeros de plástico o vidrio fino y raramente amasas más de un kilo de harina por tanda, la Tanita KJ-212 ofrece casi la misma precisión que la KD-321 a un precio más contenido. Su funda de silicona antideslizante resulta comodísima cuando trabajas con las manos manchadas de masa, aunque conviene vigilar el peso total del recipiente para no acercarse al límite de 2.000 gramos.",
+      "queryES": "Tanita KJ-212 bascula digital 0.1g",
+      "queryUS": "Tanita KJ-212 digital cooking scale"
+    },
+    {
+      "name": "My Weigh KD-8000 — El tanque para grandes hornadas y porcentaje panadero",
+      "badge": "🏋️ Gran Capacidad",
+      "bestFor": "Quienes amasan 2 o 3 kg de harina de golpe o trabajan con cubetas pesadas",
+      "categorySpec": "Báscula de alta capacidad con cálculo de porcentaje",
+      "capacityOrSize": "8.000 g",
+      "powerOrMaterial": "Acero inoxidable + cubierta protectora abatible",
+      "priceRange": "55 € - 69 €",
+      "keySpecs": [
+        "Capacidad masiva de 8 kg con resolución constante de 1 g",
+        "Función exclusiva de porcentaje panadero integrada en pantalla",
+        "Protector transparente abatible contra salpicaduras de harina",
+        "Permite desactivar el autoapagado para fermentaciones o autólisis largas"
+      ],
+      "pros": [
+        "Soporta ollas pesadas, boles de cerámica y amasadoras sin despeinarse",
+        "Puede funcionar enchufada a la corriente sin depender de pilas",
+        "Pantalla retroiluminada muy legible"
+      ],
+      "cons": [
+        "No mide en décimas de gramo (resolución mínima de 1 g)",
+        "Más voluminosa sobre la encimera"
+      ],
+      "analysis": "La My Weigh KD-8000 no compite en microprecisión con Tanita, sino en fuerza bruta y flujo de trabajo de obrador. Si tu prioridad es pesar tres kilos de masa dentro de un bol de acero de amasadora o calcular porcentajes panaderos sobre la marcha sin usar el móvil, es la referencia indiscutible. Sin embargo, para pesar 1,2 g de levadura seca en un poolish nocturno, la Tanita KD-321 es claramente superior.",
+      "queryES": "My Weigh KD-8000 bascula panaderia",
+      "queryUS": "My Weigh KD-8000 bakers math scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué necesitas 0,1 gramos reales en panadería casera",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula de cocina convencional con saltos de 1 gramo tiene un margen de error técnico habitual de más o menos 1 a 2 gramos en cargas bajas. En un kilo de harina eso es irrelevante, pero cuando preparas un prefermento poolish o una masa de fermentación larga en nevera que pide 1,2 gramos de levadura seca instantánea, un error de 1,5 gramos supone más del doble de fermento.",
+        "Ese desfase altera por completo los tiempos de levado: la masa duplica su volumen tres horas antes de lo previsto, se sobrefermenta mientras duermes y pierde estructura. Contar con una celda de carga calibrada a 0,1 gramos te permite clavar la dosis exacta de levadura, sal marina fina, ácido ascórbico o malta diastásica en el mismo aparato donde luego pesas el kilo de harina."
+      ],
+      "callout": {
+        "label": "Truco de Sensor",
+        "text": "Todas las básculas digitales tienen una zona muerta inicial (deadband) cerca del cero. Para pesar 0,8 g de levadura con máxima exactitud, coloca primero un vasito pequeño, pulsa TARA o añade la levadura sin ponerla a cero sobre un peso previo de 20 g."
+      }
+    },
+    {
+      "heading": "Cómo funciona el sistema multirango de la Tanita KD-321",
+      "level": 2,
+      "paragraphs": [
+        "La ingeniería de la Tanita KD-321 divide su capacidad total de 3.000 gramos en tres escalones automáticos de resolución sin que tengas que tocar ningún botón ni cambiar de modo. Desde 0 hasta 300 gramos muestra incrementos de 0,1 g; entre 300 y 1.500 gramos pasa automáticamente a intervalos de 0,5 g; y de 1.500 a 3.000 gramos trabaja en tramos de 1 g.",
+        "En la práctica diaria esto resulta sumamente fluido: pones un cuenco ligero de vidrio o plástico de 250 g, pulsas tara y pesas primero los ingredientes críticos como los 10 g de sal o los 2 g de levadura con precisión decimal. Después vuelves a pulsar tara y viertes los 600 g de harina y los 420 g de agua aprovechando la capacidad de 3 kilos."
+      ]
+    },
+    {
+      "heading": "Ergonomía, limpieza y velocidad de respuesta en la encimera",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frustrante de las básculas baratas es la lentitud de refresco de la pantalla: viertes agua lentamente y los números tardan medio segundo en actualizarse, provocando que siempre te pases treinta gramos de hidratación. Tanita monta un microprocesador con lectura casi instantánea que sigue el chorro de agua o el espolvoreo de harina en tiempo real.",
+        "El plato superior de acero inoxidable de la KD-321 gira ligeramente y se desmonta por completo en un segundo, lo que permite enjuagarlo bajo el grifo si se ha manchado de aceite, miel o masa madre sin mojar nunca la electrónica interior."
+      ],
+      "bullets": [
+        "Evita apoyar ollas recién salidas del horno directamente sobre el plato de acero para no dañar el sensor térmico interno.",
+        "Comprueba que las cuatro patas de goma apoyen sobre encimera limpia y sin migas; una sola miga debajo falsea la lectura.",
+        "Usa pilas alcalinas de buena marca para evitar caídas de voltaje cuando quede poca batería."
+      ]
+    },
+    {
+      "heading": "Tanita KD-321 vs KJ-212: diferencias reales de uso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas comparten la reputación de precisión japonesa de Tanita, están pensadas para perfiles ligeramente distintos. La KD-321 ofrece un 50 % más de capacidad máxima (3 kg frente a 2 kg), un plato de acero inoxidable más robusto e higiénico y el cambio automático a 0,1 g hasta 300 g sin pulsar teclas extra.",
+        "La KJ-212 recorta tamaño y precio sacrificando el kilo adicional de carga y sustituyendo el acero por una funda de silicona. Si sueles hacer dos hogazas medianas en la misma cubeta (unos 1.700 g de masa más el peso del bol), la KJ-212 saltará el aviso de sobrecarga; en ese escenario la KD-321 trabaja con total desahogo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía para elegir la báscula exacta según tu forma de hornear",
+    "paragraphs": [
+      "Elegir báscula de panadería consiste en evitar dos extremos incómodos: comprar una balanza de joyero de 500 g que no sirve para la harina, o comprar una báscula doméstica de 5 kg incapaz de distinguir entre 1 gramo y 2,5 gramos de levadura. La Tanita KD-321 acierta de lleno en el punto medio para quien hornea en casa entre una y dos hogazas por tanda y busca repetir resultados exactos cada semana.",
+      "Si en cambio horneas tandas grandes de tres o cuatro panes simultáneos dentro de cubetas pesadas de policarbonato o boles metálicos de amasadora, te convendrá combinar una báscula de gran capacidad como la My Weigh KD-8000 (hasta 8 kg) con una pequeña balanza de bolsillo dedicada únicamente a levadura y especias. Para el 90 % de panaderos caseros, sin embargo, tener un único aparato fiable, compacto y lavable como la KD-321 simplifica la encimera y elimina errores de dosificación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tanita KD-321 pierde la precisión de 0,1 g si pongo un bol pesado encima?",
+      "answer": "La precisión de 0,1 g se aplica al peso neto medido entre 0 y 300 g. Si colocas un bol de 400 g y pulsas tara, el rango total acumulado ya supera los 300 g y la báscula trabajará en incrementos de 0,5 g. Para pesar levadura o sal a 0,1 g, hazlo directamente sobre un vasito ligero o un papel de horno."
+    },
+    {
+      "question": "¿Para qué sirve el modo ML de las básculas Tanita?",
+      "answer": "Permite medir agua (densidad 1,00) y leche entera (densidad aproximada 1,03) mostrando mililitros en lugar de gramos. En panadería profesional es mejor trabajar siempre en gramos por porcentaje panadero, incluso para los líquidos."
+    },
+    {
+      "question": "¿Se apaga muy rápido mientras estoy preparando ingredientes?",
+      "answer": "No; cuenta con un tiempo de espera amplio antes del apagado automático para que no pierdas la tara mientras buscas el frasco de sal o abres un paquete de harina."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

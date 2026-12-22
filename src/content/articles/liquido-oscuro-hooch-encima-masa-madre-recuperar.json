@@ -1,0 +1,175 @@
+{
+  "id": 70,
+  "slug": "liquido-oscuro-hooch-encima-masa-madre-recuperar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Qué Es el Líquido Oscuro (Hooch) Encima de la Masa Madre y Cómo Recuperarla",
+  "metaDescription": "Descubre por qué aparece alcohol grisáceo cuando tu cultivo pasa hambre en la nevera, si debes mezclarlo o retirarlo y cómo reactivarlo en dos refrescos.",
+  "primaryKeyword": "liquido gris oscuro hooch masa madre",
+  "secondaryKeywords": [
+    "agua encima masa madre esta mala",
+    "como revivir masa madre con hooch"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: liquido gris oscuro hooch masa madre",
+  "amazonBrandsModels": [
+    "Kilner Sourdough Starter Set",
+    "ThermoPro TP19H"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Rescate de masa madre",
+    "hydrationOrCapacity": "Hooch (alcohol metabólico)",
+    "flourOrPower": "Reactivación 1:2:2 a 27 °C",
+    "skillLevel": "Principiante",
+    "bakingTime": "24 h a 48 h de recuperación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ese líquido grisáceo, marrón o casi negro que aparece sobre la masa madre se llama hooch y es simplemente alcohol etílico mezclado con agua producido por las levaduras cuando agotan todo el azúcar de la harina. No significa que el cultivo esté podrido: basta con decantar el líquido o removerlo y hacer dos refrescos templados para recuperarla al 100 %.",
+  "products": [
+    {
+      "name": "Kilner Sourdough Starter Set — Tarro Limpio para Rescate",
+      "badge": "🏆 Cambio de Tarro Fácil",
+      "bestFor": "Trasvasar una cucharada sana del fondo a un recipiente limpio sin arrastrar costras secas",
+      "categorySpec": "Set de 2 tarros de vidrio de boca ancha",
+      "capacityOrSize": "2 x 350 ml",
+      "powerOrMaterial": "Vidrio transparente + espátula de silicona",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Incluye dos tarros para transferir siempre el núcleo sano a un envase esterilizado",
+        "Banda elástica para comprobar si recupera la subida del 2x tras el rescate",
+        "Tapa hermética de acero para almacenar en nevera sin olores"
+      ],
+      "pros": [
+        "Permite raspar y observar el color real de la masa en el fondo",
+        "Fácil de lavar con agua caliente antes de reactivar"
+      ],
+      "cons": [
+        "Capacidad pensada para cultivos de mantenimiento de 100-150 g"
+      ],
+      "analysis": "Cuando rescatas una masa madre olvidada con hooch, lo más higiénico es tomar 20 gramos del centro limpio con una cuchara y pasarlos a un tarro nuevo y limpio como el segundo frasco del set Kilner.",
+      "queryES": "Kilner Sourdough Starter Set",
+      "queryUS": "Kilner Sourdough Starter Set"
+    },
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital Rápido",
+      "badge": "🌡️ Temperatura de Rescate",
+      "bestFor": "Medir que el agua de reactivación esté exactamente a 27-29 °C para despertar levaduras dormidas",
+      "categorySpec": "Termómetro sonda digital impermeable",
+      "capacityOrSize": "Lectura en 2-3 segundos (-50 °C a 300 °C)",
+      "powerOrMaterial": "Sonda de acero inoxidable y pantalla giratoria",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Lectura instantánea para controlar la temperatura del agua y de la masa en recuperación",
+        "Retroiluminación y base magnética para pegarlo en la nevera",
+        "Sirve también para comprobar el corazón del pan al salir del horno (96-98 °C)"
+      ],
+      "pros": [
+        "Evita quemar las levaduras con agua demasiado caliente (>40 °C)",
+        "Útil en todas las fases de la panadería casera"
+      ],
+      "cons": [
+        "Funciona con pila AAA incluida (no recargable por USB)"
+      ],
+      "analysis": "La temperatura del agua es el acelerador más seguro para revivir un cultivo lento tras semanas en nevera. Con el ThermoPro TP19H clavas los 28 °C en el agua del primer refresco sin matar las levaduras por exceso de calor.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es exactamente el hooch y por qué se vuelve gris o negro",
+      "level": 2,
+      "paragraphs": [
+        "Abrir el tarro de la nevera tras tres semanas sin hornear y encontrarse un charco de líquido oscuro con olor fuerte a cerveza rancia o acetona asusta a cualquier principiante. Sin embargo, el hooch (término inglés heredado de la destilación casera) es un subproducto completamente natural de la fermentación alcohólica.",
+        "Cuando las levaduras salvajes consumen todos los azúcares disponibles en la harina, entran en fase de latencia y dejan acumulado etanol y ácidos orgánicos en la superficie. El color grisáceo o negruzco se debe a la oxidación de los polifenoles de la harina (especialmente si alimentas con centeno o trigo integral) y a la decantación de las partículas más pesadas hacia el fondo, dejando la capa líquida oscura arriba."
+      ],
+      "callout": {
+        "label": "Señal de Alarma Real",
+        "text": "El hooch líquido gris, marrón o negro es inofensivo. Solo debes tirar tu masa madre a la basura si ves manchas peludas de moho (blanco algodonoso, verde, azul) o vetas de color rosa, naranja o rojo brillante en la superficie."
+      }
+    },
+    {
+      "heading": "¿Se mezcla con la masa o se tira antes de alimentar?",
+      "level": 2,
+      "paragraphs": [
+        "Existe un debate clásico entre panaderos sobre si decantar ese líquido por el fregadero o removerlo dentro del cultivo. La respuesta depende de qué sabor busques en tu próximo pan y de cuánta acidez acumulada tenga el tarro."
+      ],
+      "table": {
+        "caption": "Decisión técnica ante la presencia de hooch en el tarro",
+        "headers": [
+          "Aspecto del líquido",
+          "Acción recomendada",
+          "Motivo panadero"
+        ],
+        "rows": [
+          [
+            "Capa fina transparente o ámbar claro (1-2 semanas)",
+            "Remover e integrar o decantar indiferente",
+            "Contiene poca acidez; se equilibra en un solo refresco"
+          ],
+          [
+            "Capa gruesa gris oscura o negra (>3 semanas)",
+            "Verter suavemente por el fregadero (decantar)",
+            "Evita arrastrar exceso de acetona y acidez que debilitan el gluten"
+          ],
+          [
+            "Costra seca dura + líquido abajo",
+            "Retirar costra superior y tomar núcleo limpio del fondo",
+            "Las levaduras viables del fondo están protegidas del aire"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Protocolo de rescate en 3 pasos para devolverle la fuerza",
+      "level": 2,
+      "paragraphs": [
+        "No intentes hornear un pan directamente con una masa madre recién salida de la nevera que tenía hooch: su población de levaduras activas está dormida y la acidez es altísima. Sigue este protocolo de dos o tres refrescos fuera de la nevera."
+      ],
+      "bullets": [
+        "Paso 1 (Limpieza y trasvase): Escurre el líquido oscuro inclinando el tarro con cuidado. Con una cuchara limpia, toma solo 20 gramos de la masa clara del centro o del fondo (tira el resto del tarro antiguo y lávalo).",
+        "Paso 2 (Primer refresco templado 1:2:2): En un tarro limpio, mezcla esos 20 g de cultivo con 40 g de agua tibia a 28 °C y 40 g de harina (si tienes un 20 % de centeno integral, despertará mucho más rápido). Tapa sin cerrar hermético y deja a 25-27 °C durante 12 horas.",
+        "Paso 3 (Segundo refresco 1:2:2): Aunque en el primer refresco apenas haya subido, descarta hasta dejar 20 g y repite 20 g cultivo + 40 g harina + 40 g agua a 26 °C. En 4 a 6 horas debería duplicar o triplicar su volumen con aroma limpio a yogur.",
+        "Paso 4 (Verificación): Si al segundo refresco aún tarda más de 8 horas en doblar, haz un tercer refresco 1:1:1 antes de amasar tu próxima hogaza."
+      ]
+    },
+    {
+      "heading": "Por qué aparece más rápido en cultivos líquidos y cómo prevenirlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuanta más agua libre tiene una masa madre, más rápido consumen los nutrientes sus microorganismos y antes se separa el líquido en la parte superior. Una masa madre líquida al 100 % guardada en la puerta de la nevera (donde la temperatura oscila entre 6 °C y 9 °C al abrirla) suele desarrollar hooch en 7 a 10 días.",
+        "Para espaciar la aparición de hooch cuando no vas a hornear en varias semanas, guarda el tarro en la balda más fría del fondo de la nevera (a 3-4 °C, sin llegar a congelar) o aliméntala con algo menos de agua antes de guardarla (por ejemplo, al 60-70 % de hidratación), lo que ralentiza el metabolismo sin dañar las levaduras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El líquido gris oscuro huele a quitaesmaltes o acetona, es peligroso?",
+      "answer": "No es peligroso para la salud. El olor a acetona o disolvente proviene del acetato de etilo que producen las bacterias cuando hay exceso de ácido acético y alcohol por falta de alimento. Desaparece por completo tras dos refrescos limpios con harina nueva."
+    },
+    {
+      "question": "¿Puedo usar la masa madre con hooch para hacer tortitas o gofres sin refrescar?",
+      "answer": "Si el líquido es solo una capa fina clara de pocos días, puedes mezclarlo y usarlo en recetas de descarte (tortitas, bizcochos). Si lleva semanas, es gris oscuro y huele muy fuerte a acetona, es mejor decantar el líquido y hacer un refresco previo para que no amargue la receta."
+    },
+    {
+      "question": "¿Cuánto tiempo máximo aguanta una masa madre en la nevera con hooch y sigue viva?",
+      "answer": "Incluso olvidada durante 3 a 6 meses en el fondo del frigorífico bajo una capa negra de hooch, las levaduras y bacterias del fondo suelen seguir vivas en latencia y se recuperan en 48-72 horas de refrescos regulares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

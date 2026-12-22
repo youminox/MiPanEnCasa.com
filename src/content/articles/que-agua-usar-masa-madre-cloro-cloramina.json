@@ -1,0 +1,205 @@
+{
+  "id": 118,
+  "slug": "que-agua-usar-masa-madre-cloro-cloramina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Qué Agua Usar para la Masa Madre: Cloro, Cloramina y Mineralización",
+  "metaDescription": "Cómo afecta el agua del grifo al arranque de tu fermento natural, cuándo basta dejarla reposar 24 horas y cuándo conviene agua filtrada o mineral.",
+  "primaryKeyword": "que agua usar para masa madre cloro",
+  "secondaryKeywords": [
+    "agua grifo mata masa madre",
+    "cloramina agua filtrada panaderia"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: que agua usar para masa madre cloro",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Kilner Sourdough Starter Set"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Química del agua",
+    "hydrationOrCapacity": "Sin cloro / dureza media",
+    "flourOrPower": "pH neutro y minerales",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Arranque y refrescos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1272,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iniciar y mantener una masa madre vigorosa necesitas agua libre de desinfectantes y con mineralización media. El cloro libre del grifo se evapora dejando reposar el agua 24 horas en una jarra abierta, pero si tu ciudad desinfecta con cloramina —estable y no volátil— deberás usar agua filtrada con carbón activo o agua mineral embotellada.",
+  "products": [
+    {
+      "name": "Kilner Sourdough Starter Set — Tarro Fermentador de Vidrio",
+      "badge": "🫙 Kit completo para fermento",
+      "bestFor": "Controlar el crecimiento exacto de la masa madre y mantener higiene sin olores",
+      "categorySpec": "Set de tarros de vidrio con banda medidora",
+      "capacityOrSize": "2 tarros de 350 ml",
+      "powerOrMaterial": "Vidrio sodocálcico grueso + tapa acero",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Incluye dos tarros rectos fáciles de limpiar con espátula",
+        "Banda elástica graduada y termómetro adhesivo lateral",
+        "Tapa medidora de acero inoxidable y espátula de silicona",
+        "Vidrio libre de poros que no retiene restos químicos"
+      ],
+      "pros": [
+        "Paredes rectas sin cuello estrecho para limpiar y refrescar sin manchas",
+        "Permite alternar tarro limpio en cada ciclo evitando mohos en el borde",
+        "Banda elástica muy práctica para ver cuándo dobla o triplica"
+      ],
+      "cons": [
+        "350 ml resulta algo justo si haces lotes de más de dos hogazas grandes",
+        "El termómetro de tira es solo orientativo"
+      ],
+      "analysis": "Cuando estás arrancando una masa madre desde cero o depurando problemas de arranque lento por calidad del agua, la higiene del recipiente es tan importante como el agua que viertes. El Kilner Sourdough Starter Set incluye dos tarros de boca ancha y paredes rectas para poder pasar una porción de cultivo a un frasco impecable cada pocos días, reduciendo el riesgo de contaminación cruzada mientras evalúas cómo responde tu fermento.",
+      "queryES": "Kilner Sourdough Starter Set masa madre",
+      "queryUS": "Kilner sourdough starter set"
+    },
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital de Lectura Rápida",
+      "badge": "🌡️ Control térmico del refresco",
+      "bestFor": "Asegurar que el agua de refresco esté entre 25 °C y 28 °C",
+      "categorySpec": "Termómetro de sonda instantánea",
+      "capacityOrSize": "Lectura en 2-3 segundos",
+      "powerOrMaterial": "Acero inox / IP65",
+      "priceRange": "18 € - 24 €",
+      "keySpecs": [
+        "Precisión de ±0.5 °C en líquidos y masas",
+        "Pantalla retroiluminada giratoria",
+        "Sonda fina plegable",
+        "Imán trasero para nevera"
+      ],
+      "pros": [
+        "Evita quemar las levaduras salvajes con agua demasiado caliente (>40 °C)",
+        "Ayuda a mantener el fermento en la franja óptima de 26-28 °C",
+        "Útil también para medir el corazón del pan en el horno"
+      ],
+      "cons": [
+        "Usa pila AAA estándar",
+        "No debe dejarse dentro del horno durante el horneado"
+      ],
+      "analysis": "Muchas veces se culpa al cloro del grifo de una masa madre perezosa cuando el verdadero freno es térmico: agua del grifo a 12 °C en invierno ralentiza las bacterias lácticas durante horas, mientras que agua templada a ojo por encima de 42 °C debilita las levaduras. Comprobar la temperatura del agua en dos segundos con el ThermoPro TP19H garantiza refrescos consistentes todo el año.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cloro vs cloramina: por qué reposar el agua no siempre funciona",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas potabilizadoras añaden desinfectantes al agua de red para evitar patógenos en las tuberías. Tradicionalmente se ha usado cloro libre (hipoclorito), un compuesto volátil que se disipa en forma de gas si dejas el agua en una jarra destapada durante 12 a 24 horas o si la hierves unos minutos.",
+        "Sin embargo, cada vez más municipios emplean cloramina (una combinación estable de cloro y amoníaco) porque dura más tiempo en la red de distribución. La cloramina NO se evapora aunque dejes el agua una semana al aire libre ni aunque la hiervas. Si tu masa madre en fase de creación no arranca tras 4-5 días y huele apagada, consulta el boletín de calidad del agua de tu ciudad: si usan cloramina, necesitarás filtrarla con carbón activo catalítico o usar agua mineral."
+      ],
+      "callout": {
+        "label": "Matiz Importante",
+        "text": "Una masa madre ya madura y estable de varios meses suele tolerar trazas bajas de cloro del grifo sin morir, pero en los primeros 10 días de arranque desde cero los microorganismos son vulnerables y cualquier desinfectante frena el cultivo."
+      }
+    },
+    {
+      "heading": "Mineralización y dureza del agua: el efecto en el gluten y el pH",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los desinfectantes, las sales disueltas en el agua juegan un papel directo en la panificación. Los iones de calcio y magnesio presentes en aguas de dureza media (100-200 ppm) actúan como puentes iónicos que refuerzan la red de gluten y aportan nutrientes minerales a las levaduras.",
+        "En el extremo opuesto, un agua destilada o de ósmosis inversa sin remineralizar carece de sales tampón: acidifica demasiado rápido, debilita la tenacidad de la masa y produce fermentos más flácidos. Y un agua extremadamente dura (>350 ppm) puede volver el gluten demasiado tenso y frenar ligeramente la velocidad de fermentación."
+      ]
+    },
+    {
+      "heading": "Comparativa de tipos de agua para masa madre y panificación",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el agua adecuada depende de la etapa en la que se encuentre tu cultivo y de la calidad de la red local de tu vivienda."
+      ],
+      "table": {
+        "caption": "Rendimiento panadero según el tipo de agua utilizada",
+        "headers": [
+          "Tipo de agua",
+          "Cloro / Cloramina",
+          "Mineralización",
+          "Recomendación para masa madre"
+        ],
+        "rows": [
+          [
+            "Grifo directa (ciudad con cloro)",
+            "Cloro libre activo",
+            "Variable según zona",
+            "Evitar en arranque; aceptable en fermento maduro"
+          ],
+          [
+            "Grifo reposada 24 h (sin cloramina)",
+            "Cloro evaporado",
+            "Igual que red local",
+            "Muy buena y gratuita si no hay cloramina"
+          ],
+          [
+            "Jarra filtrante (carbón activo)",
+            "Elimina cloro (parcial en cloramina)",
+            "Media / algo más blanda",
+            "Buena opción diaria; cambiar filtro a tiempo"
+          ],
+          [
+            "Agua mineral embotellada (mineralización débil/media)",
+            "Cero desinfectantes",
+            "Equilibrada (50-200 mg/L)",
+            "Óptima para crear masa madre desde cero"
+          ],
+          [
+            "Agua destilada u ósmosis sin sales",
+            "Cero desinfectantes",
+            "Nula (<10 mg/L)",
+            "No recomendada: debilita gluten y acidifica rápido"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo preparar el agua perfecta para tus refrescos diarios",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas complicarte ni gastar dinero en agua embotellada para cada hornada si tu agua local es razonable. Basta aplicar una rutina sencilla que elimine volátiles y ajuste la temperatura antes de mezclar con la harina."
+      ],
+      "bullets": [
+        "Si tu zona usa cloro tradicional, llena una botella de cristal de boca ancha el día anterior y déjala destapada (cubierta solo con una gasa) sobre la encimera.",
+        "Para crear una masa madre nueva desde el día 1 al día 10, compra una garrafa de agua mineral natural de mineralización media y ve sobre seguro.",
+        "Ajusta la temperatura del agua a 26-28 °C en invierno (o 20-22 °C en verano) antes de disolver el pie de masa madre.",
+        "Nunca uses agua caliente directamente del grifo del calentador, ya que arrastra más metales y sedimentos de las tuberías."
+      ]
+    },
+    {
+      "heading": "Señales de que el agua está frenando tu masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Si refrescas con harina integral o de centeno de buena calidad a 26 °C y aun así el cultivo tarda más de 8-10 horas en doblar volumen, o desarrolla una capa grisácea sin burbujas finas, haz una prueba de control de tres días usando únicamente agua mineral embotellada.",
+        "En la mayoría de los casos en los que la cloramina estaba inhibiendo las bacterias lácticas, al tercer refresco con agua embotellada notarás burbujas uniformes, aroma láctico agradable (yogur suave o manzana) y una cúpula firme."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las jarras filtrantes tipo Brita eliminan la cloramina?",
+      "answer": "Eliminan casi el 100 % del cloro libre y mejoran el sabor, pero el carbón activo estándar de las jarras domésticas solo reduce parcialmente la cloramina porque requiere más tiempo de contacto o carbón catalítico específico. Para un arranque desde cero, es más fiable usar agua mineral embotellada."
+    },
+    {
+      "question": "¿Puedo usar agua con gas para hacer masa madre o pan?",
+      "answer": "Para el refresco diario de la masa madre no aporta ventajas reales (el CO2 disuelto es ácido carbónico que altera ligeramente el pH). En masas puntuales como tempuras o algunos panes rápidos puede aportar gas inicial, pero en fermentación natural no sustituye al trabajo de las levaduras."
+    },
+    {
+      "question": "¿Hervir el agua del grifo sirve para purificarla antes de amasar?",
+      "answer": "Hervir el agua durante 10-15 minutos elimina el cloro libre y mata microorganismos, pero concentra ligeramente los minerales y tampoco elimina la cloramina de forma eficaz. Además, tendrás que esperar a que enfríe por debajo de 30 °C antes de usarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

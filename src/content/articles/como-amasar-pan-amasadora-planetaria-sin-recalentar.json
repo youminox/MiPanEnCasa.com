@@ -1,0 +1,194 @@
+{
+  "id": 94,
+  "slug": "como-amasar-pan-amasadora-planetaria-sin-recalentar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Cómo Amasar Pan en Amasadora Planetaria Sin Sobrecalentar ni Romper el Gluten",
+  "metaDescription": "Velocidades reales (1 a 2), descansos intermedios, agua fría y control de temperatura para sacar el máximo partido a tu amasadora sin quemar el motor.",
+  "primaryKeyword": "como amasar pan en amasadora planetaria",
+  "secondaryKeywords": [
+    "velocidad amasadora panaderia",
+    "cuantos minutos amasar en kitchenaid bosch"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como amasar pan en amasadora planetaria",
+  "amazonBrandsModels": [
+    "Ankarsrum Assistent Original AKM 6230",
+    "ThermoPro TP19H"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Técnica de Amasado Mecánico",
+    "hydrationOrCapacity": "58 % - 80 % hidratación",
+    "flourOrPower": "Vel. 1-2 · Temp. < 26 °C",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "6 - 12 min efectivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1377,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para amasar pan en una amasadora planetaria sin sobrecalentar la masa ni romper el gluten, trabaja siempre entre la velocidad 1 y la 2 (máximo 20-30 % del dial), utiliza agua fría para compensar la fricción del gancho, y divide el amasado en tandas cortas de 3-4 minutos con pausas de reposo de 5-10 minutos. Detente en cuanto la masa se despegue del bol y supere los 24-26 °C.",
+  "products": [
+    {
+      "name": "Ankarsrum Assistent Original AKM 6230 — Alternativa de Cubeta Giratoria Sin Fricción",
+      "badge": "🏆 Mínimo calentamiento",
+      "bestFor": "Quienes amasan grandes tandas de pan semanalmente sin miedo a quemar engranajes planetarios",
+      "categorySpec": "Amasadora sueca de bol giratorio y rodillo",
+      "capacityOrSize": "Bol de 7 litros (hasta 5 kg de masa)",
+      "powerOrMaterial": "1500 W · Aluminio fundido y acero inoxidable",
+      "priceRange": "680 € - 790 €",
+      "keySpecs": [
+        "El bol gira por abajo mientras un rodillo o gancho estira la masa suavemente",
+        "Prácticamente no recalienta la masa por fricción mecánica",
+        "Soporta desde 500 g hasta 3 kg de harina sin vibrar"
+      ],
+      "pros": [
+        "Amasado mucho más respetuoso con la temperatura de la masa que una planetaria",
+        "Motor de 1500 W en la base que no fuerza ningún cabezal abatible"
+      ],
+      "cons": [
+        "Precio elevado y curva de aprendizaje distinta al gancho clásico"
+      ],
+      "analysis": "Si has llegado a este artículo porque tu planetaria actual se calienta al tacto o sube la masa por encima de 28 °C en verano, la Ankarsrum Assistent Original representa el cambio de arquitectura definitivo. Al girar el bol abierto desde la base y trabajar la masa con rodillo y espátula raspadora lateral, el rozamiento se reduce drásticamente y el motor apenas sufre.",
+      "queryES": "Ankarsrum Assistent Original AKM 6230",
+      "queryUS": "Ankarsrum Assistent Original mixer"
+    },
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital para Controlar la Masa",
+      "badge": "🌡️ Control térmico",
+      "bestFor": "Vigilar que la masa no pase de 26 °C al salir del gancho",
+      "categorySpec": "Termómetro digital de lectura rápida",
+      "capacityOrSize": "Rango -50 °C a 300 °C",
+      "powerOrMaterial": "Sonda de acero inox impermeable",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Lectura en 2-3 segundos al pinchar el centro de la bola de masa",
+        "Ayuda a calcular la temperatura exacta del agua fría antes de empezar",
+        "Útil también para verificar el horneado interno a 96 °C"
+      ],
+      "pros": [
+        "Evita fermentaciones desbocadas por masa caliente",
+        "Muy fácil de limpiar tras pinchar la masa cruda"
+      ],
+      "cons": [
+        "Requiere pila AAA estándar"
+      ],
+      "analysis": "No puedes controlar la fricción a ojo. Pinchar el corazón de la masa con el ThermoPro TP19H justo al terminar el amasado te muestra en segundos cuántos grados ha subido respecto al agua inicial, permitiéndote ajustar el hielo o el agua de nevera en tu próxima receta.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las amasadoras planetarias recalientan y castigan la masa",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una amasadora de espiral profesional (donde tanto la espiral como la artesa giran en sincronía) o del amasado manual, una batidora planetaria doméstica concentra toda la energía mecánica en un único gancho que gira rápido en círculos excéntricos contra un bol inmóvil.",
+        "Ese rozamiento continuo contra las paredes de acero y el estiramiento repetitivo generan un factor de fricción alto: en apenas 10 minutos de máquina, la temperatura de la masa puede subir entre 6 °C y 10 °C. Si partes de agua del grifo a 20 °C en una cocina a 24 °C, terminarás con una masa a 30 °C que fermentará demasiado rápido, se volverá pegajosa y perderá aromas complejos. Además, un exceso de velocidad oxida los carotenoides de la harina (blanqueando la miga y borrando sabor a cereal) y puede llegar a desgarrar las cadenas de gluten."
+      ]
+    },
+    {
+      "heading": "Regla de velocidades reales: del 1 al 2 (y cuándo parar)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos manuales de robots de cocina sugieren amasar en velocidad 3 o 4, pero en panadería casera esa es la vía rápida para recalentar los engranajes del cabezal y sobrebatir la masa. KitchenAid, Bosch y Kenwood coinciden en sus notas técnicas para masas de levadura en limitar el trabajo pesado a las velocidades más bajas."
+      ],
+      "table": {
+        "caption": "Guía de velocidades y tiempos seguros en amasadora planetaria (escala típica 1 a 10)",
+        "headers": [
+          "Fase del amasado",
+          "Velocidad recomendada",
+          "Duración por tanda",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "1. Mezclado inicial (Frasage)",
+            "Velocidad 1 (mínima)",
+            "2 - 3 minutos",
+            "Hidratar harina sin levantar nube ni forzar motor"
+          ],
+          [
+            "2. Autólisis (opcional, máquina apagada)",
+            "Parada (bol tapado)",
+            "25 - 45 minutos",
+            "Ahorrar un 50 % del tiempo de amasado mecánico"
+          ],
+          [
+            "3. Desarrollo de gluten",
+            "Velocidad 2",
+            "4 - 6 minutos",
+            "Alinear gluten hasta que la masa limpie paredes"
+          ],
+          [
+            "4. Integración de mantequilla (Brioche)",
+            "Velocidad 2 (subir a 3 solo 1 min final)",
+            "5 - 8 minutos",
+            "Emulsionar grasa sin fundirla por calor"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El método de intervalos + autólisis para cuidar motor y gluten",
+      "level": 2,
+      "paragraphs": [
+        "El truco más eficaz para lograr una masa sedosa con prueba de membrana perfecta sin castigar la amasadora consiste en sustituir la fuerza bruta continua por tiempo de reposo. Cuando dejas reposar la harina y el agua mezcladas 30 minutos antes de añadir la sal y la levadura (autólisis), el gluten empieza a formarse solo.",
+        "Después, en lugar de dejar el gancho funcionando 14 minutos seguidos, aplica tandas cortas:"
+      ],
+      "bullets": [
+        "Amasa 3 o 4 minutos en velocidad 2 y apaga la máquina.",
+        "Tapa el bol con un gorro de ducha o paño húmedo y deja descansar la masa 8-10 minutos.",
+        "Enciende de nuevo otros 2-3 minutos en velocidad 2: verás que la masa se despega del bol en cuestión de segundos con una suavidad espectacular.",
+        "Si la masa ya forma una bola lisa o pasa la prueba de la ventana al 80 %, termina el desarrollo con dos pliegues en el bol durante la fermentación en bloque."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si notas que la masa se queda pegada abajo y el gancho solo gira en círculo sin arrastrarla, no subas a velocidad 5: para la máquina, despega el fondo con una espátula o añade solo una pizca de harina/sal si toca, y vuelve a velocidad 2."
+      }
+    },
+    {
+      "heading": "Cómo calcular el agua fría para compensar el calor de la máquina",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura ideal de salida de una masa de pan estándar se sitúa entre 23 °C y 25 °C (y entre 22 °C y 24 °C para brioches con mantequilla). Como sabes que la amasadora planetaria va a aportar unos 7-8 °C extra por fricción durante 8 minutos, debes empezar con agua más fría de la que usarías amasando a mano.",
+        "En invierno suele bastar con agua del grifo fresca (14-16 °C), pero en verano con cocinas a 26-28 °C necesitarás usar agua directamente de la nevera (4-6 °C) o incluso sustituir un 10-15 % del peso del agua por cubitos de hielo picado al mezclar en tandas largas de brioche o panettone."
+      ]
+    },
+    {
+      "heading": "Señales de que estás rompiendo el gluten (sobreamasado)",
+      "level": 2,
+      "paragraphs": [
+        "Amasar de más en máquina es un defecto real y bastante frecuente con harinas de fuerza media o espelta. Justo después de alcanzar su punto óptimo (masa brillante, elástica, que hace 'clac' contra las paredes del bol), si sigues batiendo cinco minutos más empezarás a notar el fenómeno inverso.",
+        "La masa pierde tensión de golpe, se vuelve pegajosa otra vez, empieza a pegarse al fondo del bol en forma de pasta húmeda y se desgarra en hilos cortos si intentas estirarla con los dedos. En ese punto el daño en la red proteica es difícil de revertir: lo mejor es parar de inmediato, darle un reposo largo en frío de una hora y realizar pliegues muy suaves para intentar recuperar algo de estructura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la masa se sube por el gancho hasta arriba en mi planetaria?",
+      "answer": "Es normal cuando la masa ya está cohesionada o si es ligeramente firme. Para evitar que llegue al cabezal, no llenes el bol por encima de la capacidad recomendada (máximo 800-1000 g de harina en boles de 4,5-5 L), para la máquina cada 3 minutos para bajarla con la mano y trabaja en velocidad 1 o 2."
+    },
+    {
+      "question": "¿Es malo que el cabezal de la amasadora se ponga tibio?",
+      "answer": "Que la carcasa metálica superior se temple tras 8-10 minutos es normal porque transmite el calor del motor. Sin embargo, si quema al tacto, huele a barniz eléctrico o el cabezal cabezea violentamente, estás usando demasiada masa seca o una velocidad demasiado baja/alta para ese motor."
+    },
+    {
+      "question": "¿Qué gancho amasa mejor: en forma de C o en espiral?",
+      "answer": "El gancho en espiral (tipo Kenwood o Bosch OptiMUM) empuja la masa hacia abajo evitando que trepe tanto por el eje y desarrolla el gluten más rápido con menos vueltas. El gancho en forma de C clásico (KitchenAid Artisan) tiende a envolver más la masa, por lo que agradece pausas cortas para reacomodar la bola."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

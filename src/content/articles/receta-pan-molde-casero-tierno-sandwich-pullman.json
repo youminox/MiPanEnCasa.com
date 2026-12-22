@@ -1,0 +1,216 @@
+{
+  "id": 240,
+  "slug": "receta-pan-molde-casero-tierno-sandwich-pullman",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Pan de Molde Casero Tipo Sándwich en Molde Cerrado Pullman Paso a Paso",
+  "metaDescription": "Proporciones exactas según el volumen de tu molde Pullman para hornear rebanadas cuadradas de miga uniforme que no se desmigajan al untar.",
+  "primaryKeyword": "receta pan de molde casero tierno",
+  "secondaryKeywords": [
+    "pan sandwich molde pullman tapa",
+    "pan lactal casero esponjoso"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan de molde casero tierno",
+  "amazonBrandsModels": [
+    "USA Pan Pullman Loaf Pan 9x4",
+    "De Buyer Molde Pan con Tapa"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan de molde Pullman",
+    "hydrationOrCapacity": "66% líquidos (leche + agua)",
+    "flourOrPower": "Harina de fuerza + mantequilla",
+    "skillLevel": "Principiante / Intermedio",
+    "bakingTime": "35 – 38 min a 190 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener un pan de molde Pullman cuadrado, tierno y sin huecos bajo la tapa, debes calcular el peso exacto de masa según el volumen del molde (aproximadamente 1 g de masa por cada 2,4–2,5 cm³), amasar hasta lograr una membrana fina y meter el molde al horno cuando la masa fermentada alcance unos 2 cm por debajo del borde.",
+  "products": [
+    {
+      "name": "USA Pan Pullman Loaf Pan 9x4 — Molde Acero Aluminizado con Tapa",
+      "badge": "🏆 Estándar para Sándwich Cuadrado",
+      "bestFor": "Hornear rebanadas cuadradas uniformes de 10x10 cm con desmolde limpio",
+      "categorySpec": "Molde Pullman 23 x 10 x 10 cm con tapa deslizante",
+      "capacityOrSize": "23 x 10 x 10 cm (~2.300 cm³ / para ~900 g masa)",
+      "powerOrMaterial": "Acero aluminizado corrugado + silicona Americoat",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Tapa deslizante que sella la parte superior para pan cuadrado",
+        "Superficie corrugada que evita que los laterales se peguen",
+        "Recubrimiento Americoat libre de PTFE y PFOA",
+        "Resiste hasta 230 °C con distribución térmica muy homogénea"
+      ],
+      "pros": [
+        "El pan sale limpio del molde sin necesidad de forrar con papel",
+        "Bordes rectos y corteza fina y dorada en las cuatro caras",
+        "También se puede usar sin tapa para pan de molde tradicional abovedado"
+      ],
+      "cons": [
+        "Hay que engrasar ligeramente el interior de la tapa para que no se pegue si sube mucho",
+        "Lavar siempre a mano y secar en horno templado tras usar"
+      ],
+      "analysis": "El USA Pan Pullman de 9x4 pulgadas es la medida universal de obrador doméstico. Sus 2.300 cm³ alojan con precisión una hogaza de ~900 gramos de masa, generando rebanadas cuadradas idénticas a las del mejor pan de sándwich japonés o inglés, pero con un sabor a mantequilla real y cero conservantes.",
+      "queryES": "USA Pan Pullman Loaf Pan 9x4",
+      "queryUS": "USA Pan Pullman Loaf Pan 9x4 with cover"
+    },
+    {
+      "name": "De Buyer Molde Pan con Tapa — Molde Clásico Francés de Acero",
+      "badge": "🥖 Alternativa Europea Robusta",
+      "bestFor": "Quienes buscan un molde de acero grueso para panes de molde y brioche",
+      "categorySpec": "Molde rectangular con tapa corredera",
+      "capacityOrSize": "25 x 10 x 10 cm o 30 x 10 x 10 cm",
+      "powerOrMaterial": "Acero azul / antiadherente profesional",
+      "priceRange": "35 € – 49 €",
+      "keySpecs": [
+        "Chapa gruesa de inercia térmica profesional",
+        "Tapa corredera rígida que no se comba con el empuje de la masa",
+        "Corteza muy regular y bien caramelizada",
+        "Disponible en largos de 25 cm y 30 cm"
+      ],
+      "pros": [
+        "Construcción muy sólida pensada para durar décadas",
+        "Ideal tanto para pan lactal tierno como para pan de centeno de molde",
+        "Tapa fácil de deslizar para comprobar el punto de fermentación"
+      ],
+      "cons": [
+        "Los modelos de acero sin recubrimiento requieren engrasado generoso",
+        "Más pesado que un molde de chapa fina"
+      ],
+      "analysis": "Si prefieres dimensiones europeas algo más largas (25 o 30 cm), el molde Pullman de De Buyer ofrece una rigidez estructural impecable. Cuando una masa de pan de fuerza empuja hacia arriba dentro de un molde cerrado, la presión es notable; la tapa corredera gruesa de De Buyer mantiene la escuadra perfecta sin levantarse por las esquinas.",
+      "queryES": "De Buyer molde pan con tapa pullman",
+      "queryUS": "De Buyer pullman loaf pan with lid"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La fórmula matemática del molde Pullman: cómo no quedarte corto ni rebosar",
+      "level": 2,
+      "paragraphs": [
+        "El mayor problema al hacer pan de molde en recipiente cerrado es adivinar cuánta masa cabe. Si pones poca masa, el pan no llega a tocar la tapa y sale un rectángulo pequeño con esquinas redondeadas; si pones demasiada, la masa empuja la tapa, se desborda por las ranuras y queda una miga comprimida y apelmazada.",
+        "La regla exacta de panadería es calcular el volumen interior de tu molde (Largo × Ancho × Alto en centímetros) y dividir ese volumen entre 2,4 o 2,5. Para un molde estándar de 23 × 10 × 10 cm (2.300 cm³), el peso ideal es de 900 a 940 gramos de masa total."
+      ],
+      "callout": {
+        "label": "Fórmula Rápida",
+        "text": "Peso de masa (g) = (Largo × Ancho × Alto en cm) ÷ 2,45. Si tu molde es de 30 × 10 × 10 cm (3.000 cm³), multiplica la receta por 1,35 para obtener unos 1.225 g de masa."
+      }
+    },
+    {
+      "heading": "Ingredientes exactos para molde estándar de 23x10x10 cm (~920 g masa)",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula combina leche entera y agua para lograr una miga tierna que no se desmigaja al untar mantequilla fría, pero con la estructura suficiente para cortar rebanadas finas."
+      ],
+      "table": {
+        "caption": "Fórmula en gramos para 1 pan de molde Pullman de ~920 g",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "% panadero",
+          "Función en la miga"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza (12–13% prot.)",
+            "500 g",
+            "100%",
+            "Estructura firme para rebanar"
+          ],
+          [
+            "Leche entera templada",
+            "180 g",
+            "36%",
+            "Ternura, sabor y corteza fina"
+          ],
+          [
+            "Agua",
+            "145 g",
+            "29%",
+            "Ligereza y alveolado fino uniforme"
+          ],
+          [
+            "Mantequilla sin sal pomada",
+            "45 g",
+            "9%",
+            "Flexibilidad de rebanada al doblar"
+          ],
+          [
+            "Azúcar o miel",
+            "25 g",
+            "5%",
+            "Color dorado y retención de humedad"
+          ],
+          [
+            "Sal fina",
+            "10 g",
+            "2%",
+            "Sabor y control de la levadura"
+          ],
+          [
+            "Levadura seca instantánea",
+            "5 g (ó 15 g fresca)",
+            "1%",
+            "Subida regular en el molde"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Amasado fino y formado en rollo apretado sin bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "Amasa todos los ingredientes excepto la mantequilla durante 5 minutos. Incorpora la mantequilla blanda en dos tandas y continúa amasando otros 6–8 minutos en máquina (o amasado francés a mano) hasta superar la prueba de la membrana sin que se rompa. Un gluten bien desarrollado es clave para que las rebanadas sean elásticas y no se rompan al morder.",
+        "Tras fermentar en bloque unos 60 minutos hasta doblar volumen, vuelca la masa sobre la mesa, desgasifica suavemente con rodillo formando un rectángulo del mismo ancho que el largo de tu molde (22–23 cm) y enrolla de arriba abajo presionando cada vuelta para expulsar burbujas grandes de aire. Coloca el cilindro en el molde ligeramente engrasado con el cierre hacia abajo."
+      ]
+    },
+    {
+      "heading": "El punto exacto para cerrar la tapa y hornear",
+      "level": 2,
+      "paragraphs": [
+        "Deja fermentar el pan dentro del molde con la tapa abierta o apenas apoyada (sin cerrar) hasta que la cúpula de la masa suba hasta 2 centímetros por debajo del borde superior del molde. Ese margen es vital: durante los primeros 10 minutos de horno el pan dará su último estirón ('oven spring') hasta llenar las cuatro esquinas superiores sin deformarse."
+      ],
+      "bullets": [
+        "Engrasa la cara interior de la tapa deslizante con una película mínima de mantequilla o aceite antes de cerrarla.",
+        "Hornea a 190 °C (calor arriba y abajo, sin ventilador si es posible) durante 35 a 38 minutos hasta que la temperatura interna llegue a 93–94 °C.",
+        "Si quieres comprobar el color o lograr una corteza superior más crujiente, retira la tapa los últimos 5 minutos de cocción."
+      ]
+    },
+    {
+      "heading": "Desmolde inmediato y reposo para corte perfecto",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto salga del horno, desliza la tapa para abrirla y vuelca el pan inmediatamente sobre una rejilla metálica. Nunca dejes enfriar un pan de molde dentro de su recipiente cerrado, porque el vapor atrapado empapará los laterales y dejará una corteza húmeda y arrugada.",
+        "Deja enfriar por completo durante al menos 2 horas y media antes de rebanar con cuchillo de sierra largo. Guardado en bolsa hermética a temperatura ambiente se mantiene tierno 4–5 días, y congelado ya cortado en rebanadas te soluciona los desayunos de todo el mes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me quedan agujeros grandes debajo de la corteza superior?",
+      "answer": "Suele ocurrir por atrapar aire al enrollar la masa sin presionar bien con el rodillo o por cerrar la tapa cuando el pan aún estaba demasiado bajo (a más de 3 cm del borde)."
+    },
+    {
+      "question": "¿Puedo hacer esta misma receta en un molde abierto sin tapa?",
+      "answer": "Sí, exactamente con las mismas cantidades. Solo deja levar la masa hasta que sobrepase 1–2 cm el borde del molde antes de hornear a 190 °C durante 35 minutos para conseguir el clásico copete redondo."
+    },
+    {
+      "question": "¿Cómo evito que la masa levante la tapa deslizante dentro del horno?",
+      "answer": "Si la masa ha subido demasiado antes de entrar al horno (tocando ya la tapa), no esperes más y hornea al instante. Para la próxima vez, cierra la tapa a 2–2,5 cm del borde o reduce la masa un 5%."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 37,
+  "slug": "amasado-frances-bertinet-masas-humedas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasado Francés (Bertinet / Slap & Fold) para Masas Húmedas Sin Pegotes",
+  "metaDescription": "Aprende la técnica manual de Richard Bertinet para desarrollar gluten en masas al 70%–80% sin caer en la trampa de echar harina sobre la encimera.",
+  "primaryKeyword": "amasado frances bertinet paso a paso",
+  "secondaryKeywords": [
+    "slap and fold masas pegajosas",
+    "amasar sin anadir harina extra"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: amasado frances bertinet paso a paso",
+  "amazonBrandsModels": [
+    "OXO Good Grips Rasqueta Acero Inox",
+    "De Buyer Rasqueta Flexible Cornet"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasado Manual",
+    "hydrationOrCapacity": "70 % – 80 % hidratación",
+    "flourOrPower": "Sin harina en mesa",
+    "skillLevel": "Principiante – Intermedio",
+    "bakingTime": "6 – 10 min de trabajo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El amasado francés o método Bertinet (slap & fold) permite trabajar masas húmedas del 70 % al 80 % sin añadir harina a la encimera: consiste en levantar la masa por los laterales, golpear la parte inferior contra la mesa limpia, estirar hacia ti y doblar la parte superior sobre sí misma en un movimiento rítmico que atrapa aire y organiza el gluten en 6 a 10 minutos.",
+  "products": [
+    {
+      "name": "OXO Good Grips Rasqueta de Acero Inoxidable — Cortadora y limpiadora de mesa",
+      "badge": "🔪 Imprescindible en encimera",
+      "bestFor": "Recoger restos de masa húmeda de la encimera durante el amasado Bertinet y dividir piezas con corte limpio.",
+      "categorySpec": "Rasqueta rígida de panadero",
+      "capacityOrSize": "Hoja de 15 cm con regla grabada",
+      "powerOrMaterial": "Acero inoxidable · Mango antideslizante",
+      "priceRange": "13 € – 18 €",
+      "keySpecs": [
+        "Borde recto afilado en ángulo seguro para raspar la mesa sin rayar granito ni silestone",
+        "Mango ancho de goma que no resbala incluso con las manos manchadas de masa",
+        "Escala en centímetros y pulgadas útil para dividir porciones"
+      ],
+      "pros": [
+        "Permite despegar la masa cada 2 minutos sin añadir ni un gramo de harina extra",
+        "Peso equilibrado y muy duradera"
+      ],
+      "cons": [
+        "Al ser rígida no se adapta a boles curvos (para eso hace falta una flexible)"
+      ],
+      "analysis": "En el amasado Bertinet está prohibido espolvorear harina sobre la encimera, pero eso no significa que la masa no vaya a pegarse ligeramente en los primeros dos minutos. La rasqueta metálica OXO Good Grips es tu seguro de vida: cuando la masa se agarre a la piedra o madera, pasas la hoja a ras en un solo gesto, la reúnes en bola y sigues golpeando sin perder la hidratación original.",
+      "queryES": "OXO Good Grips rasqueta panadero",
+      "queryUS": "OXO Good Grips Dough Scraper"
+    },
+    {
+      "name": "De Buyer Rasqueta Flexible Cornet — Lengua curva para vaciar el bol",
+      "badge": "🥣 Limpieza total del bol",
+      "bestFor": "Volcar masas pegajosas al 75 %–80 % sobre la mesa limpia sin dejar la mitad pegada a las paredes del recipiente.",
+      "categorySpec": "Rasqueta flexible curva de polietileno",
+      "capacityOrSize": "12 cm x 9,5 cm",
+      "powerOrMaterial": "Polietileno rígido-flexible apto para alimentos",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Borde curvo que copia el radio de cualquier bol de acero o plástico",
+        "Resiste temperaturas de hasta 100 °C",
+        "Ligera y muy económica"
+      ],
+      "pros": [
+        "Aprovecha hasta el último gramo de masa hidratada",
+        "Sirve también para limpiar los dedos antes de lavarte las manos"
+      ],
+      "cons": [
+        "No sirve para cortar porciones de masa firme ni raspar costras secas"
+      ],
+      "analysis": "Antes de empezar el amasado francés, necesitas sacar la masa del bol de autólisis sin romperla ni dejar restos. La rasqueta curva De Buyer abraza la pared del cuenco y desliza toda la masa de golpe sobre la encimera. Además, al terminar el amasado, con su borde curvo recoges la masa limpia de la mesa en segundos.",
+      "queryES": "De Buyer rasqueta flexible panaderia",
+      "queryUS": "De Buyer Flexible Dough Scraper"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La trampa de añadir harina en la encimera (y por qué arruina el pan)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien intenta amasar por primera vez una masa al 75 % de hidratación con el método tradicional de empujar con el talón de la mano, la masa se pega a los dedos y a la mesa en cinco segundos. El instinto inmediato es echar puñados de harina sobre la encimera para poder manejarla.",
+        "Ese reflejo destruye la receta. Añadir apenas 60 o 70 g de harina extra sobre una masa de 500 g baja la hidratación real del 75 % al 66 % y deja trozos de harina cruda mal integrados en la miga. El resultado es un pan mucho más apretado y seco. El amasado francés de Richard Bertinet funciona justo al revés: usa la propia pegajosidad inicial de la masa contra la mesa limpia como punto de agarre para estirar y plegar el gluten."
+      ]
+    },
+    {
+      "heading": "Paso a paso del amasado Bertinet sin perder la calma",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja sobre una encimera totalmente limpia y seca (granito, mármol, acero o madera sin barnices frágiles). No pongas aceite ni harina. Vuelca la masa hidratada y sigue esta secuencia de cuatro tiempos:"
+      ],
+      "bullets": [
+        "1. Agarre lateral: Introduce los dedos de ambas manos por debajo de los costados de la masa, dejando los pulgares arriba para sostenerla sin apretar.",
+        "2. Golpe (Slap): Levanta la masa unos 20 cm y golpea con suavidad la parte delantera contra la mesa, dejando que el resto quede sujeto entre tus manos.",
+        "3. Estirado y giro de muñecas: Mientras tiras ligeramente hacia ti para alargar la masa, gira las muñecas hacia adelante y deposita la solapa que tienes en las manos sobre la parte pegada a la encimera, atrapando una bolsa de aire dentro.",
+        "4. Despegue y rotación: Suelta rápido, gira la masa 90 grados recogiendo de nuevo por debajo y repite el ciclo a un ritmo constante de un golpe por segundo."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "La clave es la velocidad del contacto: si dudas y dejas las manos quietas sobre la masa, se pegará. Si el movimiento es fluido y rápido, la propia tensión elástica despega la masa de tus dedos."
+      }
+    },
+    {
+      "heading": "La evolución de la masa minuto a minuto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes abandonan el amasado francés en el minuto 2 convencidos de que su receta tiene demasiada agua. Entender cómo cambia la masa visualmente durante esos diez minutos evita que tires la toalla antes de que cuaje el gluten."
+      ],
+      "table": {
+        "caption": "Qué debes ver y sentir durante el amasado Bertinet (masa al 75 %)",
+        "headers": [
+          "Momento",
+          "Aspecto de la masa",
+          "Sensación en las manos y qué hacer"
+        ],
+        "rows": [
+          [
+            "Minuto 0 – 2",
+            "Blanda, rugosa, se desparrama al caer",
+            "Se pega mucho a la mesa y dedos. Usa la rasqueta para reunirla si se extiende"
+          ],
+          [
+            "Minuto 3 – 5",
+            "Empieza a agruparse en una pieza continua",
+            "Se despega sola de la mesa con cada golpe; las manos se limpian casi solas"
+          ],
+          [
+            "Minuto 6 – 8",
+            "Superficie más lisa, aparecen burbujitas bajo la piel",
+            "Ofrece resistencia elástica al estirarla; hace un 'clack' limpio al golpear"
+          ],
+          [
+            "Minuto 9 – 10",
+            "Bola tersa, sedosa y brillante que mantiene forma",
+            "Al dejarla en la mesa se sostiene alta. Lista para fermentar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Errores frecuentes que impiden que la masa coja cuerpo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es aplastar la masa contra la mesa en lugar de envolverla. Si en el paso de plegado aprietas con las palmas hacia abajo, rompes los hilos de gluten que acabas de alinear y vuelves a generar pegajosidad. Tus manos deben actuar como tenazas ligeras que solo sostienen y voltean.",
+        "El segundo error es amasar una masa demasiado grande de golpe. Si preparas dos kilos de masa al 78 % de hidratación, te costará muchísimo levantarla con ritmo. Divide la masa en dos bolas de 750-900 g, amásalas por separado durante 6 minutos y luego únelas en la cubeta de fermentación."
+      ]
+    },
+    {
+      "heading": "Cuándo combinar Bertinet con descansos cortos",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta agotar los brazos con diez minutos seguidos si la masa se resiste o empieza a calentarse por encima de 26 °C. Una estrategia muy eficaz en obrador casero es hacer dos tandas de 3 minutos de amasado Bertinet separadas por un descanso de 10 minutos con la masa tapada bajo un bol boca abajo.",
+        "Durante esos diez minutos de pausa, el gluten se relaja y termina de hidratarse; cuando vuelvas a golpear la masa en la segunda tanda, notarás que adquiere una textura sedosa en apenas dos minutos más."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el amasado francés para masas con mucha mantequilla como el brioche?",
+      "answer": "Sí, de hecho es uno de los mejores métodos manuales para incorporar mantequilla en cubos en un brioche o roscón. Primero amasas con Bertinet la masa magra 5 minutos hasta tener gluten, luego aplastas la mantequilla encima y sigues golpeando y plegando hasta que se absorba por completo."
+    },
+    {
+      "question": "¿Qué hago si mis manos quedan totalmente cubiertas de masa y no puedo soltarla?",
+      "answer": "No te laves con agua todavía porque perderás masa. Usa la rasqueta metálica o flexible para raspar el exceso de masa de tus dedos y devolverlo a la bola principal, limpia los restos secos con un poco de harina frotando las manos sobre el fregadero y continúa."
+    },
+    {
+      "question": "¿Puedo hacer amasado francés sobre un tapete de silicona?",
+      "answer": "No funciona bien. El tapete de silicona es demasiado ligero y se levanta pegado a la masa con cada golpe. Necesitas una superficie pesada y fija como granito, cuarzo, mármol, acero o una tabla gruesa de madera maciza sujeta con un paño húmedo debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

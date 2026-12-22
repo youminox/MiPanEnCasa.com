@@ -1,0 +1,192 @@
+{
+  "id": 158,
+  "slug": "masa-madre-huele-acetona-alcohol-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Por Qué la Masa Madre Huele a Acetona o Quitaesmalte y Cómo Corregirlo",
+  "metaDescription": "El olor a disolvente indica estrés por hambre y acumulación de acetato de etilo: protocolo de dos refrescos altos (1:4:4) para restaurar el aroma a yogur.",
+  "primaryKeyword": "masa madre huele a acetona quitaesmalte",
+  "secondaryKeywords": [
+    "olor vinagre fuerte masa madre",
+    "corregir fermento hambriento"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: masa madre huele a acetona quitaesmalte",
+  "amazonBrandsModels": [
+    "Kilner Sourdough Starter Set",
+    "My Weigh KD-8000"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Diagnóstico Masa Madre",
+    "hydrationOrCapacity": "Refresco 1:4:4 o 1:5:5",
+    "flourOrPower": "Temperatura 24 °C – 26 °C",
+    "skillLevel": "Principiante a Intermedio",
+    "bakingTime": "2 refrescos (18–24 h)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1276,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la masa madre huele a acetona, quitaesmalte o alcohol fuerte no está estropeada ni contaminada: simplemente tiene hambre extrema. Al agotarse los azúcares, las levaduras y bacterias producen etanol y ácido acético que reaccionan formando acetato de etilo. Se corrige en 24 horas aplicando dos refrescos consecutivos de ratio alto (1:4:4 o 1:5:5) a 25 °C.",
+  "products": [
+    {
+      "name": "Kilner Sourdough Starter Set — Tarros Dobles para Refrescos Limpios",
+      "badge": "🫙 Higiene y rotación fácil",
+      "bestFor": "Cambiar de tarro limpio en cada refresco de recuperación sin mezclar restos viejos",
+      "categorySpec": "Set de dos tarros de cristal graduados con accesorios",
+      "capacityOrSize": "2 tarros de 350 ml · Boca ancha",
+      "powerOrMaterial": "Cristal grueso + tapas inox y goma marcadora",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Incluye dos botes idénticos para alternar tarro limpio en cada refresco",
+        "Espátula de silicona y banda indicadora de nivel",
+        "Tapa metálica medidora para dosificar harina y agua",
+        "Paredes lisas fáciles de esterilizar con agua caliente"
+      ],
+      "pros": [
+        "Evita que los restos ácidos secos de las paredes contaminen el nuevo refresco",
+        "Tamaño compacto ideal para mantener 30–60 g de cultivo sin desperdicio",
+        "Muy fácil de observar la actividad de burbujas"
+      ],
+      "cons": [
+        "350 ml se quedan justos si quieres preparar levain grande para dos hogazas",
+        "La tapa metálica no debe cerrarse hermética durante la fermentación activa"
+      ],
+      "analysis": "Cuando estás rescatando una masa madre que huele a acetona, la higiene del recipiente acelera la recuperación. Si vuelves a mezclar el refresco dentro del mismo bote sucio con costras ácidas pegadas al cristal, arrastras parte de ese exceso de acidez. El Kilner Sourdough Starter Set trae dos tarros idénticos de boca ancha pensados justo para ir rotando: pesas 15 g del corazón de tu masa madre vieja en el tarro limpio, refrescas y lavas el anterior con calma.",
+      "queryES": "Kilner Sourdough Starter Set",
+      "queryUS": "Kilner Sourdough Starter Set"
+    },
+    {
+      "name": "My Weigh KD-8000 — Báscula Exacta para Ratios 1:5:5",
+      "badge": "⚖️ Precisión de inóculo",
+      "bestFor": "Medir 10 g de madre + 50 g agua + 50 g harina con exactitud real",
+      "categorySpec": "Báscula digital de obrador 8 kg",
+      "capacityOrSize": "Resolución 1 g · Hasta 8,000 g",
+      "powerOrMaterial": "Acero inoxidable + protector plástico",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Lectura rápida sin retardo al añadir pequeñas cantidades de agua",
+        "Sin autoapagado rápido que te corte la pesada a medias",
+        "Protector transparente desmontable lavable",
+        "Plataforma estable para cualquier tamaño de tarro"
+      ],
+      "pros": [
+        "Garantiza diluciones reales 1:4:4 o 1:5:5 sin pasarse de madre",
+        "Sirve tanto para el tarro de masa madre como para amasar hogazas grandes",
+        "Muy resistente al uso diario"
+      ],
+      "cons": [
+        "No pesa décimas de gramo",
+        "Ocupa algo más que una báscula plegable de bolsillo"
+      ],
+      "analysis": "Muchos problemas de masa madre ácida o con olor a acetona vienen de refrescar 'a ojo' con una cucharada grande y poca harina (lo que equivale a un 1:1:1). Para diluir la carga ácida necesitas ratios reales como 1:5:5 (por ejemplo, 10 g de masa madre + 50 g de agua + 50 g de harina). La My Weigh KD-8000 lee esos 10 gramos iniciales con precisión inmediata y te permite construir proporciones exactas.",
+      "queryES": "My Weigh KD-8000 bascula",
+      "queryUS": "My Weigh KD-8000 scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es ese olor a quitaesmalte y por qué NO debes tirar tu masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Abrir el tarro de masa madre y recibir un golpe olfativo a acetona, disolvente o laca de uñas asusta a cualquier principiante. Sin embargo, ese olor no significa que el cultivo esté podrido ni invadido por bacterias peligrosas: es una señal bioquímica normal de inanición y estrés fermentativo.",
+        "Cuando las levaduras y bacterias lácticas consumen todos los azúcares disponibles en la harina, las levaduras producen etanol (alcohol) y las bacterias acéticas lo oxidan generando ácido acético. Al combinarse ambos compuestos en un medio muy ácido y falto de alimento fresco, se forma acetato de etilo, la misma molécula volátil que huele a quitaesmalte."
+      ],
+      "callout": {
+        "label": "Señal de Alerta Real",
+        "text": "Solo debes tirar una masa madre si ves moho peludo (blanco, verde, azul o negro) o manchas rosas/naranjas en la superficie. El olor a acetona y el líquido gris oscuro arriba (hooch) son 100% recuperables."
+      }
+    },
+    {
+      "heading": "Por qué ocurre: las 3 causas más frecuentes en casa",
+      "level": 2,
+      "paragraphs": [
+        "Detectar qué provocó el estrés en tu tarro evita que vuelva a ocurrir la semana siguiente. Casi siempre responde a uno de estos tres escenarios:"
+      ],
+      "bullets": [
+        "Refrescos cortos (1:1:1) en cocina cálida: si pones la misma cantidad de masa madre que de harina nueva a 26 °C, se come el alimento en 3 horas y pasa las siguientes 21 horas pasando hambre.",
+        "Mucho tiempo en la nevera sin alimentar: aunque el frío frena el metabolismo, tras 2 o 3 semanas los azúcares se agotan y aparece el líquido gris (hooch) con fuerte olor a alcohol o acetona.",
+        "Exceso de harina integral o centeno en mantenimiento: fermentan mucho más rápido que la harina blanca y acidifican el medio antes de tiempo si no subes la proporción de harina fresca."
+      ]
+    },
+    {
+      "heading": "Protocolo de rescate en 24 horas (2 refrescos de ratio alto)",
+      "level": 2,
+      "paragraphs": [
+        "Para eliminar la acumulación de ácido acético y acetato de etilo no basta con echarle una cucharada de harina encima al tarro viejo. Necesitas diluir radicalmente la acidez tomando una cantidad mínima de cultivo y dándole mucho alimento fresco en un tarro limpio."
+      ],
+      "table": {
+        "caption": "Plan de choque de 24 horas para eliminar el olor a acetona",
+        "headers": [
+          "Paso",
+          "Proporción (Madre : Agua : Harina)",
+          "Cantidades ejemplo",
+          "Temperatura y tiempo"
+        ],
+        "rows": [
+          [
+            "Limpieza inicial",
+            "Retirar líquido superficial (si hay)",
+            "Tomar solo 10 g del centro limpio",
+            "Tirar o desechar el resto ácido"
+          ],
+          [
+            "Refresco 1 (Dilución)",
+            "1 : 5 : 5 (harina panadera blanca)",
+            "10 g madre + 50 g agua + 50 g harina",
+            "24–26 °C durante 10–12 horas"
+          ],
+          [
+            "Refresco 2 (Vigorización)",
+            "1 : 4 : 4 (cuando haya duplicado)",
+            "15 g del paso 1 + 60 g agua + 60 g harina",
+            "24–26 °C durante 6–8 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué harina usar durante la recuperación y por qué",
+      "level": 2,
+      "paragraphs": [
+        "Durante estos dos refrescos de rescate conviene utilizar harina panadera blanca (fuerza o media fuerza sin blanquear) en lugar de centeno o integral 100%. La harina blanca tiene menos carga enzimática y mineral, lo que produce una fermentación más limpia, dulce y láctica, desplazando rápidamente las notas agresivas a vinagre y disolvente.",
+        "Una vez que en el segundo refresco notes que la masa madre triplica su volumen en 5–6 horas y recupera el aroma suave a yogur fresco, fruta madura o leche fermentada, ya puedes volver a darle su mezcla habitual con un toque integral si así la mantienes."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que vuelva a oler a acetona en el futuro",
+      "level": 2,
+      "paragraphs": [
+        "Si guardas tu masa madre fuera de la nevera en la encimera, aliméntala siempre en proporciones altas (1:4:4 o 1:5:5 cada 12–24 horas según el calor de tu casa) en lugar de hacer refrescos 1:1:1.",
+        "Si solo horneas los fines de semana, guárdala en la nevera justo cuando haya empezado a subir (no cuando ya esté hundida y hambrienta) o mantenla más espesa (50%–60% de hidratación, tipo pasta madre): las masas madre más firmes desarrollan menos acidez acética y aguantan semanas en frío sin olor a acetona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer pan hoy si mi masa madre huele ligeramente a acetona?",
+      "answer": "No es lo ideal. Un cultivo muy ácido tiene el gluten degradado y las levaduras debilitadas; el pan tardará muchísimo en subir y saldrá plano y muy agrio. Haz primero un refresco 1:4:4 y espera 6–8 horas a que recupere el aroma dulce antes de amasar."
+    },
+    {
+      "question": "¿Debo tirar el líquido grisáceo que sale encima (hooch) o mezclarlo?",
+      "answer": "Si el líquido es transparente, grisáceo o marrón claro y huele a alcohol o acetona, puedes decantarlo y tirarlo con cuidado antes de coger los 10 g limpios del fondo para refrescar; así eliminas de golpe buena parte de la acidez acumulada."
+    },
+    {
+      "question": "¿El agua del grifo con cloro puede causar olor a acetona?",
+      "answer": "El cloro no genera olor a acetona, pero sí frena a las levaduras salvajes dejando que las bacterias acéticas dominen más tiempo. Si tu agua sabe mucho a cloro, déjala reposar en una jarra abierta o usa agua filtrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

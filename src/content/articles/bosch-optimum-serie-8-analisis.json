@@ -1,0 +1,263 @@
+{
+  "id": 87,
+  "slug": "bosch-optimum-serie-8-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Bosch OptiMUM Serie 8 (1500 W): Análisis con Báscula Integrada",
+  "metaDescription": "Análisis de la Bosch OptiMUM Serie 8: cuerpo metálico, motor 1500 W, báscula integrada al gramo, bol 5.5 L y sensor automático de masa pesada.",
+  "primaryKeyword": "bosch optimum serie 8 amasadora",
+  "secondaryKeywords": [
+    "bosch mum9bx5s22 opiniones",
+    "amasadora bosch 1500w bascula integrada",
+    "bosch serie 8 pan"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): bosch optimum serie 8 amasadora",
+  "amazonBrandsModels": [
+    "Bosch OptiMUM Serie 8",
+    "Kenwood Titanium Chef Baker",
+    "Bosch MUM5 CreationLine"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadora Planetaria 1500 W",
+    "hydrationOrCapacity": "Bol 5,5 L (hasta 1,5 kg harina)",
+    "flourOrPower": "1500 W · Cuerpo metálico",
+    "skillLevel": "Intermedio a Avanzado",
+    "bakingTime": "6 - 10 min de amasado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "9 min de lectura",
+  "wordCount": 1838,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch OptiMUM Serie 8 (modelos como el MUM9BX5S22) es una amasadora planetaria de gama alta con chasis íntegramente metálico, motor de 1500 W, bol de acero inoxidable de 5,5 litros y báscula digital integrada de 1 g en 1 g. Sobresale frente a la serie MUM5 en estabilidad y potencia sostenida, convirtiéndose en una rival directa de Kenwood y KitchenAid para pan casero frecuente.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Bosch OptiMUM Serie 8 frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Potencia nominal",
+      "Capacidad del bol",
+      "Báscula integrada",
+      "Construcción del cuerpo",
+      "Sensor de masa automático"
+    ],
+    "rows": [
+      [
+        "Bosch OptiMUM Serie 8",
+        "1500 W",
+        "5,5 L acero inox",
+        "Sí (pasos de 1 g / 5 g según versión)",
+        "Metal fundido",
+        "Sí (SensorControl Plus y Smart Dough)"
+      ],
+      [
+        "Kenwood Titanium Chef Baker",
+        "1200 W",
+        "5,0 L + 3,5 L anidado",
+        "Sí (EasyWeigh en cabezal/base)",
+        "Metal fundido",
+        "Control electrónico variable"
+      ],
+      [
+        "Bosch MUM5 CreationLine",
+        "1000 W",
+        "3,9 L acero inox",
+        "No",
+        "Plástico reforzado",
+        "No (7 velocidades fijas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch OptiMUM Serie 8 (MUM9BX5S22) — Buque Insignia con Báscula",
+      "badge": "🏆 Analizada",
+      "bestFor": "Panaderos caseros exigentes que amasan varias veces por semana en tandas medianas y grandes",
+      "categorySpec": "Robot amasador planetario de gama alta",
+      "capacityOrSize": "Bol 5,5 L (hasta ~1,5 kg harina / 3,5 kg masa ligera)",
+      "powerOrMaterial": "1500 W · Carcasa completa de aluminio fundido",
+      "priceRange": "550 € - 720 €",
+      "keySpecs": [
+        "Movimiento planetario 3D que barre paredes y fondo del bol",
+        "Báscula integrada con función tara directamente en el bol",
+        "Temporizador digital integrado para controlar minutos exactos de amasado",
+        "Sensor Smart Dough que mantiene constantes las revoluciones bajo carga"
+      ],
+      "pros": [
+        "Aplomo excelente sobre la encimera gracias a sus casi 11 kg de peso",
+        "Báscula y cronómetro integrados agilizan muchísimo la rutina de pesado y bassinage",
+        "No pierde velocidad al entrar masas firmes de pan o pasta fresca"
+      ],
+      "cons": [
+        "El cabezal abatible requiere altura libre bajo los armarios altos",
+        "Precio elevado respecto a la gama media MUM5"
+      ],
+      "analysis": "La Bosch OptiMUM Serie 8 supone un salto generacional claro respecto a las clásicas MUM5 de plástico. Al apoyar sus casi 11 kilos de aluminio fundido sobre la encimera, desaparece por completo ese cabeceo del cabezal que asusta cuando amasas 900 gramos de harina integral. Su motor de 1500 W, combinado con la electrónica Smart Dough, regula la entrega de par en tiempo real para que las revoluciones no caigan cuando el gancho atrapa una masa densa. El detalle más práctico en el día a día es la combinación de báscula integrada y temporizador digital: pesas el agua, taras, pesas la harina, pones 5 minutos de amasado a velocidad baja y la máquina se detiene sola al terminar. Eso sí, el gancho de serie tiene un diseño helicoidal correcto, aunque en tandas pequeñas (menos de 400 g de harina) conviene recoger los bordes con una espátula al principio.",
+      "queryES": "Bosch OptiMUM Serie 8 MUM9BX5S22",
+      "queryUS": "Bosch OptiMUM Serie 8 mixer"
+    },
+    {
+      "name": "Kenwood Titanium Chef Baker — Rival directa con doble bol",
+      "badge": "🥣 Doble bol incluido",
+      "bestFor": "Quienes alternan panadería con repostería y valoran tener dos boles anidados",
+      "categorySpec": "Amasadora planetaria metálica",
+      "capacityOrSize": "5,0 L + 3,5 L acero inoxidable",
+      "powerOrMaterial": "1200 W · Cuerpo metálico",
+      "priceRange": "500 € - 650 €",
+      "keySpecs": [
+        "Báscula EasyWeigh integrada con pantalla LCD en el cuerpo",
+        "Dos boles de acero inox que encajan uno dentro del otro",
+        "Cabezal LightLift de apertura suave con una mano",
+        "Amplio ecosistema de accesorios (laminadora, picadora, procesador)"
+      ],
+      "pros": [
+        "Báscula de 1 g en 1 g muy cómoda incluso al pesar en los accesorios superiores",
+        "El segundo bol de 3,5 L ahorra fregado en recetas con claras montadas"
+      ],
+      "cons": [
+        "Motor de 1200 W frente a los 1500 W de la Bosch OptiMUM",
+        "Algo más ruidosa en velocidades medias"
+      ],
+      "analysis": "La Kenwood Titanium Chef Baker es la competencia más directa de la Bosch OptiMUM Serie 8 porque comparte la misma filosofía: cuerpo metálico robusto y báscula integrada. Su gran baza es incluir de serie dos boles anidados de 5 y 3,5 litros, algo fantástico si también haces bizcochos o merengues. Para amasado puro de pan pesado o doble tanda de brioche, la Bosch conserva un ligero margen extra de par motor y estabilidad gracias a sus 1500 W y su base ligeramente más ancha.",
+      "queryES": "Kenwood Titanium Chef Baker KVL85",
+      "queryUS": "Kenwood Titanium Chef Baker"
+    },
+    {
+      "name": "Bosch MUM5 CreationLine — Alternativa compacta económica",
+      "badge": "💶 Opción ajustada",
+      "bestFor": "Hogares con poco espacio que hornean 1 hogaza ocasional de hasta 600 g de harina",
+      "categorySpec": "Robot de cocina compacto",
+      "capacityOrSize": "3,9 L acero inox",
+      "powerOrMaterial": "1000 W · Carcasa plástica",
+      "priceRange": "200 € - 280 €",
+      "keySpecs": [
+        "Motor de 1000 W con 7 velocidades y función pulso",
+        "Brazo multifunción con 3 puntos de accionamiento",
+        "Incluye bolsa guarda-accesorios y tapa antisalpicaduras",
+        "Peso ligero de unos 6 kg fácil de guardar en armario"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Serie 8",
+        "Muy compacta y ligera para cocinas pequeñas"
+      ],
+      "cons": [
+        "El brazo superior flexa y vibra notablemente con masas duras de pan",
+        "Sin báscula ni temporizador de parada automática"
+      ],
+      "analysis": "La Bosch MUM5 CreationLine demuestra por qué existe tanta diferencia de precio con la OptiMUM Serie 8. Aunque sus 1000 W sobre el papel parecen suficientes, su chasis plástico y el bol de 3,9 litros limitan mucho la cantidad de masa de pan que puedes trabajar sin que el cabezal oscile. Es una máquina estupenda para repostería y hogazas pequeñas ocasionales, pero si tu foco principal es el pan semanal de 700-1200 g de harina, la Serie 8 está en otra liga.",
+      "queryES": "Bosch MUM5 CreationLine amasadora",
+      "queryUS": "Bosch MUM5 mixer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Chasis metálico, motor de 1500 W y comportamiento bajo carga",
+      "level": 2,
+      "paragraphs": [
+        "En una amasadora planetaria destinada al pan, los vatios nominales importan menos que la rigidez del chasis y el tipo de engranajes que transmiten esa fuerza al gancho. La Bosch OptiMUM Serie 8 resuelve el punto débil histórico de la gama media de la marca sustituyendo el plástico estructural por una carcasa íntegra de aluminio fundido con patas de ventosa de goma muy adherentes.",
+        "Durante las pruebas con un kilo de harina de fuerza al 65 % de hidratación —una masa exigente que genera bastante resistencia elástica—, la máquina mantiene un giro uniforme gracias al sistema Smart Dough Sensor. No se escucha ese jadeo típico del motor bajando de vueltas cuando el gancho atrapa la bola de masa; la electrónica compensa la carga al instante y evita que la transmisión sufra tirones."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para amasar pan en la OptiMUM, trabaja casi todo el tiempo entre las velocidades 1 y 2. Subir a velocidad 4 o 5 con masa de pan acelera el calentamiento por fricción y sobrecarga innecesariamente el cabezal."
+      }
+    },
+    {
+      "heading": "Báscula integrada y temporizador: cómo cambian el flujo de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Quien no ha usado una amasadora con báscula integrada suele pensar que es un capricho menor, hasta que hace pan tres veces seguidas con ella. En la Serie 8, los sensores de peso están calibrados para leer directamente sobre el bol de 5,5 litros con botón de tara rápido en el panel superior.",
+        "Esto permite pesar el agua, añadir la harina, activar el cronómetro de 3 minutos en velocidad 1 para mezclar, dejar reposar 30 minutos de autólisis dentro del mismo bol tapado, y después pesar encima los gramos exactos de sal y masa madre sin haber manchado ni un recipiente auxiliar. El temporizador integrado, además, detiene el amasado automáticamente cuando se cumple el tiempo programado, protegiendo el gluten de un exceso de trabajo si te distraes."
+      ],
+      "table": {
+        "caption": "Capacidades recomendadas de masa de pan en la Bosch OptiMUM Serie 8 (bol 5,5 L)",
+        "headers": [
+          "Tipo de masa",
+          "Mínimo cómodo",
+          "Máximo recomendado",
+          "Velocidad sugerida"
+        ],
+        "rows": [
+          [
+            "Pan blanco / hogaza (62-70 % agua)",
+            "400 g harina",
+            "1300 g harina",
+            "Vel. 1 (2 min) + Vel. 2 (5-7 min)"
+          ],
+          [
+            "Alta hidratación (75-82 % agua)",
+            "500 g harina",
+            "1100 g harina",
+            "Vel. 1-2 en tandas cortas de 3 min"
+          ],
+          [
+            "Brioche / Roscón con mantequilla",
+            "400 g harina",
+            "1000 g harina",
+            "Vel. 1-2 hasta integrar grasa, luego Vel. 3 breve"
+          ],
+          [
+            "Centeno integral denso (55-60 % agua)",
+            "500 g harina",
+            "900 g harina",
+            "Vel. 1 solamente (máx. 5 min)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El gancho amasador y el movimiento planetario 3D",
+      "level": 2,
+      "paragraphs": [
+        "El gancho en acero inoxidable de la OptiMUM tiene una curvatura diseñada para empujar la masa hacia el fondo y replegarla sobre el centro en lugar de enrollarla simplemente alrededor del eje como ocurre en algunos ganchos en forma de C simples. Además, el código de colores en los conectores evita confundir la toma de accesorios.",
+        "Con hidrataciones medias (60-68 %), limpia las paredes del bol de manera muy eficiente pasados dos minutos. Si trabajas masas muy húmedas por encima del 76 % de agua, es normal que la masa se quede pegada en el fondo al principio: basta con alternar tandas de 3 minutos de amasado con 5 minutos de descanso para que la red de gluten coja tenacidad y se despegue sola."
+      ],
+      "bullets": [
+        "Las dos asas laterales del bol de 5,5 L facilitan muchísimo volcar masas pesadas o pegajosas sobre la mesa.",
+        "Los accesorios de varillas y batidor plano tienen revestimiento de silicona en los bordes, aunque para pan usarás el gancho macizo de acero.",
+        "La tapa antisalpicaduras encaja bien y tiene boca ancha para añadir agua en bassinage o mantequilla en dados sin parar la máquina."
+      ]
+    },
+    {
+      "heading": "Mantenimiento, nivel de ruido y ecosistema de accesorios",
+      "level": 2,
+      "paragraphs": [
+        "En velocidades bajas de panadería (1 y 2), el nivel acústico es moderado y grave, sin silbidos agudos de engranajes forzados. Solo al subir a velocidades altas para montar claras o nata el sonido se vuelve más intenso, algo lógico en un motor de 1500 W.",
+        "Un aspecto interesante frente a KitchenAid es que la OptiMUM ofrece tres puntos de acoplamiento adicionales para accesorios como vaso batidor de cristal, picadora de carne, ralladores o cortapastas. Si además de pan haces pasta fresca o cremas calientes, el ecosistema Bosch resulta muy versátil y suele tener mejor precio en recambios europeos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿Bosch OptiMUM Serie 8 o dar el salto a una espiral/Ankarsrum?",
+    "paragraphs": [
+      "La Bosch OptiMUM Serie 8 está pensada para el panadero doméstico que también quiere un robot de repostería completo en un solo aparato. Si haces dos hogazas a la semana, masas de pizza los viernes, algún roscón o brioche y bizcochos familiares, su combinación de 1500 W, bol de 5,5 L con asas y báscula integrada la coloca entre las mejores planetarias del mercado.",
+      "Solo hay un escenario donde conviene mirar más allá de ella: si amasas habitualmente más de 1,8 kg de harina por tanda o trabajas exclusivamente panes integrales muy secos de centeno. En ese caso concreto, una amasadora de cubeta giratoria como la Ankarsrum Assistent Original maneja mejor grandes volúmenes sin forzar un cabezal planetario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta masa de pan admite como máximo la Bosch OptiMUM Serie 8?",
+      "answer": "Aunque el fabricante declara hasta 3,5 kg para masas de bizcocho ligeras, en masas de pan con levadura y harina de fuerza el límite práctico saludable está entre 1,2 y 1,5 kg de harina (unos 2 a 2,3 kg de masa total) para no sobrecargar el gancho ni desbordar el bol."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los distintos códigos MUM9 de la Serie 8?",
+      "answer": "La base mecánica y el motor de 1500 W son equivalentes en la gama OptiMUM, pero cambian los accesorios incluidos (vaso batidor ThermoSafe, picadora, procesadora de discos) y el acabado exterior o si incorpora báscula y programas automáticos SensorControl Plus."
+    },
+    {
+      "question": "¿Se pueden meter el bol y el gancho en el lavavajillas?",
+      "answer": "Sí, tanto el bol de acero inoxidable de 5,5 litros como el gancho amasador de acero inoxidable son aptos para lavavajillas, aunque lavar el bol a mano tras retirar la masa fresca lleva menos de un minuto."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 155,
+  "slug": "amasadoras-kitchenaid-artisan-vs-heavy-duty-gama",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasadoras KitchenAid para Pan: Artisan, Mini y Heavy Duty Comparadas",
+  "metaDescription": "Guía de toda la gama KitchenAid en Amazon enfocada a panaderos: diferencias mecánicas entre cabezal inclinable y elevación de bol (Bowl-Lift).",
+  "primaryKeyword": "amasadoras kitchenaid para pan",
+  "secondaryKeywords": [
+    "que kitchenaid elegir para panaderia",
+    "cabezal inclinable vs elevacion bol kitchenaid"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): amasadoras kitchenaid para pan",
+  "amazonBrandsModels": [
+    "KitchenAid Artisan 5KSM175PS",
+    "KitchenAid Heavy Duty 5KPM5",
+    "KitchenAid Artisan Mini 5KSM3311X"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Gama KitchenAid Panadería",
+    "hydrationOrCapacity": "Bol 3,3 L a 4,8 L",
+    "flourOrPower": "250 W – 315 W transmisión directa",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Amasados de 8–12 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1716,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de KitchenAid, la Artisan Mini (3,3 L) solo sirve para tandas pequeñas de hasta 450 g de harina; la Artisan 5KSM175PS (4,8 L, cabezal inclinable) es la más equilibrada para una hogaza semanal o brioches de hasta 900 g de harina; mientras que la Heavy Duty 5KPM5 (4,8 L, elevación de bol Bowl-Lift) ofrece el chasis más rígido y estable para amasar masas densas con frecuencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama KitchenAid en Amazon enfocada al amasado de pan",
+    "headers": [
+      "Modelo KitchenAid",
+      "Sistema de cabezal",
+      "Capacidad bol",
+      "Potencia motor",
+      "Límite real harina pan",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Artisan Mini 5KSM3311X",
+        "Cabezal inclinable",
+        "3,3 litros",
+        "250 W",
+        "450 g – 500 g harina",
+        "380 € – 440 €"
+      ],
+      [
+        "Artisan 5KSM175PS",
+        "Cabezal inclinable",
+        "4,8 L (+ bol 3 L)",
+        "300 W",
+        "850 g – 950 g harina",
+        "480 € – 560 €"
+      ],
+      [
+        "Heavy Duty 5KPM5",
+        "Elevación de bol (Bowl-Lift)",
+        "4,8 litros",
+        "315 W",
+        "1,000 g – 1,100 g harina",
+        "520 € – 620 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — El Estándar Doméstico de 4,8 L",
+      "badge": "🏆 Más vendida para uso mixto",
+      "bestFor": "Hogares que combinan repostería frecuente y 1–2 hogazas semanales",
+      "categorySpec": "Amasadora planetaria metálica de cabezal inclinable",
+      "capacityOrSize": "Bol 4,8 L + bol extra 3 L",
+      "powerOrMaterial": "300 W transmisión directa · Cuerpo zinc fundido",
+      "priceRange": "480 € – 560 €",
+      "keySpecs": [
+        "Cuerpo completo de metal fundido a presión (~11 kg de peso)",
+        "Transmisión directa mediante engranajes helicoidales metálicos",
+        "Incluye dos boles, gancho C, pala plana, batidor y pala con borde flexible",
+        "10 velocidades constantes incluso en baja revolución"
+      ],
+      "pros": [
+        "Acceso comodísimo al bol al inclinar el cabezal hacia atrás",
+        "Excelente equilibrio para panes de 500–850 g de harina y brioches",
+        "Repuestos y accesorios universales disponibles durante décadas"
+      ],
+      "cons": [
+        "La bisagra del cabezal inclinable cabecea ligeramente en masas duras del 55%",
+        "El gancho en forma de C empuja la masa más hacia los lados que hacia abajo"
+      ],
+      "analysis": "La KitchenAid Artisan 5KSM175PS es el icono de la repostería doméstica, pero conviene evaluar con frialdad cómo se comporta cuando le metes masa de pan. Gracias a su transmisión directa metálica (por eso 300 W aquí rinden mucho más que 1,000 W en máquinas de plástico con correa), maneja con soltura masas de 500 a 850 gramos de harina con hidrataciones del 62% al 75%, así como brioches, roscones y masas de pizza. Su punto más vulnerable al hacer pan frecuente aparece en masas rígidas o muy grandes: al tener un cabezal con bisagra trasera para levantarlo, el pasador de bloqueo sufre vibración si la cargas al máximo cada semana.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan 5KSM175"
+    },
+    {
+      "name": "KitchenAid Heavy Duty 5KPM5 — La Rígida de Elevación de Bol",
+      "badge": "💪 Mejor KitchenAid para pan",
+      "bestFor": "Panaderos frecuentes que amasan hogazas de 1 kg o masas firmes",
+      "categorySpec": "Amasadora planetaria Bowl-Lift de chasis fijo",
+      "capacityOrSize": "Bol 4,8 litros sujeto por dos brazos",
+      "powerOrMaterial": "315 W transmisión directa · Chasis rígido metálico",
+      "priceRange": "520 € – 620 €",
+      "keySpecs": [
+        "Cabezal fijo sin bisagra: el bol sube y baja mediante palanca lateral",
+        "Sujeción del bol en tres puntos para cero vibración lateral",
+        "Motor de 315 W optimizado para trabajo continuo bajo carga",
+        "Incluye rejilla protectora vertedora y juego completo de accesorios"
+      ],
+      "pros": [
+        "Cero cabeceo en el cabezal incluso con masas duras de bagels o pasta",
+        "Admite tandas algo mayores de masa de pan sin fatiga mecánica",
+        "Estética semi-profesional y disipación térmica muy estable"
+      ],
+      "cons": [
+        "Añadir ingredientes o sacar la masa es menos cómodo que en cabezal inclinable",
+        "Más alta (41 cm): comprueba que cabe bajo tus muebles altos"
+      ],
+      "analysis": "Si tu objetivo principal al comprar una KitchenAid es amasar pan con regularidad, la Heavy Duty 5KPM5 (y sus hermanas superiores Bowl-Lift de 5,2 L o 6,9 L) es mecánicamente muy superior a la Artisan de cabezal inclinable. Al eliminar la bisagra móvil y fijar el motor en un bloque sólido de fundición, toda la fuerza de torsión pasa directamente al gancho sin holguras ni saltos. El bol se ancla en dos brazos laterales y sube mediante una palanca. Aunque al principio resulta un poco menos práctico desenganchar el bol que inclinar el cabezal, en cuanto la escuchas amasar un kilo de harina integral entiendes por qué las cocinas profesionales eligen siempre el sistema Bowl-Lift.",
+      "queryES": "KitchenAid Heavy Duty 5KPM5",
+      "queryUS": "KitchenAid Heavy Duty Bowl Lift"
+    },
+    {
+      "name": "KitchenAid Artisan Mini 5KSM3311X — Solo Para Porciones Pequeñas",
+      "badge": "🧁 Compacta 3,3 L",
+      "bestFor": "Personas solas con cocina diminuta que hacen panecillos o 1 molde pequeño",
+      "categorySpec": "Amasadora planetaria compacta de 3,3 L",
+      "capacityOrSize": "Bol 3,3 litros (~6,5 kg de peso)",
+      "powerOrMaterial": "250 W · Cuerpo metálico reducido",
+      "priceRange": "380 € – 440 €",
+      "keySpecs": [
+        "Un 20% más pequeña y un 25% más ligera que la Artisan 4,8 L",
+        "Compatible con la toma frontal de accesorios (picadora, rodillos pasta)",
+        "Construcción metálica con 10 velocidades",
+        "Ideal para encimeras muy estrechas"
+      ],
+      "pros": [
+        "Recoge muy bien cantidades pequeñas (250–400 g de harina)",
+        "Misma calidad de acabados metálicos en formato reducido",
+        "Fácil de guardar en un armario si no la dejas fuera"
+      ],
+      "cons": [
+        "El bol de 3,3 L se queda corto en cuanto quieres hacer dos barras o una pizza familiar",
+        "Relación precio-capacidad poco favorable frente a la Artisan 4,8 L"
+      ],
+      "analysis": "La KitchenAid Artisan Mini 5KSM3311X engaña por su bonito diseño compacto: cuesta casi como una Artisan grande pero reduce la capacidad del bol a 3,3 litros y el motor a 250 W. Para montar dos claras o preparar masa para una pizza individual de 300 g funciona de lujo, pero en cuanto intentas amasar una hogaza estándar de 500–600 g de harina, el bol se llena hasta el borde y el motor trabaja forzado. Solo tiene sentido si tienes una cocina realmente diminuta y estás seguro de no superar nunca el medio kilo de harina.",
+      "queryES": "KitchenAid Artisan Mini 5KSM3311X",
+      "queryUS": "KitchenAid Artisan Mini 3.5 qt"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cabezal inclinable (Tilt-Head) vs elevación de bol (Bowl-Lift) al amasar pan",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia estructural más importante dentro de KitchenAid. En las Artisan y Mini (Tilt-Head), la mitad superior de la máquina pivota sobre un eje trasero para abrirse. Aunque cuenta con un pasador de bloqueo lateral, las fuerzas cíclicas de una bola de masa golpeando el bol terminan generando un leve juego vertical en ese eje.",
+        "En las Heavy Duty y Professional (Bowl-Lift), el cabezal superior es una pieza rígida continua atornillada a la columna. El bol se cuelga de dos pernos laterales y sube hacia el gancho mediante una manivela. Esa arquitectura absorbe las cargas de masas densas sin que nada vibre ni se desajuste con los años."
+      ],
+      "callout": {
+        "label": "Regla de Fabricante",
+        "text": "KitchenAid recomienda no superar la velocidad 2 al usar el gancho amasador en cualquiera de sus modelos para proteger los engranajes internos y evitar que la masa trepe."
+      }
+    },
+    {
+      "heading": "El detalle del gancho en 'C' frente al gancho en espiral",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Artisan 5KSM175PS como la Heavy Duty 5KPM5 de 4,8 L suelen venir de serie con un gancho en forma de 'C' recubierto de esmalte blanco. Este gancho funciona muy bien en masas blandas, pero tiende a empujar la bola de pan en círculo hacia la pared del bol y permite que la masa trepe hacia arriba.",
+        "Los modelos Bowl-Lift superiores de KitchenAid (a partir de 5,2 L / 6,9 L) incorporan el gancho en espiral (PowerKnead), que empuja la masa hacia el fondo del bol replicando el movimiento de las amasadoras profesionales de obrador. Si compras una 5KSM175PS o 5KPM5, existen ganchos en espiral de acero inoxidable compatibles que mejoran notablemente el desarrollo del gluten."
+      ]
+    },
+    {
+      "heading": "Límites reales de harina y temperatura del motor",
+      "level": 2,
+      "paragraphs": [
+        "Amasar pan genera mucho calor por fricción mecánica. En una KitchenAid Artisan de 4,8 L, la carga segura para uso semanal es de hasta 850 g de harina panadera (unos 1,4 kg de masa). Si intentas amasar 1,2 kg de harina integral de golpe, la máquina empezará a oler a grasa caliente a los seis minutos.",
+        "Para sacar el máximo partido a cualquier KitchenAid sin forzarla, combina la autólisis (reposo de 30 minutos de harina y agua antes de amasar) con tandas de amasado de 6–8 minutos en velocidad 2."
+      ],
+      "bullets": [
+        "No amases pan en velocidades 3, 4 o superiores: aumentas la temperatura de la masa y desgastas el engranaje de sacrificio.",
+        "Si necesitas hacer dos hogazas grandes (más de 1 kg de harina total), divide la masa en dos tandas de 600 g.",
+        "Limpia el pasador de bloqueo de la Artisan si notas holgura; lleva un pequeño tornillo de ajuste en la base de la bisagra."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir KitchenAid y cuándo mirar una Ankarsrum o Kenwood",
+      "level": 2,
+      "paragraphs": [
+        "KitchenAid es imbatible en versatilidad estética, repostería fina (merengues, buttercream, bizcochos) y accesorios frontales (laminadora de pasta, picadora). Si haces pastelería el 70% del tiempo y pan el 30% restante, la Artisan o la Heavy Duty son una compra fantástica.",
+        "En cambio, si tu prioridad al 90% es amasar grandes hogazas semanales de 1,5 a 3 kg de harina integral, masas madre muy hidratadas o panettone en serie, una máquina especializada en pan como la Ankarsrum Assistent Original o una amasadora de espiral dedicada manejará el doble de carga con la mitad de esfuerzo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía definitiva para elegir tu KitchenAid panadera",
+    "paragraphs": [
+      "Para la mayoría de los aficionados al pan casero que también disfrutan haciendo tartas, galletas y bizcochos, la decisión real está entre la Artisan 5KSM175PS y la Heavy Duty 5KPM5. La Artisan gana en comodidad de uso diario: levantar el cabezal para rascar el fondo del bol o cambiar del batidor al gancho es rapidísimo, y además incluye un segundo bol de 3 litros muy práctico para montar claras o hacer pequeñas cremas.",
+      "La Heavy Duty 5KPM5, por apenas 40–60 euros de diferencia en ofertas de Amazon, sacrifica parte de esa comodidad rápida de acceso a cambio de una rigidez estructural muy superior gracias a su chasis Bowl-Lift sin bisagra móvil. Si sabes que vas a amasar masa de pizza, brioches y hogazas de casi un kilo de harina cada fin de semana, la Heavy Duty envejecerá con menos holguras. Descarta la Artisan Mini salvo que tengas un problema severo de espacio en encimera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La KitchenAid Artisan 5KSM175PS sirve para hacer masa de pan de masa madre?",
+      "answer": "Sí, maneja sin problemas tandas de 500 a 800 g de harina (una hogaza grande o dos medianas). Para masas muy hidratadas de más del 75%, conviene amasar a velocidad 2 en intervalos cortos con reposos."
+    },
+    {
+      "question": "¿Por qué los accesorios blancos de KitchenAid a veces se descascarillan?",
+      "answer": "El gancho y la pala estándar llevan un recubrimiento esmaltado de poliéster. Si se golpean contra el borde del bol o se meten en el lavavajillas pueden saltar pequeñas lascas. Muchos panaderos prefieren actualizar el gancho a la versión de acero inoxidable macizo."
+    },
+    {
+      "question": "¿Es verdad que el engranaje de plástico de KitchenAid es un defecto?",
+      "answer": "No es un defecto, es un engranaje de sacrificio (worm follower gear) diseñado a propósito en bronce o nylon para romperse antes que el motor si atascas la máquina. Cuesta unos 15 € y se cambia fácilmente si alguna vez falla."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 156,
+  "slug": "pan-avena-miel-desayuno-panificadora-horno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "Pan de Avena y Miel Tierno para Desayunos (En Panificadora y en Horno)",
+  "metaDescription": "Receta equilibrada de pan de avena y miel con hidratación ajustada para que los copos no resequen la miga y aguante tierno cuatro días.",
+  "primaryKeyword": "receta pan avena y miel casero",
+  "secondaryKeywords": [
+    "pan tierno avena panificadora",
+    "copos avena hidratados pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan avena y miel casero",
+  "amazonBrandsModels": [
+    "Moulinex Pain & Délices OW240E",
+    "USA Pan Pullman Loaf Pan"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan de Avena y Miel",
+    "hydrationOrCapacity": "70% hidratación + copos remojados",
+    "flourOrPower": "Harina fuerza + 20% avena",
+    "skillLevel": "Principiante",
+    "bakingTime": "35 min horno / 3h panificadora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1327,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para que un pan de avena y miel quede jugoso y no seco ni quebradizo es hidratar previamente los copos de avena con agua caliente o leche antes de incorporarlos a la masa (porridge o remojo), evitando que roben agua a la harina durante la fermentación y logrando una miga tierna que aguanta cuatro días.",
+  "products": [
+    {
+      "name": "Moulinex Pain & Délices OW240E — Ideal para Desayunos Programados",
+      "badge": "⏰ Despertar con olor a pan",
+      "bestFor": "Programar el pan de avena y miel por la noche y desayunar recién hecho",
+      "categorySpec": "Panificadora automática 20 programas de 1 kg",
+      "capacityOrSize": "500 g / 750 g / 1,000 g",
+      "powerOrMaterial": "720 W · Cuerpo acero inoxidable",
+      "priceRange": "110 € – 135 €",
+      "keySpecs": [
+        "Programa de pan dulce y pan rápido ideales para masas con miel",
+        "Temporizador diferido de hasta 15 horas",
+        "Cubeta vertical antiadherente para rebanadas cuadradas de desayuno",
+        "Tres niveles de tostado (usa tostado claro o medio con miel)"
+      ],
+      "pros": [
+        "Amasa y hornea sin vigilar temperaturas mientras duermes",
+        "Mantiene una corteza fina muy agradable en panes con miel y leche",
+        "Fácil limpieza de la cubeta con agua tibia"
+      ],
+      "cons": [
+        "Con miel conviene no usar el nivel de tostado oscuro para no quemar azúcares",
+        "La pala deja un pequeño hueco en la base si no la retiras antes de hornear"
+      ],
+      "analysis": "El pan de avena y miel es uno de los mayores aciertos que puedes preparar en la Moulinex Pain & Délices OW240E. Al incorporar azúcar natural de la miel y un porcentaje moderado de mantequilla o aceite de oliva, la cubeta de 720 W logra una corteza dorada fina y una miga sorprendentemente esponjosa. Un ajuste importante en esta máquina al usar miel es seleccionar el nivel de dorado 'Claro' o 'Medio' en el programa básico o dulce, ya que la fructosa de la miel carameliza mucho más rápido que el azúcar blanco.",
+      "queryES": "Moulinex Pain Delices OW240E",
+      "queryUS": "Moulinex Pain Delices bread maker"
+    },
+    {
+      "name": "USA Pan Pullman Loaf Pan — Para Horneado en Horno Convencional",
+      "badge": "🍞 Rebanada de obrador",
+      "bestFor": "Hornear el pan de avena y miel con cúpula alta o formato sándwich",
+      "categorySpec": "Molde rectangular profesional de acero aluminizado",
+      "capacityOrSize": "23 x 10 x 10 cm (1 lb / ~900 g)",
+      "powerOrMaterial": "Acero aluminizado con recubrimiento siliconado",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Paredes rígidas que sostienen masas suaves con avena hidratada",
+        "Superficie acanalada que facilita el desmoldado sin pegotes de miel",
+        "Incluye tapa por si prefieres rebanadas cuadradas uniformes",
+        "Reparto térmico homogéneo sin quemar la base"
+      ],
+      "pros": [
+        "Evita que la masa blanda se desparrame a los lados",
+        "Desmoldado limpio sin necesidad de papel de horno",
+        "Cúpula redondeada preciosa al hornear destapado con copos encima"
+      ],
+      "cons": [
+        "Lavar a mano tras cada uso",
+        "Requiere unos minutos de enfriado antes de sacar de la rejilla"
+      ],
+      "analysis": "Si prefieres amasar a mano o en amasadora y hornear en tu horno de casa, el molde USA Pan Pullman 9x4 le da a este pan de avena y miel una presencia espectacular. Al ser una masa tierna y húmeda, el soporte vertical del molde permite que crezca hacia arriba en una hogaza alta con los copos de avena tostados coronando la cúpula.",
+      "queryES": "USA Pan Pullman molde",
+      "queryUS": "USA Pan Pullman loaf pan"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los copos de avena secos resecan la miga si no los remojas",
+      "level": 2,
+      "paragraphs": [
+        "La avena es rica en betaglucanos, una fibra soluble capaz de absorber varias veces su propio peso en agua. Si añades copos de avena secos directamente junto con la harina y amasas de inmediato, durante las primeras dos horas los copos irán robando lentamente la humedad libre que necesitaba el gluten para mantenerse elástico.",
+        "El resultado típico de ese error es un pan que sube poco, se siente áspero en la boca y se desmiga al día siguiente. Al escaldar o remojar los copos en líquido caliente 15 minutos antes de amasar, la avena se satura de agua, libera sus mucílagos naturales y actúa justo al revés: como un gel hidratante que mantiene la miga jugosa durante cuatro días."
+      ],
+      "callout": {
+        "label": "Truco de Obrador",
+        "text": "Usa copos de avena suaves (finos o tradicionales), no salvado de avena puro, para conseguir una textura cremosa sin tropezones duros."
+      }
+    },
+    {
+      "heading": "Fórmula exacta para 1 hogaza de ~900 g (válida para máquina y horno)",
+      "level": 2,
+      "paragraphs": [
+        "Esta proporción está equilibrada para funcionar igual de bien dentro de una panificadora de 1 kg que en un molde rectangular de 23–25 cm en el horno convencional."
+      ],
+      "table": {
+        "caption": "Ingredientes exactos para pan tierno de avena y miel (~900 g)",
+        "headers": [
+          "Ingrediente",
+          "Cantidad en gramos",
+          "Porcentaje panadero",
+          "Función en la receta"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza (12% proteína)",
+            "400 g",
+            "80%",
+            "Estructura elástica y volumen"
+          ],
+          [
+            "Copos de avena suaves",
+            "100 g",
+            "20%",
+            "Sabor cereal, fibra y ternura"
+          ],
+          [
+            "Agua o leche entera caliente",
+            "150 g",
+            "30%",
+            "Para hidratar los copos 15 min antes"
+          ],
+          [
+            "Agua o leche del tiempo",
+            "180 g",
+            "36%",
+            "Hidratación restante para amasar"
+          ],
+          [
+            "Miel floral suave",
+            "45 g",
+            "9%",
+            "Aroma, humedad y alimento levadura"
+          ],
+          [
+            "Mantequilla o aceite de oliva suave",
+            "35 g",
+            "7%",
+            "Miga sedosa que no se endurece"
+          ],
+          [
+            "Sal fina",
+            "9 g",
+            "1,8%",
+            "Contraste frente al dulzor de la miel"
+          ],
+          [
+            "Levadura seca instantánea",
+            "5 g",
+            "1%",
+            "O 15 g de levadura fresca"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Preparación en panificadora automática paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Pon los 100 g de copos de avena en un bol, vierte encima los 150 g de leche o agua muy caliente, remueve y deja templar 15 minutos hasta que absorban el líquido formando una papilla espesa.",
+        "En la cubeta de la panificadora añade primero los 180 g de agua o leche del tiempo, la miel, la mantequilla blanda o el aceite y la papilla de avena ya tibia. Encima echa los 400 g de harina cubriendo el líquido, coloca la sal en una esquina y la levadura seca en un pequeño hueco en el centro de la harina. Selecciona el programa 'Pan Básico' o 'Pan Dulce' de 1,000 g con tostado CLARO."
+      ],
+      "bullets": [
+        "Asómate a los 5 minutos de amasado: la masa debe formar una bola blanda y lisa que apenas mancha el fondo; si está muy pegajosa añade 1 cucharada de harina.",
+        "Si quieres decorar la corteza con copos extras, rocía un poco de agua y espolvorea copos secos justo cuando empiece el último levado (unos 50 min antes del final).",
+        "No uses inicio diferido nocturno con leche fresca si hace más de 24 °C en tu cocina: usa agua en su lugar."
+      ]
+    },
+    {
+      "heading": "Preparación en horno convencional y temperatura de cocción",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en amasadora o a mano, sigue el mismo remojo previo de los copos. Amasa todos los ingredientes durante 8–10 minutos (añadiendo la mantequilla o aceite al final) hasta lograr una masa elástica y algo pegajosa al tacto. Deja fermentar tapada en un bol engrasado unos 60–75 minutos hasta que duplique.",
+        "Desgasifica suavemente sobre la encimera, forma un cilindro apretado del largo de tu molde, pásalo al molde engrasado y deja que leve otros 45–60 minutos hasta asomar 1–2 cm por encima del borde. Pincela con un poco de leche o huevo, espolvorea copos de avena y hornea a 190 °C (calor arriba y abajo, sin ventilador fuerte) durante 32 a 36 minutos hasta que su centro marque 93 °C."
+      ]
+    },
+    {
+      "heading": "Cómo conservarlo y aprovechar las tostadas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez frío por completo sobre rejilla (espera al menos dos horas), guárdalo en una bolsa de algodón o hermética a temperatura ambiente. Gracias a la miel —que es higroscópica y retiene humedad— y a los copos hidratados, aguanta cuatro días perfecto para desayunar.",
+        "Si al cuarto día quieres darle un toque especial, tuéstalo ligeramente: la miel carameliza en la superficie de la tostadora desprendiendo un aroma espectacular que combina de maravilla con queso crema, mantequilla salada o aguacate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir parte de la harina de fuerza por harina integral?",
+      "answer": "Sí, puedes usar 250 g de harina de fuerza blanca y 150 g de harina integral de trigo sin cambiar apenas nada, añadiendo solo 15 ml extra de agua si notas la masa firme."
+    },
+    {
+      "question": "¿Por qué se dora tanto la corteza con miel?",
+      "answer": "La miel contiene fructosa y glucosa, azúcares simples que caramelizan a menor temperatura que el azúcar blanco normal. Por eso conviene hornear a 185–190 °C en lugar de 210 °C, o elegir tostado claro en panificadora."
+    },
+    {
+      "question": "¿Sirve la bebida vegetal de avena o almendra en lugar de leche?",
+      "answer": "Sí, la bebida de avena sin azúcares añadidos funciona fenomenal y refuerza todavía más el sabor cereal del pan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

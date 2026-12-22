@@ -1,0 +1,175 @@
+{
+  "id": 72,
+  "slug": "como-conservar-masa-madre-nevera-semanas-sin-alimentar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Cómo Conservar la Masa Madre en la Nevera Semanas Sin Alimentarla",
+  "metaDescription": "Método práctico sin desperdicio (scrapings method y conservación fría en frasco limpio) para hornear solo los fines de semana sin tirar harina.",
+  "primaryKeyword": "como guardar masa madre en la nevera",
+  "secondaryKeywords": [
+    "cuanto dura masa madre refrigerador sin alimentar",
+    "mantenimiento semanal masa madre"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como guardar masa madre en la nevera",
+  "amazonBrandsModels": [
+    "Kefirko Sourdough Fermenter",
+    "Kilner Sourdough Starter Set"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Conservación en frío sin desperdicio",
+    "hydrationOrCapacity": "15 g a 30 g de cultivo base",
+    "flourOrPower": "Nevera a 3 °C - 5 °C",
+    "skillLevel": "Principiante",
+    "bakingTime": "1 a 4 semanas sin refrescar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una masa madre sana y madura aguanta sin problema de 2 a 4 semanas en la nevera (entre 3 °C y 5 °C) sin alimentarla. El método más limpio y con cero desperdicio consiste en guardar únicamente los restos pegados al tarro (15-20 gramos) tras usarla en tu receta, cerrar hermético en frío y alimentarla directamente con la cantidad exacta que necesites para tu próximo pan.",
+  "products": [
+    {
+      "name": "Kefirko Sourdough Fermenter — Tarro con Cierre Estable",
+      "badge": "🏆 Cero Olores en Nevera",
+      "bestFor": "Almacenamiento semanal en frío con medición rápida al sacar el cultivo el viernes",
+      "categorySpec": "Tarro de fermentación en vidrio borosilicato",
+      "capacityOrSize": "900 ml",
+      "powerOrMaterial": "Vidrio borosilicato + tapa de rosca ventilable/cerrada",
+      "priceRange": "28 € - 35 €",
+      "keySpecs": [
+        "Vidrio borosilicato resistente a cambios térmicos entre nevera (4 °C) y agua tibia (28 °C)",
+        "Anillo marcador móvil para verificar el pico tras semanas en frío",
+        "Paredes rectas fáciles de limpiar antes de guardar"
+      ],
+      "pros": [
+        "No absorbe olores de otros alimentos de la nevera",
+        "Tamaño amplio para refrescar directamente 150-200 g de prefermento en el mismo tarro"
+      ],
+      "cons": [
+        "Más alto que un frasco pequeño si tienes estantes bajos"
+      ],
+      "analysis": "El borosilicato del fermentador Kefirko soporta sin riesgo el salto térmico al sacarlo del frigorífico y añadirle agua templada para despertar el cultivo el fin de semana.",
+      "queryES": "Kefirko Sourdough Fermenter",
+      "queryUS": "Kefirko Sourdough Fermenter"
+    },
+    {
+      "name": "Kilner Sourdough Starter Set — Tarros Compactos para Nevera",
+      "badge": "❄️ Ocupa Mínimo Espacio",
+      "bestFor": "Aplicar el método scrapings guardando solo 20 g de reserva en la balda más fría",
+      "categorySpec": "Juego de 2 tarros de vidrio de 350 ml",
+      "capacityOrSize": "350 ml por unidad",
+      "powerOrMaterial": "Vidrio grueso + tapa metálica hermética",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Tapa metálica de rosca hermética ideal para semanas en frigorífico sin resecar la superficie",
+        "Formato compacto de 350 ml que cabe en cualquier rincón trasero del estante",
+        "Incluye segundo tarro para rotar limpio"
+      ],
+      "pros": [
+        "Cierre completamente estanco contra mohos ambientales y deshidratación",
+        "Espátula estrecha incluida para aprovechar hasta el último gramo sin desperdicio"
+      ],
+      "cons": [
+        "Si preparas dos hogazas grandes a la vez necesitarás un bol aparte para el prefermento"
+      ],
+      "analysis": "Con su tapa metálica hermética y sus 350 ml de volumen reducido, el tarro Kilner es perfecto para guardar una pequeña semilla de 20 gramos en la zona más fría de la nevera sin desperdiciar espacio ni harina.",
+      "queryES": "Kilner Sourdough Starter Set",
+      "queryUS": "Kilner Sourdough Starter Set"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no debes alimentar tu masa madre a diario si horneas una vez por semana",
+      "level": 2,
+      "paragraphs": [
+        "Muchos panaderos caseros abandonan la masa madre al cabo de un mes por culpa de un mito muy extendido: la idea de que hay que refrescarla todos los días a temperatura ambiente y tirar medio tarro a la basura cada mañana. Eso solo tiene sentido en un obrador profesional que hornea decenas de hogazas diarias, o durante los primeros 10 días de creación desde cero.",
+        "Cuando tu cultivo ya es estable y tiene más de dos semanas de vida, las levaduras salvajes y bacterias lácticas soportan perfectamente la hibernación en frío. A 4 °C su actividad metabólica cae por debajo del 5 %, lo que te permite olvidarte por completo del tarro entre lunes y viernes sin gastar un gramo de harina."
+      ],
+      "callout": {
+        "label": "Regla de Oro de la Nevera",
+        "text": "Guarda siempre el tarro en la balda inferior o en la parte trasera del estante central (3 °C - 4 °C), nunca en la puerta. Los cambios continuos de temperatura al abrir la puerta aceleran la acidez y la aparición de hooch."
+      }
+    },
+    {
+      "heading": "El método 'Scrapings' (cero desperdicio) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El método de los restos o scrapings es la técnica favorita de los panaderos de fin de semana porque elimina al 100 % el descarte de masa madre. En lugar de mantener 150 gramos eternos en la nevera, solo conservas una semilla mínima."
+      ],
+      "bullets": [
+        "1. Día de horneado (por ejemplo, sábado): Refrescas tu reserva con la cantidad exacta que pide tu receta (por ejemplo, si tienes 20 g de reserva, añades 60 g harina + 60 g agua = 140 g totales).",
+        "2. Uso en la masa: Cuando llega a su pico, viertes los 120 g que necesita tu receta en el bol de amasado y dejas únicamente los 15-20 g restantes pegados al fondo y paredes del tarro.",
+        "3. Almacenamiento inmediato: Tapas ese tarro con cierre hermético y lo metes directo a la nevera. No necesitas alimentarlo antes de guardarlo si vas a hornear en 1 o 2 semanas.",
+        "4. Próximo horneado (viernes siguiente): Sacas el tarro con los 20 g fríos, añades el agua templada (28 °C) y la harina exacta de tu siguiente receta, y en 5-6 horas vuelves a tener el cultivo en su pico sin haber tirado nada."
+      ]
+    },
+    {
+      "heading": "Tiempos máximos de conservación y cómo preparar pausas largas",
+      "level": 2,
+      "paragraphs": [
+        "Según cuánto tiempo vayas a estar sin hornear (vacaciones, verano o parón temporal), conviene ajustar ligeramente la hidratación y el momento de entrada al frigorífico para que el cultivo despierte sin acidez excesiva."
+      ],
+      "table": {
+        "caption": "Guía de conservación en frío según la duración de la pausa",
+        "headers": [
+          "Duración sin hornear",
+          "Preparación previa antes de guardar",
+          "Refrescos necesarios al despertar"
+        ],
+        "rows": [
+          [
+            "1 a 2 semanas (uso semanal)",
+            "Guardar restos (15-20 g) cerrados herméticos a 4 °C",
+            "1 solo refresco directo con la dosis de la receta"
+          ],
+          [
+            "3 a 6 semanas (vacaciones)",
+            "Refresco firme (60 % hidratación: 20 g madre + 50 g harina + 30 g agua), esperar 1 h y refrigerar",
+            "2 refrescos 1:2:2 a temperatura ambiente (24 h)"
+          ],
+          [
+            "Más de 2 meses",
+            "Extender capa fina sobre papel de horno, secar al aire 24 h y guardar escamas en tarro seco",
+            "Rehidratar 15 g de escamas con 30 g agua + 30 g harina (48 h)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué errores provocan moho o muerte del cultivo en el frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de la masa madre en nevera no es el hambre, sino la suciedad en los bordes superiores del vidrio. Si tras remover el tarro dejas restos finos pegados cerca de la rosca de la tapa, esos restos se resecan y se convierten en el lugar perfecto para que germinen esporas de moho ambiental.",
+        "Limpia siempre las paredes internas del frasco con una espátula de silicona o pasa la mezcla a un tarro limpio cada dos o tres semanas. Asimismo, cierra la tapa de forma hermética dentro de la nevera: a 4 °C el cultivo apenas genera gas para reventar el vidrio, y el cierre estanco impide que absorba olores de quesos o cebollas y evita que la superficie forme costra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo esperar a que la masa madre suba después de refrescarla antes de meterla en la nevera?",
+      "answer": "Si aplicas el método sin desperdicio guardando 20 g tras hornear, puedes meterla directo sin refrescar. Si vas a hacer un refresco previo para una pausa de 4 semanas, déjala arrancar 1 o 2 horas a temperatura ambiente hasta que empiece a burbujear ligeramente y métela en la nevera antes de que alcance su pico."
+    },
+    {
+      "question": "¿Se puede congelar la masa madre si me voy varios meses?",
+      "answer": "Sí aguanta congelada hasta 6 meses, aunque la formación de cristales de hielo daña un porcentaje de levaduras y tarda 2-3 días en recuperar su vigor al descongelar. Secar una lámina fina sobre papel vegetal en escamas conserva mucha mejor viabilidad a largo plazo."
+    },
+    {
+      "question": "¿Por qué mi masa madre tarda más en subir cuando la saco fría de la nevera?",
+      "answer": "Porque las levaduras a 4 °C están inactivas. Si mezclas directamente harina fría con agua del tiempo sobre un cultivo a 4 °C, la mezcla quedará a 14-15 °C y tardará 10 horas. Usa agua tibia a 29-30 °C en ese primer refresco para compensar el frío del tarro y acelerar el despertar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

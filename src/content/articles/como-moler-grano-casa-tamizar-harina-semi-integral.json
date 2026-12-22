@@ -1,0 +1,200 @@
+{
+  "id": 53,
+  "slug": "como-moler-grano-casa-tamizar-harina-semi-integral",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Cómo Moler Grano en Casa y Tamizar Harina Semi-Integral (T80/T85)",
+  "metaDescription": "Ajuste de muelas, tamizado del salvado grueso para ganar volumen en hogazas y por qué la harina recién molida absorbe un 8% más de agua.",
+  "primaryKeyword": "como moler grano en casa hacer harina",
+  "secondaryKeywords": [
+    "tamizar harina recien molida t80 t85",
+    "hidratacion harina fresca molino"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como moler grano en casa hacer harina",
+  "amazonBrandsModels": [
+    "Mockmill 100",
+    "KoMo Fidibus 21"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Molienda y tamizado",
+    "hydrationOrCapacity": "T80 - T85 (82% ext.)",
+    "flourOrPower": "+8% hidratación",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "10 min molienda"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1454,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener una harina semi-integral T80 o T85 equilibrada en casa, ajusta las muelas de piedra al punto más fino sin que rocen en vacío y tamiza la harina recién molida por un cedazo de malla #40 (400 micras). Retirarás entre un 12% y un 18% de salvado grueso, ganando volumen y alveolado sin perder el sabor del germen.",
+  "products": [
+    {
+      "name": "Mockmill 100 — Molino de Cereales de Piedra de Corindón (360 W)",
+      "badge": "🏆 Mejor Velocidad y Finura",
+      "bestFor": "Moler trigo, espelta y centeno superfino en pocos minutos sin recalentar el grano",
+      "categorySpec": "Muelas de corindón-cerámica de 90 mm con regulación continua por palanca",
+      "capacityOrSize": "100 g/min de harina fina (tolva de 1,1 kg)",
+      "powerOrMaterial": "360 W — carcasa de Arboblend (bioplástico técnico)",
+      "priceRange": "280 - 340 €",
+      "keySpecs": [
+        "Ajuste preciso de muelas mediante palanca lateral numerada",
+        "Desmontaje sin herramientas para limpiar la cámara de molienda",
+        "Capaz de moler garbanzo seco, maíz y trigo duro sin atascos",
+        "Molienda fría que preserva aceites esenciales del germen"
+      ],
+      "pros": [
+        "Granulación muy fina apta para tamizar harinas semi-integrales T80",
+        "Limpieza comodísima en menos de dos minutos",
+        "Excelente relación potencia-precio frente a modelos de madera"
+      ],
+      "cons": [
+        "Estética funcional menos cálida que los molinos de haya maciza",
+        "Nivel sonoro alrededor de 70 dB durante la molienda"
+      ],
+      "analysis": "Cuando mueles grano en casa con la intención de tamizar para sacar una T80 o T85 panificable, la finura de la primera pasada es determinante. Si las muelas dejan partículas gruesas, perderás demasiada sémola útil en el tamiz. El Mockmill 100 tritura el endospermo con tanta finura que, al pasarlo por una malla de 400 micras, prácticamente solo queda retenido el salvado laminar ligero.",
+      "queryES": "Mockmill 100 molino cereales",
+      "queryUS": "Mockmill 100 grain mill"
+    },
+    {
+      "name": "KoMo Fidibus 21 — Molino Doméstico de Madera de Haya (250 W)",
+      "badge": "🪵 Diseño Artesanal Silencioso",
+      "bestFor": "Hogares que muelen 1 a 2 kg semanales y dejan el molino a la vista",
+      "categorySpec": "Muelas de corindón-cerámica de 75 mm con cuerpo de haya maciza",
+      "capacityOrSize": "100 g/min de harina fina (tolva de 850 g)",
+      "powerOrMaterial": "250 W — madera de haya tratada con aceites vegetales",
+      "priceRange": "320 - 380 €",
+      "keySpecs": [
+        "Regulación de grosor girando directamente la tolva superior",
+        "Amortiguación acústica superior gracias a la caja de madera maciza",
+        "Cámara de molienda accesible girando la tolva sin herramientas",
+        "Garantía amplia del fabricante austriaco-alemán"
+      ],
+      "pros": [
+        "Más silencioso y agradable al oído que los cuerpos sintéticos",
+        "Construcción robusta que dura décadas sobre la encimera",
+        "Molienda muy homogénea para trigo, espelta y trigo sarraceno"
+      ],
+      "cons": [
+        "Motor de 250 W menos indicado para maíz duro o legumbres muy grandes",
+        "Tolva de 850 g algo justa si haces lotes grandes de pan"
+      ],
+      "analysis": "El KoMo Fidibus 21 es un clásico para el panadero doméstico que busca calidad de molienda en un formato compacto y estético. Su motor de 250 W mueve las piedras de 75 mm con suavidad suficiente para obtener harina integral lista para amasar o tamizar, manteniendo la temperatura por debajo de los 40 °C para no oxidar las vitaminas ni los aromas dulces del trigo recién partido.",
+      "queryES": "KoMo Fidibus 21 molino",
+      "queryUS": "KoMo Fidibus 21 grain mill"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la harina recién molida transforma el sabor y la hidratación",
+      "level": 2,
+      "paragraphs": [
+        "El grano de trigo entero es una cápsula sellada que protege al germen y sus aceites esenciales de la oxidación. En cuanto las piedras del molino rompen el grano, comienza una oxidación enzimática rápida: los aromas a avellana, miel y cereal dulce están en su punto máximo durante las primeras 48 horas. Además, la harina fresca contiene las enzimas amilasas y proteasas intactas, lo que acelera la fermentación frente a una harina comercial almacenada durante meses.",
+        "Desde el punto de vista técnico, el cambio más drástico está en la absorción de agua. El salvado recién triturado y el almidón dañado por la molienda de piedra absorben entre un 6% y un 10% más de agua que una harina blanca industrial equivalente. Una fórmula al 75% de hidratación con harina recién molida puede sentirse al tacto igual de firme que una masa al 66% con harina blanca."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Deja reposar la harina recién molida al menos 20-30 minutos antes de pesar el agua si sale tibia del molino (~38 °C), o ajusta la temperatura del agua con la fórmula TDM para que la masa no arranque caliente."
+      }
+    },
+    {
+      "heading": "Cómo ajustar las muelas y elegir el tamiz para T80 y T85",
+      "level": 2,
+      "paragraphs": [
+        "Moler al 100% integral produce panes muy nutritivos, pero las láminas afiladas del salvado actúan como microcuchillas que seccionan las hebras de gluten durante el amasado y la fermentación. Si buscas una hogaza abierta, alta y con corteza fina pero conservando el germen aceitoso y todo el sabor del grano, la solución de los panaderos artesanos es tamizar parte del salvado grueso para obtener una harina semi-integral tipo T80 o T85 (tasa de extracción del 80% al 85%).",
+        "Para lograrlo, enciende el molino en vacío, cierra las muelas poco a poco hasta oír el primer roce suave de piedra contra piedra y retrocede media raya para evitar desgaste. Vierte el grano con el motor ya en marcha. Después, pasa la harina resultante por un cedazo o tamiz de acero inoxidable."
+      ],
+      "table": {
+        "caption": "Equivalencia de mallas de tamizado para harinas molidas en casa",
+        "headers": [
+          "Malla del tamiz (Mesh / Micras)",
+          "Salvado retenido aprox.",
+          "Tipo de harina resultante",
+          "Uso panadero ideal"
+        ],
+        "rows": [
+          [
+            "Sin tamizar",
+            "0% (100% extracción)",
+            "T150 / Integral completa",
+            "Panes de molde, centeno y hogazas rústicas densas"
+          ],
+          [
+            "Malla #30 (600 micras)",
+            "8% - 10%",
+            "T110 / Semi-integral rústica",
+            "Hogazas campestres con buena textura y fibra"
+          ],
+          [
+            "Malla #40 (400 micras)",
+            "14% - 18%",
+            "T80 - T85 / Semi-integral fina",
+            "Hogazas alveoladas con masa madre y baguettes"
+          ],
+          [
+            "Malla #60 (250 micras)",
+            "25% - 30%",
+            "T65 casera (blanca rústica)",
+            "Brioche, pizza y masas que exigen máxima elasticidad"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué hacer con el salvado sobrante y cómo rehidratarlo",
+      "level": 2,
+      "paragraphs": [
+        "Tirar el salvado que queda en el tamiz sería desperdiciar fibra y aroma. Tienes dos salidas muy prácticas: usarlo para espolvorear las palas de madera y bannetons (evita que la masa se pegue mejor que la harina blanca), o escaldarlo aparte para reincorporarlo a la masa sin que rompa el gluten.",
+        "Cuando escaldas el salvado con el doble de su peso en agua hirviendo y lo dejas enfriar antes de añadirlo al final del amasado, las aristas del salvado se ablandan por completo y retienen humedad extra. Así obtienes un pan técnicamente integral al 100%, pero con la esponjosidad y el volumen de una harina semi-integral."
+      ],
+      "bullets": [
+        "Muele un 20% más de grano del peso de harina que pide la receta si vas a tamizar con malla #40.",
+        "Pesa primero la harina ya tamizada para ajustar con exactitud el agua y la sal según el porcentaje panadero.",
+        "Congela el salvado sobrante en bolsa hermética si no lo vas a usar en una semana para evitar que se enrancie."
+      ]
+    },
+    {
+      "heading": "Elección del grano: trigos duros, blandos y cereales antiguos",
+      "level": 2,
+      "paragraphs": [
+        "No todo el trigo en grano sirve para hacer hogazas altas. El trigo rojo de primavera (Hard Red Spring) o el trigo duro panificable de fuerza (con 12,5% a 14% de proteína) ofrece una red de gluten capaz de sostener fermentaciones largas tras la molienda. Por el contrario, los trigos blandos de repostería tienen poca proteína y darán panes bajos si no se mezclan con harina de fuerza.",
+        "Cereales antiguos como la espelta, el kamut (khorasan) o la escaña aportan un color dorado precioso y un sabor dulce muy característico, pero su gluten es mucho más extensible y frágil. Con ellos conviene reducir la hidratación entre un 4% y un 6% respecto al trigo moderno y acortar la autólisis a 30 minutos."
+      ]
+    },
+    {
+      "heading": "Cuidado de las piedras y limpieza del molino",
+      "level": 2,
+      "paragraphs": [
+        "Nunca laves las muelas de piedra con agua ni las dejes húmedas: el almidón residual se convertiría en un cemento duro capaz de bloquear el motor. Para limpiar un molino doméstico, basta con moler un puñado de arroz blanco seco o trigo duro cada cierto tiempo, y cepillar en seco la cámara de molienda si estuvo parado varias semanas.",
+        "Evita moler semillas oleaginosas puras (lino, sésamo, chía o frutos secos) en un molino de piedra para cereales, ya que su aceite empasta los poros del corindón. Si quieres añadir semillas, muélelas mezcladas con abundante grano de trigo seco o tritúralas aparte en un molinillo de cuchillas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo madurar la harina recién molida durante días antes de hacer pan?",
+      "answer": "En la industria la harina blanca se deja oxidar semanas para blanquearla y estabilizarla, pero en casa eso destruye el aroma del germen. Para panadería artesanal con autólisis y masa madre, moler justo antes de amasar ofrece el mejor sabor y una fermentación muy viva."
+    },
+    {
+      "question": "¿Puedo hacer autólisis larga con harina recién molida?",
+      "answer": "Sí, entre 45 y 60 minutos es ideal para que el salvado fino se hidrate sin rasgar el gluten. Evita autólisis de más de 2 horas con harinas frescas en verano porque la alta actividad enzimática puede ablandar en exceso la masa."
+    },
+    {
+      "question": "¿Dónde compro grano limpio apto para consumo humano?",
+      "answer": "Compra siempre cereal etiquetado para consumo humano o molinería ecológica (trigo panificable, espelta descascarillada, centeno). Nunca uses grano de siembra ni pienso agrícola, ya que pueden contener tratamientos antifúngicos o piedras pequeñas que dañan las muelas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

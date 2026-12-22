@@ -1,0 +1,218 @@
+{
+  "id": 175,
+  "slug": "amasadoras-bosch-mum-comparativa-pan",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasadoras Bosch MUM (MUM2, MUM5 y OptiMUM): Cuál Sirve para Pan",
+  "metaDescription": "Diferencias reales entre Bosch MUM2, MUM5 CreationLine y OptiMUM Serie 8: potencia, capacidad de bol, movimiento 3D y durabilidad amasando pan.",
+  "primaryKeyword": "amasadoras bosch mum comparativa",
+  "secondaryKeywords": [
+    "bosch mum2 vs mum5 vs optimum",
+    "cual bosch mum comprar para pan"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): amasadoras bosch mum comparativa",
+  "amazonBrandsModels": [
+    "Bosch MUM5 CreationLine",
+    "Bosch OptiMUM Serie 8",
+    "Bosch Serie 2 MUMS2EW00"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Robots Amasadores Bosch MUM",
+    "hydrationOrCapacity": "Boles de 3,8 L a 5,5 L (500 g a 1,1 kg harina)",
+    "flourOrPower": "700 W a 1.500 W con PlanetaryMixing 3D",
+    "skillLevel": "Principiante / Intermedio",
+    "bakingTime": "Amasados de 6 a 10 minutos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de las amasadoras Bosch MUM disponibles en Amazon, la Bosch MUM5 CreationLine (1.000 W, bol de 3,9 L) es la mejor opción en relación calidad-precio para hacer 1 hogaza casera semanal (hasta 650 g de harina). Si horneas dos panes a la vez o masas duras frecuentes, necesitas dar el salto a la Bosch OptiMUM Serie 8 (1.500 W, cuerpo metálico y bol de 5,5 L), mientras que la Serie 2 (MUMS2EW00, 700 W) debe limitarse a masas blandas ocasionales.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Bosch MUM en Amazon para amasado de pan",
+    "headers": [
+      "Modelo Bosch",
+      "Potencia",
+      "Capacidad del bol",
+      "Límite real harina pan",
+      "Material del cuerpo"
+    ],
+    "rows": [
+      [
+        "Bosch MUM5 CreationLine (MUM58...)",
+        "1.000 W",
+        "3,9 litros",
+        "Hasta 650 - 750 g (1 hogaza)",
+        "Plástico ABS reforzado"
+      ],
+      [
+        "Bosch OptiMUM Serie 8 (MUM9...)",
+        "1.500 W",
+        "5,5 litros",
+        "Hasta 1,1 - 1,2 kg (2 hogazas)",
+        "Aluminio fundido metálico"
+      ],
+      [
+        "Bosch Serie 2 (MUMS2EW00)",
+        "700 W",
+        "3,8 litros",
+        "Máximo 500 g hidratados (>65%)",
+        "Plástico ligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch MUM5 CreationLine — La superventas equilibrada para 1 hogaza",
+      "badge": "🏆 Mejor Calidad-Precio Doméstica",
+      "bestFor": "Hogazas semanales de 500–700 g de harina, pizzas y repostería en cocinas medianas",
+      "categorySpec": "Motor 1.000 W con amasado planetario 3D y 7 velocidades",
+      "capacityOrSize": "Bol de acero inoxidable de 3,9 litros",
+      "powerOrMaterial": "1.000 W / Plástico ABS robusto",
+      "priceRange": "185€ - 260€",
+      "keySpecs": [
+        "Movimiento 3D PlanetaryMixing que barre el fondo y los laterales",
+        "Brazo multifunción EasyArmLift con 3 posiciones",
+        "Incluye bolsa guarda-accesorios, cortador-rallador y batidores",
+        "Ventosas de goma en la base para evitar desplazamientos"
+      ],
+      "pros": [
+        "Tamaño muy compacto y ligero (fácil de guardar en un armario)",
+        "El movimiento 3D integra la harina más rápido que planetarias básicas",
+        "Precio muy competitivo frente a marcas de metal completo"
+      ],
+      "cons": [
+        "El brazo basculante flexa ligeramente con masas duras de pizza (<60% agua)",
+        "Su bol de 3,9 L no admite tandas de 1 kg de harina"
+      ],
+      "analysis": "La Bosch MUM5 CreationLine es probablemente la amasadora doméstica más popular de Amazon Europa, y por buenas razones. Aunque su carcasa es de plástico ABS y no de metal fundido como una KitchenAid o una OptiMUM, sus 1.000 W reales y su movimiento planetario 3D (que gira el gancho en tres direcciones simultáneas) amasan una hogaza de 500 a 650 gramos de harina con sorprendente soltura. Eso sí, hay que conocer su límite mecánico: está diseñada para 1 hogaza por tanda y agradece hidrataciones del 65% en adelante. Si intentas meter 900 gramos de masa seca de bagels, el cabezal cabeceará y el motor se calentará.",
+      "queryES": "Bosch MUM5 CreationLine amasadora",
+      "queryUS": "Bosch MUM5 CreationLine stand mixer"
+    },
+    {
+      "name": "Bosch OptiMUM Serie 8 — Potencia metálica para panadería seria",
+      "badge": "💪 Mejor Bosch para Pan Pesado",
+      "bestFor": "Panaderos frecuentes, masas de 1 kg de harina, brioches grandes y centeno",
+      "categorySpec": "Cuerpo de aluminio fundido con motor 1.500 W y sensor de masa",
+      "capacityOrSize": "Bol XL de acero inoxidable de 5,5 litros con asas",
+      "powerOrMaterial": "1.500 W / Aluminio fundido",
+      "priceRange": "460€ - 620€",
+      "keySpecs": [
+        "Motor de 1.500 W con control inteligente de par (mantiene velocidad constante)",
+        "Báscula integrada y temporizador en versiones seleccionadas (MUM9BX5S...)",
+        "Cuerpo íntegro de metal que elimina el balanceo del cabezal",
+        "Bol de 5,5 L apto para ~2,5–3 kg de masa total"
+      ],
+      "pros": [
+        "Estabilidad brutal sobre la encimera incluso amasando 1,1 kg de harina",
+        "El sensor automático ajusta la fuerza sin perder revoluciones en masas densas",
+        "Accesorios de gran robustez con código de colores para no equivocar la toma"
+      ],
+      "cons": [
+        "Precio y peso muy superiores (supera los 10 kg)",
+        "Ocupa bastante más espacio que la MUM5"
+      ],
+      "analysis": "Si quieres una Bosch pero la MUM5 se te queda pequeña por capacidad o rigidez de chasis, la OptiMUM Serie 8 juega en la liga profesional doméstica. Su cuerpo de aluminio fundido y su motor de 1.500 W con regulación electrónica de carga permiten amasar dos hogazas medianas a la vez o masas enriquecidas de roscón y brioche sin que el cabezal tiemble. En modelos superiores de la serie incluye báscula integrada en el propio bol y programas automáticos SensorControl para masa levada.",
+      "queryES": "Bosch OptiMUM Serie 8 amasadora",
+      "queryUS": "Bosch OptiMUM stand mixer"
+    },
+    {
+      "name": "Bosch Serie 2 MUMS2EW00 — Entrada económica para masas suaves",
+      "badge": "💶 Opción de Entrada Económica",
+      "bestFor": "Repostería, bizcochos y pan ocasional de 400–500 g de harina blanda",
+      "categorySpec": "Motor de 700 W con bol de 3,8 litros",
+      "capacityOrSize": "3,8 litros",
+      "powerOrMaterial": "700 W / Plástico compacto",
+      "priceRange": "110€ - 145€",
+      "keySpecs": [
+        "Ultra ligera y compacta para cocinas diminutas",
+        "4 niveles de velocidad y amasado 3D",
+        "Bol de 3,8 L de acero inoxidable o plástico según variante",
+        "Muy fácil de lavar y guardar"
+      ],
+      "pros": [
+        "Precio muy bajo para empezar en el mundo de los robots de cocina",
+        "Suficiente para masas hidratadas de focaccia o pan rápido de molde"
+      ],
+      "cons": [
+        "700 W se quedan cortos para masas de pizza firmes o amasados largos",
+        "Flexión visible del brazo si fuerzas la capacidad"
+      ],
+      "analysis": "La Bosch Serie 2 MUMS2EW00 sustituyó a las clásicas MUM4 como gama de acceso. Funciona bien para montar claras, batir bizcochos y amasar puntualmente un pan sencillo de 450 g de harina con buena hidratación, pero si sabes que vas a hornear pan cada semana, compensa invertir los 70 euros extra que cuesta la MUM5 CreationLine.",
+      "queryES": "Bosch Serie 2 MUMS2EW00",
+      "queryUS": "Bosch MUM Series 2 mixer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El sistema 3D PlanetaryMixing: por qué 1.000 W en Bosch rinden distinto",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las batidoras planetarias clásicas donde el gancho gira en un plano horizontal plano, Bosch utiliza en las MUM2, MUM5 y OptiMUM una excéntrica inclinada denominada '3D PlanetaryMixing'. El gancho no solo orbita alrededor del bol, sino que describe una elipse tridimensional que imita el movimiento de la mano al recoger masa desde el fondo hacia el centro.",
+        "En la práctica, esto significa que la harina del fondo del bol se integra en apenas 60 segundos sin necesidad de parar diez veces con la espátula, y una masa estándar al 68% de hidratación queda desarrollada en unos 7–8 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "En la Bosch MUM5 y Serie 2, amasa el pan siempre en la velocidad 1 o 2 (máximo 3 de 7). Nunca subas al 5 o 6 con el gancho puesto, porque además de forzar los engranajes de plástico internos, calentarás la masa muy rápido."
+      }
+    },
+    {
+      "heading": "Por qué las amasadoras de plástico (MUM2 y MUM5) flexan con masas duras",
+      "level": 2,
+      "paragraphs": [
+        "Es importante ser honestos con un detalle que sorprende a muchos compradores primerizos: tanto la MUM2 como la MUM5 tienen la carcasa y la bisagra del brazo en plástico ABS. Cuando amasas una masa de bagels (52% de hidratación) o una pizza napolitana muy firme, verás que el cabezal sube y baja ligeramente unos milímetros en cada vuelta del gancho.",
+        "Ese pequeño balanceo entra dentro de lo normal en la serie MUM5 y no significa que esté rota, pero sí te avisa de que estás cerca del límite mecánico del aparato. Si te apasionan las masas secas o de más de 750 g de harina, la solución dentro de la marca es el chasis metálico de la OptiMUM Serie 8."
+      ]
+    },
+    {
+      "heading": "El detalle de los kits de accesorios: ¿merece la pena el pack completo?",
+      "level": 2,
+      "paragraphs": [
+        "Bosch vende la MUM5 bajo múltiples códigos (MUM54A00 básica, MUM58720, MUM58259, etc.) que comparten exactamente el mismo motor de 1.000 W pero cambian los accesorios incluidos en la caja: jarra batidora, picadora de carne, exprimidor o discos ralladores.",
+        "Si solo buscas hacer pan y repostería, la versión básica con bol de acero, gancho amasador, varilla batidora y mezclador te ahorra dinero y espacio de almacenamiento. En cambio, si quieres aprovechar el motor para rallar queso, picar carne o hacer purés, los packs CreationLine salen mucho más rentables que comprar accesorios sueltos después."
+      ]
+    },
+    {
+      "heading": "Tiempos de descanso térmico para alargar la vida de tu Bosch",
+      "level": 2,
+      "paragraphs": [
+        "Los motores universales de escobillas de las gamas MUM2 y MUM5 están pensados para ciclos domésticos intermitentes. Si vas a encadenar dos amasados seguidos (por ejemplo, dos tandas de masa de pizza de 600 g), deja descansar la máquina al menos 15 minutos entre tanda y tanda para que el motor y la grasa de los engranajes disipen el calor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: qué Bosch MUM elegir según tu panadería",
+    "paragraphs": [
+      "Descarta la Bosch Serie 2 si el pan es tu prioridad principal: sus 700 W son justos y la diferencia de precio hacia una MUM5 es pequeña para el salto de potencia y durabilidad que obtienes.",
+      "Elige la Bosch MUM5 CreationLine (1.000 W) si horneas 1 hogaza a la semana, haces pizzas caseras para 2–4 personas y buscas una amasadora ligera que quepa en cualquier armario por unos 200 euros. Da el salto a la Bosch OptiMUM Serie 8 (1.500 W) si horneas dos hogazas grandes por sesión, haces masas enriquecidas pesadas o quieres un chasis metálico rígido para muchos años de uso intensivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta harina cabe realmente en el bol de 3,9 L de la Bosch MUM5?",
+      "answer": "El límite óptimo para panadería en la MUM5 está entre 500 g y 650 g de harina (lo que produce una hogaza de ~900 g a 1,1 kg). Aunque el manual indica hasta 750 g de harina, con masas secas por debajo del 60% de agua conviene no pasar de 600 g."
+    },
+    {
+      "question": "¿La Bosch MUM5 sirve para amasar roscón de reyes o brioche?",
+      "answer": "Sí, amasa perfectamente brioche o roscón de hasta 500 g de harina siempre que apliques descansos de 5 minutos cada 6–7 minutos de amasado para que no se caliente ni la masa ni el motor."
+    },
+    {
+      "question": "¿Los accesorios de la MUM5 encajan en la OptiMUM?",
+      "answer": "No, las tomas de potencia, los boles y los ganchos de la gama OptiMUM Serie 8 son de mayor tamaño y tienen un sistema de anclaje diferente al de la serie MUM5."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

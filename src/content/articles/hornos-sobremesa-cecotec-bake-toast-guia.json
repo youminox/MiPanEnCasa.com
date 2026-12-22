@@ -1,0 +1,227 @@
+{
+  "id": 167,
+  "slug": "hornos-sobremesa-cecotec-bake-toast-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Hornos Sobremesa Cecotec Bake&Toast: Qué Capacidad Sirve para Pan",
+  "metaDescription": "Comparamos las capacidades (26 L, 30 L, 45 L y 60 L) de la línea Cecotec Bake&Toast en Amazon para evitar quemar la cúpula de tus hogazas.",
+  "primaryKeyword": "hornos sobremesa cecotec bake and toast",
+  "secondaryKeywords": [
+    "que cecotec bake toast comprar para pan",
+    "capacidad litros hornos cecotec"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): hornos sobremesa cecotec bake and toast",
+  "amazonBrandsModels": [
+    "Cecotec Bake&Toast 3090",
+    "Cecotec Bake&Toast 4500 Black Gyro",
+    "Cecotec Bake&Toast 6090"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Hornos Eléctricos Sobremesa Cecotec",
+    "hydrationOrCapacity": "26 L - 60 L (óptimo pan: 45 L a 60 L)",
+    "flourOrPower": "1.500 W a 2.200 W (hasta 230 °C)",
+    "skillLevel": "Principiante / Intermedio",
+    "bakingTime": "35 - 45 min por hogaza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1643,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear pan casero con garantías en la gama Cecotec Bake&Toast de Amazon, necesitas al menos 45 litros de capacidad (Cecotec Bake&Toast 4500 Black Gyro, 2.000 W) o 60 litros (Bake&Toast 6090, 2.200 W). Los modelos compactos de 26 L y 30 L (como el 3090) sirven para panecillos, chapatas planas o rebanar, pero tienen muy poca altura libre entre la piedra y las resistencias superiores, quemando la cúpula de las hogazas antes de cocer la miga.",
+  "comparisonTable": {
+    "caption": "Comparativa de capacidades Cecotec Bake&Toast en Amazon para panadería doméstica",
+    "headers": [
+      "Modelo Cecotec",
+      "Capacidad",
+      "Potencia",
+      "Altura útil aprox.",
+      "Veredicto para pan"
+    ],
+    "rows": [
+      [
+        "Cecotec Bake&Toast 4500 Black Gyro",
+        "45 litros",
+        "2.000 W",
+        "~22 cm útiles",
+        "Equilibrio ideal: caben hogazas de 900 g y piedra refractaria"
+      ],
+      [
+        "Cecotec Bake&Toast 6090",
+        "60 litros",
+        "2.200 W",
+        "~25 cm útiles",
+        "El mejor para olla de hierro fundido o dos barras largas"
+      ],
+      [
+        "Cecotec Bake&Toast 3090",
+        "30 litros",
+        "1.500 W",
+        "~17 cm útiles",
+        "Solo apto para pan de molde bajo, focaccia o panecillos"
+      ],
+      [
+        "Cecotec Bake&Toast 2600",
+        "26 litros",
+        "1.500 W",
+        "~15 cm útiles",
+        "Insuficiente para hogazas: quema la corteza superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Bake&Toast 4500 Black Gyro — El mínimo recomendado para hogazas",
+      "badge": "🏆 Mejor Equilibrio Tamaño-Precio",
+      "bestFor": "Hogazas sobre piedra de cordierita, pan de molde alto y focaccias",
+      "categorySpec": "Horno de sobremesa 45 L con convección desconectable y luz",
+      "capacityOrSize": "45 litros (acero lacado negro)",
+      "powerOrMaterial": "2.000 W / Puerta doble cristal",
+      "priceRange": "105€ - 135€",
+      "keySpecs": [
+        "Potencia de 2.000 W con temperatura regulable hasta 230 °C",
+        "Selector independiente de calor estático (arriba/abajo) y convección",
+        "Luz interior y puerta de doble vidrio para contener el calor",
+        "Temporizador de hasta 60 minutos y rustidor giratorio"
+      ],
+      "pros": [
+        "Altura suficiente para que una hogaza de 900 g suba sin tocar las resistencias",
+        "Permite desconectar el ventilador durante la primera mitad del horneado",
+        "Buena relación litros-precio frente a marcas de gama alta"
+      ],
+      "cons": [
+        "El termostato analógico conviene calibrarlo con un termómetro de horno interno",
+        "Las paredes exteriores se calientan bastante tras 45 minutos a 230 °C"
+      ],
+      "analysis": "El Cecotec Bake&Toast 4500 Black Gyro marca la frontera real entre un tostador grande y un horno capaz de hornear pan artesano serio. Sus 45 litros ofrecen el ancho y la altura necesarios para introducir una piedra de cordierita de 38 x 30 cm en el riel inferior y dejar unos 18–20 cm libres hasta los tubos calefactores superiores. Además, incorpora puerta de doble cristal (ausente en algunos modelos más básicos), lo que reduce la pérdida térmica cuando necesitas hornear a 230 °C durante 40 minutos. Su selector de modos permite trabajar con calor arriba y abajo sin ventilador al inicio y activar la convección los últimos 10 minutos.",
+      "queryES": "Cecotec Bake Toast 4500 Black Gyro",
+      "queryUS": "Cecotec Bake Toast 4500 countertop oven"
+    },
+    {
+      "name": "Cecotec Bake&Toast 6090 — Capacidad XL para olla de hierro o doble barra",
+      "badge": "🔥 Mejor para Olla y Piedra Grande",
+      "bestFor": "Quienes hornean con Lodge Combo Cooker o dos barras grandes simultáneas",
+      "categorySpec": "Horno sobremesa XL de 60 L y 2.200 W",
+      "capacityOrSize": "60 litros",
+      "powerOrMaterial": "2.200 W / Acero inoxidable / Doble cristal",
+      "priceRange": "135€ - 175€",
+      "keySpecs": [
+        "Cámara amplia de 60 L que admite ollas de hierro fundido de 26 cm",
+        "Potencia de 2.200 W para recuperación térmica rápida",
+        "6 funciones de cocción con convección desconectable",
+        "Incluye bandeja, parrilla y piedra o accesorios según edición"
+      ],
+      "pros": [
+        "El único de la gama donde una olla de hierro entra con holgura sin rozar arriba",
+        "Permite hornear dos baguettes de 40 cm o dos moldes Pullman a la vez",
+        "Menor radiación directa sobre la cúpula de panes altos como panettone o brioche"
+      ],
+      "cons": [
+        "Ocupa casi tanto espacio como un microondas grande (unos 58 cm de ancho)",
+        "Tarda unos 20–25 minutos en alcanzar los 230 °C reales"
+      ],
+      "analysis": "Si tu intención es usar el horno de sobremesa como horno principal de panadería —por ejemplo en una segunda residencia, un piso sin horno empotrado o para no encender el horno gigante de casa en verano—, el Cecotec Bake&Toast 6090 es la elección acertada. Sus 60 litros y 2.200 W permiten alojar una olla de hierro fundido de 3,2 litros o una piedra refractaria gruesa con suficiente aire circulante alrededor para que el calor sea envolvente y no solo radiante desde arriba.",
+      "queryES": "Cecotec Bake Toast 6090 horno",
+      "queryUS": "Cecotec Bake Toast 6090 60L oven"
+    },
+    {
+      "name": "Cecotec Bake&Toast 3090 — Compacto para bollos, chapatas y tostado",
+      "badge": "📏 Opción Compacta Limitada",
+      "bestFor": "Cocinas muy pequeñas, panecillos planos, focaccias y horneado rápido",
+      "categorySpec": "Horno sobremesa de 30 L y 1.500 W",
+      "capacityOrSize": "30 litros",
+      "powerOrMaterial": "1.500 W / Acero y doble cristal",
+      "priceRange": "75€ - 98€",
+      "keySpecs": [
+        "Diseño compacto de 30 L con 1.500 W de potencia",
+        "Puerta de doble cristal y luz interior",
+        "Selector de convección y 6 funciones",
+        "Calentamiento muy rápido en 10 minutos"
+      ],
+      "pros": [
+        "Cabe en cualquier rincón de encimera",
+        "Consume poco para hornear panecillos, bagels o rebanadas diarias",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "Altura muy justa: una hogaza de 800 g casi toca la resistencia superior",
+        "No admite ollas de hierro fundido con tapa puesta"
+      ],
+      "analysis": "El Cecotec Bake&Toast 3090 suele ser el más vendido en Amazon por su precio tentador, pero conviene comprarlo con expectativas claras. Con 30 litros de capacidad total, la distancia entre la bandeja inferior y las resistencias de techo queda muy reducida en cuanto metes una piedra refractaria. Funciona genial para focaccias, pitas, bollos de hamburguesa o panecillos de 100 gramos, pero si sueñas con hogazas altas de masa madre, se te quedará corto de altura.",
+      "queryES": "Cecotec Bake Toast 3090 horno",
+      "queryUS": "Cecotec Bake Toast 3090 oven"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El problema de la altura útil en hornos de sobremesa: radiación vs convección",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un horno empotrado de cocina (60–70 litros con resistencias ocultas o bien alejadas), los hornos de sobremesa tienen resistencias de cuarzo o tubos metálicos al descubierto arriba y abajo. Cuando una hogaza de pan experimenta su expansión inicial (oven spring) y crece 6 o 7 centímetros hacia arriba, su cúpula se acerca peligrosamente a una resistencia al rojo vivo.",
+        "En un horno de 26 o 30 litros, esa distancia puede reducirse a apenas 3 o 4 centímetros: la corteza se carboniza en el minuto 15 mientras el centro de la miga sigue crudo a 75 °C. Por eso, el parámetro más importante en la serie Bake&Toast no es la potencia en vatios sino los litros y la altura interna real entre la rejilla inferior y el techo."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si ya tienes un Bake&Toast de 30 L o 45 L y notas que tuesta demasiado arriba, coloca una hoja suelta de papel de aluminio en forma de carpa sobre la hogaza a partir del minuto 15, o usa un termómetro de horno interno para verificar si los 230 °C del dial son reales."
+      }
+    },
+    {
+      "heading": "Temperatura máxima (230 °C) y cómo compensar frente a un horno de 250 °C",
+      "level": 2,
+      "paragraphs": [
+        "Toda la gama Cecotec Bake&Toast alcanza un máximo nominal de 230 °C (frente a los 250–260 °C de un horno doméstico grande). ¿Es suficiente para hacer buen pan? Sí, con un ajuste de técnica: precalienta el horno durante 25 minutos completos con una piedra de cordierita fina (1,2–1,5 cm) o una bandeja metálica invertida dentro para acumular energía térmica.",
+        "Además, los termostatos mecánicos de ruleta suelen tener desviaciones de ±15 °C respecto a lo marcado. Colocar un termómetro analógico barato de acero inoxidable dentro de la rejilla te dirá exactamente en qué punto del dial alcanza los 230 °C reales sin pasarse."
+      ]
+    },
+    {
+      "heading": "Cómo generar vapor de forma segura en un Cecotec Bake&Toast",
+      "level": 2,
+      "paragraphs": [
+        "Los hornos de sobremesa tienen resistencias inferiores expuestas y juntas de puerta menos herméticas que un horno encastrado. Nunca viertas agua fría directamente sobre la base del horno ni lances chorros sobre los tubos calientes porque podrías provocar un cortocircuito o deformar la chapa.",
+        "Para generar vapor limpio, utiliza un pequeño molde metálico con piedras volcánicas o tornillos de acero inoxidable en una esquina de la rejilla inferior y vierte apenas 60–80 ml de agua hirviendo al meter el pan, o bien cubre la hogaza los primeros 15 minutos con una campana metálica alta (si cabe en el modelo de 45 L o 60 L) para atrapar su propia humedad."
+      ]
+    },
+    {
+      "heading": "Diferencias entre modelos con y sin 'Gyro' y puerta de doble cristal",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de las referencias de Cecotec verás terminaciones como '3090', '4500 Black Gyro' o '6090'. Para panadería, fíjate en dos detalles clave de ficha técnica: que incluya puerta de doble cristal (retiene mucho mejor el calor y evita bajones bruscos al abrir) y que permita seleccionar calor arriba y abajo SIN ventilador.",
+        "La etiqueta 'Gyro' hace referencia al accesorio rustidor giratorio para pollos, que no usarás para pan pero viene acompañado en el 4500 Black Gyro de una cámara muy bien aislada y luz interior cómoda para vigilar el dorado de la corteza sin abrir la puerta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Cecotec Bake&Toast elegir según el tipo de pan que horneas",
+    "paragraphs": [
+      "Mide primero el hueco real de tu encimera dejando al menos 10 cm libres por los laterales y por detrás para ventilación. Si buscas hornear hogazas rústicas, pan de molde alto o pizzas sobre piedra refractaria, descarta los modelos de 26 y 30 litros y apunta directamente al Cecotec Bake&Toast 4500 Black Gyro (45 L) como punto mínimo equilibrado.",
+      "Si en tu cocina cabe un equipo de casi 60 cm de ancho y quieres meter una olla de hierro fundido o sacar dos barras largas de una sola hornada, el Cecotec Bake&Toast 6090 (60 L) es el único que te dará esa libertad térmica. Reserva el 3090 exclusivamente para pisos muy pequeños donde vayas a hornear panecillos, chapatas planas, bollos de hamburguesa o focaccias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una olla de hierro fundido Lodge LCC3 en el Cecotec Bake&Toast 4500?",
+      "answer": "Entra muy justa o roza según la altura de las asas y la tapa, dejando apenas margen para el calor superior. Para hornear cómodamente con olla de hierro fundido de 26 cm es mucho más recomendable el modelo de 60 litros (Bake&Toast 6090)."
+    },
+    {
+      "question": "¿Se puede usar piedra de cordierita dentro de un horno sobremesa Cecotec?",
+      "answer": "Sí, pero elige una piedra de grosor moderado (entre 1,2 y 1,5 cm) y deja al menos 3 cm libres alrededor de todos los bordes para que el aire caliente circule desde abajo hacia arriba y no sobrecaliente el termostato inferior."
+    },
+    {
+      "question": "¿El temporizador de 60 minutos es suficiente para precalentar y hornear?",
+      "answer": "El temporizador máximo es de 60 minutos, por lo que deberás ponerlo primero 20–25 minutos para precalentar, y al meter el pan volver a girar la ruleta hasta los 40–45 minutos de horneado."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": 219,
+  "slug": "bandejas-perforadas-baguettes-barras-pan",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Bandejas Perforadas para Baguettes y Barras de Pan Crujientes en Casa",
+  "metaDescription": "Comparamos bandejas perforadas de acero y silicona microperforada en Amazon (De Buyer, Lékué, MasterClass y USA Pan) para hornear barras aireadas.",
+  "primaryKeyword": "bandeja perforada para baguettes",
+  "secondaryKeywords": [
+    "molde barras pan crujientes horno",
+    "bandeja 3 4 baguettes amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): bandeja perforada para baguettes",
+  "amazonBrandsModels": [
+    "De Buyer Bandeja Perforada Baguettes",
+    "USA Pan Bandeja Baguettes",
+    "Lékué Molde 4 Mini Baguettes",
+    "MasterClass Crusty Bake Baguette"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bandejas perforadas para baguettes",
+    "hydrationOrCapacity": "2, 3 o 4 canales curvos",
+    "flourOrPower": "Acero antiadherente / silicona microperforada",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "18–24 min a 230–245 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1609,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bandejas perforadas para baguettes combinan canales curvos que sostienen la masa sin que se aplaste con miles de microperforaciones que dejan circular el calor y el vapor directamente bajo la base. Modelos metálicos como De Buyer o USA Pan ofrecen la corteza más fina y crujiente, mientras que la silicona microperforada de Lékué destaca por su desmoldado limpio.",
+  "comparisonTable": {
+    "caption": "Comparativa de bandejas perforadas para baguettes disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Capacidad",
+      "Dimensiones aprox.",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "De Buyer Bandeja Perforada Baguettes",
+        "Acero inoxidable / antiadherente",
+        "2 canales (o 3 según versión)",
+        "39 x 22 cm / 38 x 28 cm",
+        "Transmisión térmica francesa muy rápida"
+      ],
+      [
+        "USA Pan Bandeja Baguettes Perforada",
+        "Acero aluminizado + silicona Americoat",
+        "3 canales",
+        "40 x 23 cm",
+        "Antiadherente líder sin pegar masas húmedas"
+      ],
+      [
+        "Lékué Molde 4 Mini Baguettes",
+        "Silicona platino microperforada",
+        "4 mini baguettes (25 cm)",
+        "29 x 20 cm",
+        "Cero pegado y fácil de guardar/lavar"
+      ],
+      [
+        "MasterClass Crusty Bake Baguette",
+        "Acero al carbono perforado",
+        "2 canales",
+        "39 x 16 cm",
+        "Opción económica y compacta de acero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "De Buyer Bandeja Perforada Baguettes — Diseño francés de obrador",
+      "badge": "🥖 Mejor corteza fina y crujiente",
+      "bestFor": "Barras rústicas y baguettes tradicionales con base bien tostada",
+      "categorySpec": "Soporte ondulado microperforado",
+      "capacityOrSize": "2 o 3 baguettes de hasta 38 cm",
+      "powerOrMaterial": "Acero antiadherente perforado de alta conductividad",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Perforaciones calibradas para evacuar humedad y dorar la base",
+        "Curvatura ancha que permite expandir la barra sin marcas artificiales",
+        "Soporta temperaturas de horno hasta 260 °C",
+        "Calidad de fabricación francesa De Buyer"
+      ],
+      "pros": [
+        "Calienta mucho más rápido que la silicona logrando base sonora y crujiente",
+        "Perfecta para hornear con bandeja de vapor inferior",
+        "Ligera y muy manejable con manoplas"
+      ],
+      "cons": [
+        "Con masas al 75%+ conviene enharinar ligeramente con sémola o poner papel fino",
+        "No admite lavado en lavavajillas"
+      ],
+      "analysis": "De Buyer traslada al ámbito doméstico las bandejas perforadas que usan las boulangeries francesas. Al ser de acero fino de alta conductividad térmica, en cuanto entra al horno transfiere calor directo a la cara inferior de la barra mientras los agujeros dejan escapar el exceso de humedad en la segunda mitad de cocción. El resultado es una baguette ligera, con base crujiente y un greñado limpio sin que la masa se esparrame plana.",
+      "queryES": "De Buyer bandeja perforada baguettes",
+      "queryUS": "De Buyer perforated baguette tray"
+    },
+    {
+      "name": "USA Pan Bandeja Baguettes (3 canales) — El mejor antiadherente metálico",
+      "badge": "🏆 Mejor desmoldado en acero aluminizado",
+      "bestFor": "Masas hidratadas al 70%–76% que suelen pegarse en bandejas baratas",
+      "categorySpec": "Molde perforado de acero aluminizado 3 canales",
+      "capacityOrSize": "3 baguettes largas (40 x 23 cm)",
+      "powerOrMaterial": "Acero aluminizado con recubrimiento Americoat",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Acero aluminizado grueso que no se deforma a 250 °C",
+        "Recubrimiento Americoat libre de PTFE/PFOA de desmoldado excepcional",
+        "Capacidad para 3 barras completas en un solo horneado",
+        "Bordes reforzados rígidos"
+      ],
+      "pros": [
+        "Las barras salen limpias sin dejar miga pegada en los agujeros",
+        "Aprovecha muy bien el ancho estándar de un horno de 60 cm",
+        "Durabilidad sobresaliente sin óxido"
+      ],
+      "cons": [
+        "El tamaño de 40 cm puede quedar justo en hornos compactos de sobremesa",
+        "Limpieza manual obligatoria"
+      ],
+      "analysis": "Uno de los mayores quebraderos de cabeza de las bandejas perforadas metálicas baratas es que la masa hidratada se cuela por los agujeritos durante el levado final y queda literalmente remachada al metal tras hornear. La USA Pan de 3 canales resuelve ese problema gracias a su excelente recubrimiento Americoat y a unas perforaciones de diámetro contenido sobre acero aluminizado rígido.",
+      "queryES": "USA Pan bandeja baguettes perforada",
+      "queryUS": "USA Pan perforated French bread pan"
+    },
+    {
+      "name": "Lékué Molde 4 Mini Baguettes — Silicona platino microperforada",
+      "badge": "💡 Más fácil de limpiar y para principiantes",
+      "bestFor": "Bocadillos diarios, mini barras tiernas y quienes no quieren complicaciones al desmoldar",
+      "categorySpec": "Molde flexible microperforado 100% silicona platino",
+      "capacityOrSize": "4 mini baguettes de 25 cm (29 x 20 cm total)",
+      "powerOrMaterial": "Silicona platino microperforada",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Cientos de microporos que dejan circular aire caliente sin dejar pasar masa",
+        "Anti-adherente natural sin necesidad de engrasar ni enharinar",
+        "Apto para lavavajillas, microondas y horno hasta 220–240 °C",
+        "Cabe incluso en hornos compactos y freidoras de aire XL"
+      ],
+      "pros": [
+        "Desmoldado garantizado al 100% incluso con masas muy húmedas",
+        "Se guarda enrollado ocupando mínimo espacio",
+        "Ideal para bocadillos escolares o demi-baguettes"
+      ],
+      "cons": [
+        "La silicona aísla térmicamente más que el acero: base menos tostada que De Buyer",
+        "Las barras son más cortas (25 cm) que una baguette francesa tradicional"
+      ],
+      "analysis": "Si quieres hornear cuatro panecillos alargados para bocadillos sin manchar la cocina ni preocuparte de si la masa se pega a los agujeros, el molde microperforado de Lékué es comodísimo. Aunque por la física de la silicona la base queda un punto más blanda que en una bandeja de acero precalentado, resulta imbatible en limpieza y cabe en cualquier horno pequeño.",
+      "queryES": "Lekue molde 4 mini baguettes silicona",
+      "queryUS": "Lekue mini baguette silicone mold"
+    },
+    {
+      "name": "MasterClass Crusty Bake Baguette — Económica y compacta de acero al carbono",
+      "badge": "💰 Mejor opción económica de acero",
+      "bestFor": "Presupuestos ajustados que quieren probar barras en acero perforado",
+      "categorySpec": "Bandeja estrecha de 2 canales perforados",
+      "capacityOrSize": "2 baguettes (39 x 16 cm)",
+      "powerOrMaterial": "Acero al carbono 1 mm con doble capa antiadherente",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Formato estrecho de 16 cm fácil de colocar junto a otro molde",
+        "Doble recubrimiento antiadherente Quantum II libre de PFOA",
+        "Perforaciones amplias en toda la base curva",
+        "Apta hasta 220–240 °C y lavavajillas ocasional"
+      ],
+      "pros": [
+        "Precio muy económico por debajo de 20 €",
+        "Buena circulación de aire caliente que deja corteza crujiente",
+        "Fácil de guardar en cualquier cajón estrecho"
+      ],
+      "cons": [
+        "Chapa más fina que USA Pan o De Buyer",
+        "Solo caben 2 barras estrechas por hornada"
+      ],
+      "analysis": "La MasterClass Crusty Bake es la forma más barata de experimentar con bandejas metálicas perforadas en casa. Sus 16 cm de ancho te permiten incluso hornear dos baguettes en paralelo a una fuente de vapor o en hornos estrechos. Aunque su chapa es algo más ligera que la de USA Pan, cumple con creces para barras de hidratación media (65%–70%).",
+      "queryES": "MasterClass Crusty Bake bandeja baguette",
+      "queryUS": "MasterClass Crusty Bake baguette tray"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Para qué sirve una bandeja perforada (y cuándo es mejor usar piedra)",
+      "level": 2,
+      "paragraphs": [
+        "Formar una baguette cilíndrica tensa de 35 cm y trasladarla desde una tela couche de lino hasta una piedra de hornear ardiente sin que se aplaste o se tuerza requiere bastante práctica. La bandeja perforada resuelve ese cuello de botella: fermentas las barras directamente sobre sus canales curvos, las greñas allí mismo y metes la bandeja entera al horno.",
+        "Las perforaciones cumplen una doble función: dejan pasar el calor radiante y la convección del horno directamente a la base de la barra, evitando el efecto 'culo húmedo y blando' de las bandejas lisas cerradas, aunque sin alcanzar el empuje térmico brutal de una piedra o Baking Steel precalentados."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si usas bandeja perforada metálica con masas hidratadas por encima del 72%, espolvorea sémola fina de trigo duro o harina de arroz sobre los canales antes de colocar las barras; así la masa no se incrustará en los agujeros al fermentar."
+      }
+    },
+    {
+      "heading": "Acero aluminizado o carbono frente a silicona microperforada: diferencia en corteza",
+      "level": 2,
+      "paragraphs": [
+        "La elección del material determina la textura final de la corteza inferior. El acero (De Buyer, USA Pan, MasterClass) es un excelente conductor del calor: en cuanto entra a 240 °C, transmite energía rápida a la base de la barra, caramelizando los azúcares y creando una suela fina y quebradiza que cruje al apretar.",
+        "La silicona platino microperforada (Lékué) es un aislante térmico relativo. Aunque sus microporos dejan escapar humedad y evitan que el pan se cueza en su propio jugo, la base queda siempre algo más pálida y tierna que sobre metal, lo cual gusta mucho para bocadillos infantiles o panecillos blandos pero se aleja de la baguette francesa clásica."
+      ]
+    },
+    {
+      "heading": "Cómo combinar bandeja perforada con vapor para lograr greñado de panadería",
+      "level": 2,
+      "paragraphs": [
+        "Una bandeja perforada por sí sola no genera vapor; si horneas tus barras en un horno completamente seco, la piel se sellará en 90 segundos y el greñado quedará cerrado y pálido. Para sacarle todo el partido, coloca una fuente metálica en el nivel inferior del horno durante el precalentado, introduce la bandeja de baguettes en el carril central, vierte 150 ml de agua hirviendo abajo y cierra.",
+        "Pasados 10–12 minutos, abre un instante para evacuar el vapor y deja que las perforaciones hagan su trabajo tostando la corteza los últimos 8–10 minutos."
+      ]
+    },
+    {
+      "heading": "Errores al elegir talla: cuidado con el ancho de tu horno",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bandejas perforadas de 3 o 4 canales miden entre 38 y 40 cm de largo. En un horno empotrado estándar de 60 cm caben sin problemas apoyadas sobre la rejilla metálica (nunca las pongas directamente sobre una bandeja lisa cerrada o bloquearás los agujeros).",
+        "Sin embargo, si tienes un horno de sobremesa compacto o quieres hornear en freidora de aire grande, mide el ancho interior real antes de comprar: probablemente necesites el formato compacto de 29 cm (como el Lékué de 4 mini baguettes) en lugar de las bandejas largas de 40 cm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu bandeja perforada de baguettes",
+    "paragraphs": [
+      "Si buscas la experiencia más cercana a una baguette francesa tradicional de corteza crujiente y tienes un horno doméstico estándar, elige entre acero aluminizado o acero antiadherente. La USA Pan de 3 canales ofrece el mejor recubrimiento antiadherente para que no se peguen las masas húmedas y te permite sacar tres barras de golpe, mientras que la De Buyer destaca por su rapidez térmica y robustez francesa.",
+      "Si tu presupuesto es ajustado y con 2 barras por tanda te basta, la MasterClass Crusty Bake cumple por menos de 20 €. Y si priorizas cero complicaciones de limpieza, horneas en horno pequeño o prefieres panecillos de bocadillo algo más tiernos, el molde microperforado de silicona Lékué es la opción más cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner papel de hornear sobre la bandeja perforada para que no se pegue?",
+      "answer": "Puedes hacerlo, pero si cubres los agujeros con papel normal perderás gran parte de la circulación de aire caliente y vapor que da sentido a la bandeja perforada. Es mucho mejor espolvorear sémola fina o harina de arroz directamente sobre el canal."
+    },
+    {
+      "question": "¿Se apoya la bandeja perforada sobre la rejilla o sobre la bandeja negra del horno?",
+      "answer": "Siempre sobre la rejilla metálica abierta (la parrilla de alambre), para que el aire caliente y el vapor suban libremente desde abajo a través de todas las perforaciones."
+    },
+    {
+      "question": "¿A qué temperatura máxima se puede usar el molde de silicona Lékué?",
+      "answer": "La silicona platino de Lékué resiste hasta 220–240 °C sin problemas, aunque no debe tocar nunca las resistencias ni ponerse bajo el grill encendido directamente."
+    }
+  ],
+  "relatedSlugs": [
+    "como-hacer-masa-madre-natural-desde-cero",
+    "como-alimentar-refrescar-masa-madre-proporciones",
+    "por-que-pan-masa-madre-queda-plano-frisbee",
+    "miga-apelmazada-humeda-gomosa-pan-casero"
+  ]
+}

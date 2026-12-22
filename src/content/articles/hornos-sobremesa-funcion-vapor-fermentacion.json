@@ -1,0 +1,220 @@
+{
+  "id": 207,
+  "slug": "hornos-sobremesa-funcion-vapor-fermentacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Hornos de Sobremesa con Función Vapor o Fermentación para Panaderos",
+  "metaDescription": "Comparamos hornos eléctricos compactos con vapor real o modo Proof a 28–35 °C (Cuisinart CSO-300N1, Breville Pro y Panasonic Vapor) en Amazon.",
+  "primaryKeyword": "horno sobremesa con vapor y fermentacion",
+  "secondaryKeywords": [
+    "horno compacto vapor panaderia",
+    "horno electrico funcion proof masa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): horno sobremesa con vapor y fermentacion",
+  "amazonBrandsModels": [
+    "Cuisinart CSO-300N1",
+    "Breville Smart Oven Air Fryer Pro BOV900",
+    "Panasonic NN-DS59"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Horno compacto con vapor / fermentación",
+    "hydrationOrCapacity": "27 L – 32 L · Depósito de vapor integrado",
+    "flourOrPower": "1.600 W – 2.400 W · Control PID",
+    "skillLevel": "Intermedio / Panadero doméstico",
+    "bakingTime": "Precalentado rápido 6–10 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los hornos de sobremesa con función vapor o fermentación controlada (Proof a 26–38 °C) resuelven dos cuellos de botella del pan casero: el precalentado lento del horno grande y las cocinas frías en invierno. Modelos como el Breville Smart Oven Air Fryer Pro, el Cuisinart CSO-300N1 y el Panasonic NN-DS59 permiten fermentar a temperatura exacta y hornear panecillos, moldes Pullman y hogazas medianas.",
+  "comparisonTable": {
+    "caption": "Comparativa de hornos de sobremesa con vapor o modo fermentación en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad interna",
+      "Sistema de vapor",
+      "Modo Fermentación (Proof)",
+      "Temperatura máxima"
+    ],
+    "rows": [
+      [
+        "Breville Smart Oven Air Fryer Pro (BOV900 / Sage)",
+        "28 litros (molde 9x13)",
+        "Manual (bandeja auxiliar)",
+        "Sí: 27 °C – 38 °C estable",
+        "230 °C – 250 °C (Elemento IQ)"
+      ],
+      [
+        "Cuisinart CSO-300N1 Combo Steam",
+        "17–20 litros",
+        "Inyección directa con depósito 1,4 L",
+        "Sí: modo Proof con vapor 38 °C",
+        "230 °C"
+      ],
+      [
+        "Panasonic NN-DS59",
+        "27 litros (sin plato giratorio)",
+        "Caldera de vapor directo (depósito 600 ml)",
+        "Sí: 30 °C / 40 °C",
+        "220 °C (grill + convección + micro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Breville Smart Oven Air Fryer Pro (Sage) — Precisión térmica PID y modo Proof",
+      "badge": "🏆 Mejor control de temperatura y volumen",
+      "bestFor": "Panaderos que hornean moldes Pullman, brioches, hogazas y pizzas de 33 cm",
+      "categorySpec": "Horno eléctrico de convección con Element IQ",
+      "capacityOrSize": "28 litros (admite Dutch Oven de 4,7 L sin asas altas)",
+      "powerOrMaterial": "2.400 W · Acero inoxidable cepillado",
+      "priceRange": "330 € – 420 €",
+      "keySpecs": [
+        "Control digital PID con 5 resistencias de cuarzo independientes",
+        "Función Proof dedicada de 27 °C a 38 °C para fermentar masas",
+        "Cabida real para moldes de pan de 30 cm o piedra de hornear de 33 cm",
+        "Doble velocidad de convección (Súper Convección y normal)"
+      ],
+      "pros": [
+        "Estabilidad térmica asombrosa: apenas oscila ±2 °C frente a los ±20 °C de hornos baratos",
+        "Precalienta en 5–6 minutos ahorrando mucha electricidad frente al horno de 70 L",
+        "Caben perfectamente dos moldes de pan de molde a la vez"
+      ],
+      "cons": [
+        "No tiene inyector de vapor integrado con depósito propio",
+        "Su temperatura tope de 230–245 °C es algo justa para baguettes sin olla"
+      ],
+      "analysis": "Aunque se comercializa bajo marca Sage en Europa y Breville en América, este horno de sobremesa es el favorito de muchos panaderos caseros por su sistema Element IQ. En lugar de calentar a ciegas, modula la potencia de cinco barras de cuarzo para evitar picos que quemen la parte superior del brioche o del roscón. Su modo Proof mantiene la cámara a 28–30 °C constantes para levantar masas madre lentas en pleno invierno, y su altura interior admite moldes altos o una piedra refractaria pequeña.",
+      "queryES": "Sage Smart Oven Air Fryer Pro horno",
+      "queryUS": "Breville Smart Oven Air Fryer Pro BOV900"
+    },
+    {
+      "name": "Cuisinart CSO-300N1 — Horno compacto con inyección real de vapor y depósito",
+      "badge": "💨 Mejor vapor directo integrado",
+      "bestFor": "Baguettinas, panecillos de Viena, bollería hojaldrada y recalentado de pan",
+      "categorySpec": "Horno de sobremesa combinado con caldera de vapor",
+      "capacityOrSize": "17 litros (formato compacto)",
+      "powerOrMaterial": "1.800 W · Depósito extraíble de 1,4 litros",
+      "priceRange": "260 € – 320 €",
+      "keySpecs": [
+        "Generador de vapor activo conectado a depósito lateral de 1,4 L",
+        "Programa específico Bread Proof con humedad y calor suave",
+        "Función Steam Bake que combina vapor inicial con convección",
+        "Ciclo de limpieza por vapor para desincrustar grasa"
+      ],
+      "pros": [
+        "Consigue cortezas brillantes y finas en panecillos sin usar olla ni piedras",
+        "El modo Proof húmedo evita que se forme costra seca en la masa mientras leva",
+        "Ideal para regenerar pan congelado dejándolo crujiente como recién hecho"
+      ],
+      "cons": [
+        "Cámara de 17 L algo justa para hogazas rústicas grandes de más de 800 g",
+        "En Europa suele requerir buscar stock específico 220V"
+      ],
+      "analysis": "El Cuisinart CSO-300N1 ofrece algo rarísimo en su rango de precio: una caldera real que inyecta vapor húmedo dentro de la cámara sellada mientras fermentas o mientras horneas. En panadería, eso significa poder hacer panecillos de hamburguesa ultraesponjosos, pan de leche o medias barras con corteza crujiente y dorada sin necesidad de inventar bandejas con agua. Su punto débil es la altura limitada de la cámara, pensada para piezas medianas o moldes bajos.",
+      "queryES": "Cuisinart CSO 300 horno vapor",
+      "queryUS": "Cuisinart CSO-300N1 Combo Steam Convection Oven"
+    },
+    {
+      "name": "Panasonic NN-DS59 — Horno 4 en 1 con vapor directo y base plana",
+      "badge": "⚡ Mejor versatilidad diaria en cocinas pequeñas",
+      "bestFor": "Pisos sin horno empotrado que necesitan vapor, grill, convección y fermentación",
+      "categorySpec": "Horno combinado vapor + convección + inverter",
+      "capacityOrSize": "27 litros sin plato giratorio",
+      "powerOrMaterial": "1.350 W horno · Depósito de vapor de 600 ml",
+      "priceRange": "390 € – 460 €",
+      "keySpecs": [
+        "Inyección de vapor puro desde caldera lateral de 600 ml",
+        "Base plana sin plato giratorio: admite bandejas rectangulares",
+        "Modo fermentación configurable a 30 °C y 40 °C",
+        "Rango de horno por convección de 100 °C a 220 °C"
+      ],
+      "pros": [
+        "Aprovecha el 100% de la anchura interior al no tener plato redondo giratorio",
+        "Permite fermentar masas a 30 °C con un toque de vapor para no resecar",
+        "Sustituye al microondas y al horno auxiliar en cocinas mini"
+      ],
+      "cons": [
+        "Temperatura máxima de 220 °C (insuficiente para pan rústico al 80% en piedra)",
+        "El dorado en la base es más suave que en hornos con resistencia inferior vista"
+      ],
+      "analysis": "El Panasonic NN-DS59 es una navaja suiza muy bien resuelta para apartamentos donde no cabe un horno convencional. Su base completamente plana permite meter un molde Pullman estándar de 25 cm o seis panecillos cómodamente. La caldera de vapor resulta excelente para fermentar a 30 °C con ambiente húmedo y para los primeros minutos de cocción de bollos, pan de molde o baozis al vapor, aunque su tope de 220 °C lo orienta más hacia pan de molde y bollería que hacia hogazas de corteza gruesa.",
+      "queryES": "Panasonic NN-DS59 horno vapor",
+      "queryUS": "Panasonic NN-DS59 steam oven"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué esperar realmente de un horno de sobremesa frente a uno empotrado de 70 L",
+      "level": 2,
+      "paragraphs": [
+        "Un horno de sobremesa con vapor o modo Proof no pretende sustituir a un horno de cocina de 250–275 °C con una plancha de acero de 6 mm para hornear dos hogazas de kilo a la vez. Su cámara tiene menos masa térmica, por lo que al abrir la puerta la temperatura cae rápido y las resistencias cercanas al techo pueden dorar en exceso una hogaza muy alta si no vigilas la altura.",
+        "Sin embargo, en todo lo que sea hornear a diario entre 170 °C y 230 °C (pan de molde Pullman, brioche, roscón, panecillos, focaccia en bandeja pequeña o una hogaza de 650 g), el horno de sobremesa gana en rapidez y eficiencia: alcanza los 200 °C en 5 minutos consumiendo menos de la mitad de electricidad."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si usas un horno de sobremesa para hornear pan rústico sin depósito de vapor, introduce una piedra fina de cordierita (1–1,2 cm) en la rejilla inferior y precaliéntala 20 minutos; compensará la pérdida de calor al abrir la puerta."
+      }
+    },
+    {
+      "heading": "La utilidad real del modo Proof (27–38 °C) en invierno",
+      "level": 2,
+      "paragraphs": [
+        "Quienes viven en casas con calefacción apagada durante la noche o cocinas a 16 °C saben lo desesperante que es esperar 8 horas a que leve una masa enriquecida con mantequilla. Usar el modo Proof de un horno compacto a 28–30 °C estandariza el levado en 2 horas exactas.",
+        "Eso sí, ten precaución con los ajustes a 38–40 °C que traen algunos equipos por defecto: esa temperatura es excesiva para masas con mantequilla (que empieza a fundirse a 32 °C) y favorece el desarrollo de ácido acético en la masa madre. Si tu horno permite regularlo, fíjalo siempre entre 27 °C y 30 °C."
+      ]
+    },
+    {
+      "heading": "Vapor por caldera integrada vs. vapor manual con bandeja",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos con depósito lateral y caldera (como Cuisinart o Panasonic) vaporizan agua en el momento preciso con solo pulsar un botón, manteniendo las juntas de la puerta selladas y generando una niebla muy fina ideal para bollería y pan blanco.",
+        "En hornos con ventilador de convección muy potente sin caldera (como el Breville/Sage), el aire circulante puede expulsar el vapor rápido si pones un cuenco de agua. Para hornear pan rústico en ellos, suele funcionar mejor cubrir la masa con una fuente de pirex invertida o usar una olla ligera de aluminio/hierro que quepa en la altura útil."
+      ]
+    },
+    {
+      "heading": "Medidas interiores útiles: el dato que debes comprobar con metro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores se fijan únicamente en los litros totales declarados por el fabricante, pero en panadería importa la altura libre entre la rejilla inferior y las resistencias de cuarzo superiores. Si el pan sube 14 cm y queda a 2 cm de la resistencia superior al rojo vivo, se quemará la corteza antes de cocerse el centro.",
+        "Comprueba que el horno tenga al menos 18–20 cm de altura útil sobre la bandeja baja y un fondo mínimo de 30 cm para que quepa un molde Pullman de 900 g o una sartén de hierro de 24 cm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu horno de sobremesa panadero",
+    "paragraphs": [
+      "La elección depende de qué tipo de pan horneas con mayor frecuencia. Si tu repertorio incluye moldes de pan de molde, brioches, hogazas medianas de masa madre, pizzas caseras y necesitas una cámara amplia donde quepa un molde de 30 cm o una pequeña olla, el Breville Smart Oven Air Fryer Pro (Sage) ofrece la mejor estabilidad térmica PID del mercado y un modo Proof regulable desde 27 °C.",
+      "Si en cambio horneas principalmente panecillos, medias barras, bollería hojaldrada o quieres regenerar pan del congelador con vapor real pulsando un botón sin complicaciones, el Cuisinart CSO-300N1 te dará un acabado brillante insuperable en formato compacto. Y para cocinas mini sin horno empotrado ni microondas, el Panasonic NN-DS59 unifica todo en una base plana muy aprovechable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una olla de hierro fundido (Dutch Oven) dentro de un horno de sobremesa?",
+      "answer": "En modelos de 28 litros como el Breville/Sage BOV900 cabe una olla baja tipo Lodge Combo Cooker (sin el asa sobresaliente tocando el cristal) o una cocotte de 22–24 cm (3,5–4 L). En modelos de 17 litros como el Cuisinart no cabe una olla grande."
+    },
+    {
+      "question": "¿El ventilador de convección reseca el pan en los hornos compactos?",
+      "answer": "Si lo usas a máxima velocidad desde el minuto cero sin vapor, sí sella la corteza demasiado pronto. Para pan, usa el modo convección suave (o calor arriba y abajo sin aire si tu modelo permite apagarlo) durante los primeros 15 minutos."
+    },
+    {
+      "question": "¿Qué agua debo usar en el depósito de los hornos con vapor?",
+      "answer": "Utiliza siempre agua filtrada o mineral de mineralización muy débil (o destilada si el fabricante lo indica) para evitar que la cal obstruya los inyectores de la caldera en pocos meses."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

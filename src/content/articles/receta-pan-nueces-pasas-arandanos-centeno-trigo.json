@@ -1,0 +1,216 @@
+{
+  "id": 272,
+  "slug": "receta-pan-nueces-pasas-arandanos-centeno-trigo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Pan de Nueces Tostadas y Pasas o Arándanos con Centeno y Masa Madre",
+  "metaDescription": "Equilibrio aromático con un 20% de centeno, nueces tostadas y frutos hidratados en té o agua para obtener una miga violeta jugosa y corteza crujiente.",
+  "primaryKeyword": "receta pan de nueces y pasas masa madre",
+  "secondaryKeywords": [
+    "hogaza nueces arandanos centeno",
+    "como hidratar pasas pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan de nueces y pasas masa madre",
+  "amazonBrandsModels": [
+    "Emile Henry Bread Cloche",
+    "Bulka Banneton Pulpa Madera Ovalado"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Hogaza de Inclusiones con Masa Madre",
+    "hydrationOrCapacity": "75% hidratación + 35% inclusiones",
+    "flourOrPower": "80% Fuerza + 20% Centeno integral",
+    "skillLevel": "Intermedio",
+    "bakingTime": "42 – 48 min a 240 °C / 210 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un pan de nueces y pasas o arándanos salga jugoso y aireado con masa madre, tuesta las nueces a 170 °C durante 8 minutos e hidrata los frutos secos 30 minutos antes de escurrirlos bien; de lo contrario, robarán agua a la miga. Incorpora las inclusiones mediante laminado o en el segundo pliegue sobre una base del 80% trigo de fuerza y 20% centeno integral.",
+  "products": [
+    {
+      "name": "Emile Henry Bread Cloche — Campana Cerámica para Hogazas con Inclusiones",
+      "badge": "🏺 Vapor Controlado Sin Quemar Pasas",
+      "bestFor": "Hornear hogazas con pasas, arándanos y nueces sin que los azúcares externos se quemen antes de tiempo",
+      "categorySpec": "Campana de cerámica refractaria francesa",
+      "capacityOrSize": "Ø 28,5 cm (hogazas de hasta 1,2 kg)",
+      "powerOrMaterial": "Cerámica vitrificada resistente al choque térmico",
+      "priceRange": "110 € – 145 €",
+      "keySpecs": [
+        "Retiene el vapor natural de la masa durante los primeros 22 minutos",
+        "Calor envolvente más progresivo que el hierro fundido directo",
+        "Base plana con ranuras que evita que la masa se pegue",
+        "Ligera y cómoda de destapar frente a ollas muy pesadas"
+      ],
+      "pros": [
+        "Evita que las pasas asomadas en la corteza se carbonicen amargando el pan",
+        "Produce una corteza fina, crujiente y de tono caoba uniforme",
+        "Fácil de limpiar incluso si se carameliza algo de fruta en la base"
+      ],
+      "cons": [
+        "No debe someterse a golpes fuertes ni caídas",
+        "Precio elevado frente a ollas básicas"
+      ],
+      "analysis": "En panes cargados de frutos secos y pasas, los azúcares de la fruta caramelizan mucho más rápido que una hogaza blanca normal. La campana cerámica Emile Henry Cloche aporta un calor radiante más amable que el hierro fundido sin esmaltar, permitiendo que la hogaza alcance todo su volumen con vapor atrapado antes de destapar y dorar sin amargar la superficie.",
+      "queryES": "Emile Henry Bread Cloche",
+      "queryUS": "Emile Henry Bread Cloche"
+    },
+    {
+      "name": "Bulka Banneton de Pulpa de Madera Ovalado — Fermentación Sin Pegarse",
+      "badge": "🧺 Mejor Desmoldado en Masas con Fruta",
+      "bestFor": "Fermentar en frío hogazas batard al 75% de hidratación con inclusiones húmedas",
+      "categorySpec": "Cesta de fermentación en pulpa prensada",
+      "capacityOrSize": "Para piezas de 750 g – 1000 g",
+      "powerOrMaterial": "Pulpa de madera natural prensada (Made in Germany)",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Absorbe humedad superficial mejor que el ratán sin tela",
+        "Superficie lisa que forma piel seca y facilita el greñado limpio",
+        "Apto para fermentaciones largas de 14–18 horas en nevera",
+        "Solo requiere cepillado en seco tras el uso"
+      ],
+      "pros": [
+        "Las pasas o arándanos que quedan cerca de la piel no se enganchan al desmoldar",
+        "Mantiene la tensión lateral del batard sin abrirse",
+        "Material higiénico y muy duradero"
+      ],
+      "cons": [
+        "No se puede lavar con agua ni meter al lavavajillas",
+        "Más rígido que un banneton de ratán con funda"
+      ],
+      "analysis": "Las masas con pasas o arándanos hidratados tienden a soltar algo de humedad local en la piel durante la noche en nevera. El banneton Bulka de pulpa de madera prensada regula esa humedad superficial mucho mejor que el plástico o el ratán desnudo, entregando una masa firme y limpia sobre la pala.",
+      "queryES": "Bulka banneton pulpa madera ovalado",
+      "queryUS": "Bulka wood pulp banneton oval"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el 20% de centeno y el tostado previo transforman este pan",
+      "level": 2,
+      "paragraphs": [
+        "Un pan de nueces y pasas hecho solo con harina blanca resulta plano y demasiado dulce. Añadir un 20% de harina integral de centeno aporta notas terrosas, especiadas y ligeramente ácidas que equilibran el dulzor de la fruta, además de teñir la miga junto a las nueces con un atractivo tono violáceo-grisáceo característico de los panes rústicos de obrador.",
+        "Por su parte, tostar las nueces en seco durante 8 minutos a 170 °C (o en sartén sin aceite) despierta sus aceites aromáticos y evita que queden blandas o húmedas dentro de la miga. En cuanto a las pasas o arándanos deshidratados, sumergirlos 30 minutos en agua templada o té negro suave (y escurrirlos sobre papel de cocina antes de usarlos) impide que absorban el agua libre de la masa durante la fermentación."
+      ]
+    },
+    {
+      "heading": "Fórmula exacta para 1 hogaza grande (~1,1 kg)",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula trabaja al 75% de hidratación sobre harina, un punto óptimo donde la harina de centeno absorbe bien el líquido sin volver la masa inmanejable al incorporar el 35% de inclusiones."
+      ],
+      "table": {
+        "caption": "Fórmula en porcentaje panadero (1 hogaza de ~1.120 g)",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "Porcentaje panadero",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza (12–13% prot.)",
+            "400 g",
+            "80%",
+            "Aporta red de gluten para cargar inclusiones"
+          ],
+          [
+            "Harina integral de centeno",
+            "100 g",
+            "20%",
+            "Aroma profundo y color rústico"
+          ],
+          [
+            "Agua (TDM ~24 °C)",
+            "375 g",
+            "75%",
+            "Reservar 25 g para añadir con la sal"
+          ],
+          [
+            "Masa madre activa (100% hidr.)",
+            "100 g",
+            "20%",
+            "Refrescada 4–5 h antes al pico de actividad"
+          ],
+          [
+            "Sal marina fina",
+            "10 g",
+            "2%",
+            "Controla la fermentación y potencia el dulzor"
+          ],
+          [
+            "Nueces tostadas y troceadas",
+            "100 g",
+            "20%",
+            "Tostadas a 170 °C y ya frías antes de mezclar"
+          ],
+          [
+            "Pasas sultanas o arándanos secos",
+            "75 g",
+            "15%",
+            "Hidratados 30 min en té/agua y bien escurridos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cuándo y cómo incorporar nueces y pasas sin rasgar el gluten",
+      "level": 2,
+      "paragraphs": [
+        "Nunca metas las nueces desde el minuto cero del amasado: los bordes duros de las nueces cortan literalmente las cadenas de gluten en formación y dejan un pan compacto. Mezcla primero las harinas con 350 g de agua y haz una autólisis de 45 minutos. Incorpora después la masa madre, la sal y los 25 g de agua restantes, y amasa hasta desarrollar una base elástica.",
+        "La mejor técnica para repartir las inclusiones es el laminado tras los primeros 30 minutos de fermentación en bloque: humedece ligeramente la encimera, estira la masa en un rectángulo fino, reparte dos tercios de las nueces y pasas por toda la superficie, pliega como un tríptico, reparte el tercio restante y enrolla. Luego realiza dos series más de pliegues suaves (coil folds) cada 35 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si usas nueces muy oscuras con piel amarga, frótalas suavemente entre un paño limpio justo tras tostarlas para desprender parte de la piel seca: tu miga quedará menos oscura y con sabor mucho más limpio."
+      }
+    },
+    {
+      "heading": "Fermentación en frío, formado y horneado sin quemar la fruta",
+      "level": 2,
+      "paragraphs": [
+        "Deja completar la fermentación en bloque unas 3,5–4,5 horas a 24 °C hasta que la masa suba un 45–50% (no esperes a que duplique, porque el peso de las nueces frena un poco la expansión visual y el centeno acelera la acidez). Preforma en bola sin apretar demasiado, reposa 20 minutos y forma un batard tenso metiendo hacia dentro las pasas que asomen por la piel exterior.",
+        "Lleva el banneton a la nevera (4 °C) durante 12–16 horas. Al día siguiente, precalienta tu campana cerámica u olla de hierro a 245 °C durante 45 minutos. Greña con un corte decidido a 30 grados y hornea 22 minutos tapado a 235 °C; después destapa, baja la temperatura a 205–210 °C y hornea otros 22–25 minutos. Bajar el calor al destapar evita que las pasas expuestas se quemen."
+      ]
+    },
+    {
+      "heading": "Maridajes y conservación de este pan aromático",
+      "level": 2,
+      "bullets": [
+        "Deja enfriar mínimo 3 horas antes de cortar para que los azúcares de las pasas asienten la humedad de la miga.",
+        "Aguanta tierno hasta 5 días envuelto en lino gracias a la retención de humedad del centeno y la fruta.",
+        "Marida de maravilla tostado con queso azul, queso de cabra, mantequilla salada o mermelada de higos."
+      ],
+      "paragraphs": [
+        "También congela en rebanadas sin perder textura; un golpe de tostadora de dos minutos devuelve todo el aroma a nuez tostada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi masa de nueces y pasas se volvió de color violeta oscuro?",
+      "answer": "Es una reacción completamente natural entre los taninos de la piel de las nueces y la humedad ácida de la masa madre y el centeno. No afecta al sabor ni indica ningún problema."
+    },
+    {
+      "question": "¿Puedo hacer esta receta con levadura comercial en lugar de masa madre?",
+      "answer": "Sí. Sustituye los 100 g de masa madre por 50 g de harina, 50 g de agua y 3 g de levadura seca instantánea (o 9 g de fresca), reduciendo el bloque a unos 90 minutos a 24 °C."
+    },
+    {
+      "question": "¿Qué pasa si no hidrato antes las pasas o los arándanos?",
+      "answer": "Las pasas secas actúan como esponjas dentro de la miga y roban humedad a su alrededor, dejando halos secos y haciendo que las pasas asomadas en la corteza se quemen con facilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-harinas-de-fuerza-gran-fuerza-amazon",
+    "harina-caputo-manitoba-oro-analisis",
+    "king-arthur-unbleached-bread-flour-analisis",
+    "levadura-saf-instant-roja-vs-oro-analisis"
+  ]
+}

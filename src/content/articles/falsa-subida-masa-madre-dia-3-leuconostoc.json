@@ -1,0 +1,193 @@
+{
+  "id": 108,
+  "slug": "falsa-subida-masa-madre-dia-3-leuconostoc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Por Qué la Masa Madre Sube el Día 2 y Parece Muerta el Día 4 (Falsa Subida)",
+  "metaDescription": "Entiende la fase bacteriana Leuconostoc y la caída de pH que precede al nacimiento real de las levaduras salvajes para no tirar tu cultivo justo antes del éxito.",
+  "primaryKeyword": "masa madre sube dia 2 y luego muere dia 4",
+  "secondaryKeywords": [
+    "falsa actividad masa madre leuconostoc",
+    "mi masa madre dejo de burbujear"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: masa madre sube dia 2 y luego muere dia 4",
+  "amazonBrandsModels": [
+    "Esterilla Térmica Fermentación con Termostato",
+    "Kilner Sourdough Starter Set"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Sucesión microbiana en masa madre",
+    "hydrationOrCapacity": "Días 2-3 (falsa subida) -> Días 7-10 (madurez)",
+    "flourOrPower": "Temperatura óptima 24 - 27 °C",
+    "skillLevel": "Principiante",
+    "bakingTime": "Refrescos cada 24 h / 12 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La explosión de burbujas que ocurre entre el día 2 y el día 3 al crear masa madre no la producen las levaduras panaderas, sino bacterias oportunistas del género Leuconostoc y enterobacterias. Al acidificarse el medio hacia el día 4 (pH cercano a 4,5), esas bacterias mueren y el tarro parece inactivo durante 2 o 4 días hasta que las levaduras salvajes y lactobacilos reales toman el relevo.",
+  "products": [
+    {
+      "name": "Esterilla Térmica de Fermentación con Termostato — Temperatura estable a 26 °C",
+      "badge": "🌡️ Acelera la Madurez",
+      "bestFor": "Iniciar una masa madre en invierno o en cocinas por debajo de 21 °C",
+      "categorySpec": "Alfombrilla calefactora regulable con sonda de temperatura",
+      "capacityOrSize": "25 x 52 cm (caben 2 o 3 tarros)",
+      "powerOrMaterial": "20 W / PVC impermeable fácil de limpiar",
+      "priceRange": "24 € - 34 €",
+      "keySpecs": [
+        "Control digital de temperatura de 20 °C a 42 °C",
+        "Mantiene el tarro en el rango óptimo de 25-27 °C sin recalentar",
+        "Bajo consumo eléctrico continuo de apenas 20 vatios",
+        "Sonda externa para medir el ambiente real junto al bote"
+      ],
+      "pros": [
+        "Acorta la fase muerta de los días 4-6 manteniendo activas las bacterias lácticas",
+        "Evita tener que encender la luz del horno todo el día",
+        "Útil también para fermentación en bloque de hogazas en invierno"
+      ],
+      "cons": [
+        "Si apoyas el tarro directamente sin rejilla o paño puede calentar demasiado el fondo",
+        "En verano resulta innecesaria"
+      ],
+      "analysis": "Cuando inicias una masa madre en una cocina a 18 °C, la fase silenciosa posterior a la falsa subida puede alargarse más de una semana y desanimar a cualquiera. Una esterilla térmica con termostato ajustada a 26 °C estabiliza el ecosistema del frasco sin riesgo de cocinar las levaduras, ayudando a que la caída de pH y la transición microbiana ocurran en su ritmo natural de 7 a 9 días.",
+      "queryES": "esterilla termica fermentacion termostato masa madre",
+      "queryUS": "sourdough warming mat with thermostat"
+    },
+    {
+      "name": "Kilner Sourdough Starter Set — Tarros limpios con banda marcadora",
+      "badge": "🫙 Control Visual",
+      "bestFor": "Seguir milímetro a milímetro la subida real sin manchar los bordes",
+      "categorySpec": "Set de dos tarros de vidrio recto de 350 ml",
+      "capacityOrSize": "350 ml x 2",
+      "powerOrMaterial": "Vidrio sódico-cálcico + espátula silicona",
+      "priceRange": "22 € - 28 €",
+      "keySpecs": [
+        "Dos tarros para rotar a recipiente limpio durante la fase crítica",
+        "Paredes rectas cilíndricas que no engañan sobre el volumen real",
+        "Espátula incluida para mezclar sin dejar harina seca arriba",
+        "Fácil esterilización con agua caliente"
+      ],
+      "pros": [
+        "Evita contaminaciones durante los días de pH neutro inicial",
+        "La banda elástica permite distinguir si hubo un leve crecimiento",
+        "Tamaño ideal para descartar poca harina al inicio"
+      ],
+      "cons": [
+        "Algo justo si luego guardas 300 g de masa madre",
+        "Conviene limpiarlo solo con agua caliente sin exceso de jabón perfumado"
+      ],
+      "analysis": "Durante los primeros cuatro días de una masa madre nueva el pH aún es alto y el cultivo es vulnerable a mohos. Contar con dos tarros rectos como los del set Kilner permite trasvasar la mezcla a un bote limpio justo cuando termina la fase Leuconostoc, manteniendo las paredes impecables mientras esperas el despertar real de las levaduras.",
+      "queryES": "Kilner Sourdough Starter Set tarro masa madre",
+      "queryUS": "Kilner Sourdough Starter Set"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La batalla biológica invisible dentro de tu tarro",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el que intenta crear su primera masa madre vive la misma montaña rusa emocional: el día 1 mezcla harina y agua sin ver cambios; el día 2 o 3 el frasco triplica su volumen lleno de burbujas enormes y cree haberlo logrado; y al día 4, tras refrescar, la mezcla se queda completamente plana, inmóvil y con olor agrio o a queso viejo. El error más común es pensar que se ha muerto y tirarla por el fregadero.",
+        "En realidad, esa quietud repentina es la mejor señal posible de que el proceso va por buen camino. Durante las primeras 48 horas el tarro tiene un pH casi neutro (alrededor de 6,0) y contiene decenas de bacterias diferentes presentes de forma natural en la cáscara del grano de trigo o centeno. Las primeras en multiplicarse son bacterias oportunistas muy rápidas —principalmente del género Leuconostoc y algunas enterobacterias— que producen muchísimo gas dióxido de carbono de golpe, creando esa famosa 'falsa subida'."
+      ],
+      "callout": {
+        "label": "No la Tires el Día 4",
+        "text": "La falsa subida del día 2-3 NUNCA sirve para hacer pan: esas bacterias no soportan la acidez ni tienen fuerza fermentativa estable. Que el tarro se detenga el día 4 significa que la acidez está limpiando el cultivo."
+      }
+    },
+    {
+      "heading": "Cronología real de los primeros 10 días de una masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Conocer de antemano qué microorganismos dominan cada etapa evita la impaciencia y te permite ajustar la frecuencia de refrescos sin ahogar el cultivo."
+      ],
+      "table": {
+        "caption": "Fases microbiológicas desde el día 1 hasta el primer pan",
+        "headers": [
+          "Días",
+          "Microorganismos dominantes",
+          "Aspecto y olor en el tarro",
+          "Qué debes hacer"
+        ],
+        "rows": [
+          [
+            "Días 1 - 3",
+            "Leuconostoc y enterobacterias",
+            "Subida explosiva falsa, espuma grande, olor a calcetín o queso",
+            "Seguir refrescando cada 24 h sin usarla para pan"
+          ],
+          [
+            "Días 4 - 6",
+            "Transición ácida (pH baja a 4,5)",
+            "Parece muerta, sin burbujas o con leve líquido arriba, olor agrio",
+            "Mantener paciencia, refrescar cada 24 h en proporción 1:1:1"
+          ],
+          [
+            "Días 7 - 10",
+            "Lactobacilos (LAB) y levaduras salvajes",
+            "Sube de forma constante en 4-6 h, olor a yogur y manzana",
+            "Pasar a refrescos cada 12 h hasta que duplique 3 días seguidos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre exactamente durante la fase 'muerta' (días 4 al 6)",
+      "level": 2,
+      "paragraphs": [
+        "A medida que las bacterias iniciales consumen azúcares, empiezan a liberar ácidos orgánicos que hacen caer el pH de la mezcla por debajo de 4,8. Ese entorno ácido resulta letal para las propias bacterias Leuconostoc y enterobacterias, cuya población colapsa casi por completo entre el tercer y el cuarto día.",
+        "Durante las siguientes 48 a 72 horas, el tarro parece un desierto silencioso porque los auténticos protagonistas de la masa madre —las bacterias ácido-lácticas (Fructilactobacillus sanfranciscensis y afines) y las levaduras salvajes (Saccharomyces y Kazachstania)— necesitan tiempo para multiplicarse desde poblaciones diminutas. Solo cuando el pH baja alrededor de 4,0-4,3 arrancan en simbiosis perfecta."
+      ]
+    },
+    {
+      "heading": "Cómo cuidar el tarro en esos días críticos sin sabotearlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves el bote quieto en el día 5, la tentación es alimentarlo dos o tres veces al día pensando que tiene hambre, o añadir miel y fruta para darle fuerza. Hacer refrescos demasiado seguidos antes de que haya actividad real diluye las pocas levaduras que intentan establecerse y sube de nuevo el pH, alargando la fase de latencia.",
+        "Mientras no veas burbujas claras y crecimiento sostenido, respeta un único refresco cada 24 horas en proporción 1:1:1 (por ejemplo, 30 g de cultivo, 30 g de agua sin cloro y 30 g de harina). Si tu cocina está fría (menos de 21 °C), busca un rincón a 25-26 °C y usa un 50 % de harina integral de centeno o trigo molido a la piedra, que aporta mucha más carga microbiana natural y minerales que la harina blanca refinada."
+      ],
+      "bullets": [
+        "Usa agua filtrada o reposada 12 horas si el agua del grifo tiene mucho cloro.",
+        "Remueve bien una vez a mitad del día si ves que no hay burbujas para redistribuir nutrientes.",
+        "No la metas en la nevera hasta que lleve al menos dos semanas duplicando volumen de forma predecible."
+      ]
+    },
+    {
+      "heading": "Cómo saber con certeza que ya está viva de verdad",
+      "level": 2,
+      "paragraphs": [
+        "Sabrás que has superado la fase Leuconostoc y que tu masa madre es auténtica cuando cumpla tres señales simultáneas tras un refresco 1:2:2 a 25 °C: debe duplicar (o triplicar) su volumen en un plazo de 4 a 6 horas, mostrar una red de alveolos uniformes tipo esponja pegados al cristal y desprender un aroma agradable a yogur fresco, sidra o fruta madura, nunca a vómito ni a queso rancio.",
+        "Si repite ese comportamiento durante tres refrescos consecutivos, ya tienes un cultivo estable listo para hornear tu primera hogaza con garantías."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer pan con la subida del día 2 si huele bien?",
+      "answer": "No es recomendable. Aunque suba mucho, esa actividad proviene de bacterias oportunistas inestables que no generan gluten ni acidez protectora, dando panes que se aplastan en el horno y pueden causar digestiones pesadas."
+    },
+    {
+      "question": "¿Es normal que el líquido gris aparezca en el día 4 o 5?",
+      "answer": "Un poco de líquido claro o grisáceo en superficie indica simplemente que la harina se asentó mientras el cultivo esperaba a arrancar. Remuévelo o escúrrelo y sigue con tu refresco diario de 24 horas."
+    },
+    {
+      "question": "¿Cuánto tiempo puede durar la fase silenciosa en invierno?",
+      "answer": "En cocinas frías a 17-19 °C la transición puede alargarse 5 o 6 días seguidos. Si mantienes el frasco a 25-26 °C con una esterilla térmica o dentro del horno apagado con la luz encendida, suele despertar en apenas 48-72 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

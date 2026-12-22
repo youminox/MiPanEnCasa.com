@@ -1,0 +1,227 @@
+{
+  "id": 222,
+  "slug": "cenizas-tasa-extraccion-harina-t45-t55-t65-t80",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Cenizas y Tasa de Extracción en la Harina (T45, T65, T80 y T110 Explicadas)",
+  "metaDescription": "Cómo interpretar el índice de cenizas francés o alemán para saber cuánto salvado y minerales lleva tu harina y prever su capacidad de absorción.",
+  "primaryKeyword": "porcentaje cenizas tasa extraccion harina",
+  "secondaryKeywords": [
+    "que significa harina t65 t80 t110",
+    "cenizas minerales panaderia"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: porcentaje cenizas tasa extraccion harina",
+  "amazonBrandsModels": [
+    "Caputo Cuoco Saccorosso",
+    "Mockmill 100"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Clasificación de harinas",
+    "hydrationOrCapacity": "58% – 85% absorción",
+    "flourOrPower": "0,45% – 1,50% cenizas",
+    "skillLevel": "Intermedio",
+    "bakingTime": "Guía técnica de obrador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1493,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de cenizas mide los residuos minerales inorgánicos (fósforo, potasio, magnesio y calcio) que quedan tras incinerar una muestra de harina a 900 °C. Cuanto mayor es el número (T45, T65, T80, T110), más salvado y germen conserva la molienda, lo que eleva la absorción de agua, intensifica el sabor y acelera la fermentación.",
+  "products": [
+    {
+      "name": "Caputo Cuoco Saccorosso — Harina Tipo 00 de Larga Fermentación",
+      "badge": "🏆 Referencia Tipo 00",
+      "bestFor": "Masas blancas de alta extensibilidad y fermentación prolongada",
+      "categorySpec": "Tipo 00 italiana (equivalente a T45)",
+      "capacityOrSize": "1 kg / Sacos de 5 kg",
+      "powerOrMaterial": "Cenizas máx. 0,55% | Fuerza W 300–320",
+      "priceRange": "4 € – 18 €",
+      "keySpecs": [
+        "Contenido proteico en torno al 13%",
+        "Molienda muy fina sin partículas de salvado",
+        "Estabilidad superior en fermentaciones de 24 a 48 h",
+        "P/L equilibrado (0,50–0,60) para formado fácil"
+      ],
+      "pros": [
+        "Miga sedosa y muy limpia gracias a su bajo índice de cenizas",
+        "Resiste hidrataciones del 68–72% sin desgarrarse",
+        "Consistencia de lote muy fiable para pan y pizza"
+      ],
+      "cons": [
+        "Perfil aromático más neutro que una T65 o T80 molida a la piedra",
+        "Menor aporte mineral para refrescos de masa madre"
+      ],
+      "analysis": "La Caputo Cuoco Saccorosso ilustra a la perfección cómo un bajo contenido en cenizas (por debajo del 0,55%) se traduce en una red de gluten limpia, elástica y sin interferencias mecánicas del salvado. Aunque suele asociarse solo a la pizza napolitana, en panadería doméstica rinde de maravilla para chapatas suaves, focaccias de larga fermentación en frío y bollos enriquecidos donde buscas alveolos regulares y corteza fina.",
+      "queryES": "Caputo Cuoco Saccorosso harina",
+      "queryUS": "Caputo Cuoco Tipo 00 flour"
+    },
+    {
+      "name": "Mockmill 100 — Molino Doméstico de Piedra Corindón-Cerámica",
+      "badge": "⚙️ Control Total de Extracción",
+      "bestFor": "Moler grano entero (T150) y tamizar tus propias harinas T80–T110",
+      "categorySpec": "Molino de mesa de 360 W",
+      "capacityOrSize": "100 g/min en harina fina de trigo",
+      "powerOrMaterial": "Piedras de corindón-cerámica de 90 mm",
+      "priceRange": "320 € – 380 €",
+      "keySpecs": [
+        "Ajuste continuo de grosor sin escalones",
+        "Muele trigo, espelta, centeno, kamut y maíz",
+        "Cuerpo de Arboblend (bioplástico técnico) fácil de limpiar",
+        "Tasa de extracción 100% directa del grano entero"
+      ],
+      "pros": [
+        "Conserva aceites del germen y enzimas activas recién molidas",
+        "Permite crear harinas semi-integrales exactas con un tamiz #40 o #60",
+        "Piedras autoafilables que no requieren calibración compleja"
+      ],
+      "cons": [
+        "Inversión inicial elevada frente a comprar harina embolsada",
+        "Necesita tamizado manual si buscas bajar de T110 hacia T80"
+      ],
+      "analysis": "Cuando compras harina blanca estándar en supermercado, apenas encuentras variedad más allá de la T45/T55 y la integral al 100%. Con un molino como el Mockmill 100 y un par de tamices de malla fina, puedes moler trigo duro o espelta y retirar exactamente entre un 10% y un 20% de salvado grueso. Así obtienes harinas semi-integrales equivalentes a una T80 o T110 francesa con aroma vivo y una actividad enzimática imposible de igualar en harinas almacenadas meses.",
+      "queryES": "Mockmill 100 molino cereales",
+      "queryUS": "Mockmill 100 grain mill"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué son exactamente las cenizas y cómo se miden en laboratorio",
+      "level": 2,
+      "paragraphs": [
+        "En panadería profesional, la palabra ceniza no alude a ningún aditivo ni residuo de horno, sino a una prueba analítica estandarizada. Para determinar este valor, un laboratorio pesa 5 gramos de harina seca y los introduce en un horno mufla a unos 900 °C durante varias horas hasta quemar por completo el almidón, las proteínas y las grasas.",
+        "Lo único que sobrevive a esa combustión es la fracción mineral del grano: fósforo, potasio, magnesio, calcio y trazas de hierro. Como el endospermo blanco del centro del grano apenas contiene minerales (alrededor del 0,35%) y las capas externas del salvado concentran hasta un 5% de materia mineral, pesar las cenizas restantes revela con exactitud qué proporción de salvado ha pasado por el tamiz del molino."
+      ],
+      "callout": {
+        "label": "Dato de Obrador",
+        "text": "La nomenclatura francesa multiplica el porcentaje de cenizas por 100. Una harina T65 contiene alrededor de 0,65% de cenizas (0,62% a 0,75%), mientras que la escala alemana multiplica por 1.000: la misma harina se etiqueta como Type 630 o Type 550."
+      }
+    },
+    {
+      "heading": "Diferencia entre porcentaje de cenizas y tasa de extracción",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen usarse como sinónimos, cenizas y tasa de extracción miden cosas distintas. La tasa de extracción indica cuántos kilos de harina salen de 100 kilos de trigo limpio tras la molienda y el cernido. Una extracción del 72% significa que el 28% restante se ha separado como salvado y germen para otros usos.",
+        "Por lo general, a mayor tasa de extracción corresponde un mayor índice de cenizas, pero la variedad del trigo y el tipo de molino introducen matices importantes. Los trigos duros cultivados en suelos ricos en minerales arrojan más cenizas a igualdad de extracción que un trigo blando de secano. Además, la molienda tradicional a la piedra tritura el salvado y el germen de forma más homogénea que los cilindros industriales, dejando harinas T80 con una personalidad aromática mucho más marcada."
+      ],
+      "bullets": [
+        "T45 / Tipo 00 italiana (extracción ~65–70%): endospermo casi puro, mínima interferencia en el gluten, ideal para bollería hojaldrada y brioche.",
+        "T55 / Tipo 0 italiana (extracción ~72–75%): harina panificable estándar para baguettes clásicas de corteza fina y miga crema.",
+        "T65 (extracción ~76–78%): el estándar de la baguette de tradición francesa; equilibra extensibilidad con notas tostadas y buena absorción.",
+        "T80 (extracción ~80–85%): harina semi-integral o bise; conserva parte del germen y salvado fino, perfecta para hogazas rústicas con masa madre.",
+        "T110 y T150 (extracción ~85–100%): harinas semi-integrales fuertes e integrales completas; exigen más agua y tiempos de fermentación vigilados."
+      ]
+    },
+    {
+      "heading": "Equivalencias internacionales y comportamiento en la masa",
+      "level": 2,
+      "paragraphs": [
+        "Cada país europeo y americano clasifica sus harinas con un sistema distinto, lo que genera confusión al adaptar recetas francesas, italianas o alemanas en casa. En España no es obligatorio indicar la tasa de cenizas en el paquete doméstico, por lo que conviene conocer las equivalencias aproximadas y observar el color y el tacto del polvo."
+      ],
+      "table": {
+        "caption": "Tabla comparativa de clasificación de harinas por cenizas y uso recomendado",
+        "headers": [
+          "Francia",
+          "Alemania (DIN)",
+          "Italia",
+          "Cenizas (%)",
+          "Absorción orientativa",
+          "Uso óptimo en casa"
+        ],
+        "rows": [
+          [
+            "T45",
+            "Type 405",
+            "Tipo 00",
+            "0,40% – 0,50%",
+            "55% – 62%",
+            "Brioche, hojaldre, pizza fina"
+          ],
+          [
+            "T55",
+            "Type 550",
+            "Tipo 0",
+            "0,50% – 0,60%",
+            "60% – 66%",
+            "Barras blancas, pan de molde"
+          ],
+          [
+            "T65",
+            "Type 630",
+            "Tipo 0 / 1",
+            "0,62% – 0,75%",
+            "65% – 74%",
+            "Baguettes de tradición, chapatas"
+          ],
+          [
+            "T80",
+            "Type 812",
+            "Tipo 1",
+            "0,75% – 0,90%",
+            "70% – 78%",
+            "Hogazas semi-integrales de masa madre"
+          ],
+          [
+            "T110",
+            "Type 1050",
+            "Tipo 2",
+            "1,00% – 1,20%",
+            "74% – 82%",
+            "Panes rústicos aromáticos y batards"
+          ],
+          [
+            "T150",
+            "Type 1600 / Vollkorn",
+            "Integrale",
+            "1,40% – 1,80%",
+            "80% – 90%",
+            "Pan 100% integral y refresco de fermentos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo afecta el índice de cenizas a la hidratación y al gluten",
+      "level": 2,
+      "paragraphs": [
+        "El salvado está compuesto principalmente por celulosa, hemicelulosa y pentosanos, fibras capaces de absorber entre tres y cinco veces su propio peso en agua. Por ese motivo, si sustituyes una harina T55 por una T80 manteniendo exactamente la misma agua de la receta, notarás la masa mucho más firme y seca durante el amasado.",
+        "Al mismo tiempo, esas pequeñas escamas de salvado actúan como microcuchillas dentro de la malla proteica. En masas con T110 o T150 no conviene buscar una prueba de la membrana tan fina y transparente como con una T45, porque las partículas minerales rompen las láminas antes de tiempo. En su lugar, aplica una autólisis de 45 a 60 minutos antes de añadir la sal y la levadura para que el salvado se hidrate a fondo, se ablande y deje de rasgar el gluten."
+      ]
+    },
+    {
+      "heading": "El impacto en la fermentación y la actividad enzimática",
+      "level": 2,
+      "paragraphs": [
+        "Las capas periféricas del grano no solo aportan fibra y minerales; también concentran una cantidad mucho mayor de enzimas amilasas y nutrientes disponibles para las levaduras y bacterias lácticas. Una masa elaborada con harina T80 o T110 fermenta sensiblemente más rápido que una con T45 a la misma temperatura ambiental.",
+        "Si alimentas tu masa madre exclusivamente con harina muy refinada, el cultivo tiende a volverse lento y plano en sabor. Incorporar aunque sea un 20% de harina T80 o centeno T130 en cada refresco aporta minerales traza que revitalizan las levaduras silvestres y mejoran el color tostado de la corteza gracias a una caramelización y reacción de Maillard más intensas durante el horneado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una harina con más cenizas siempre tiene más fuerza panadera?",
+      "answer": "No. El índice de cenizas mide el contenido mineral y de salvado, mientras que la fuerza (W) depende de la cantidad y calidad de las proteínas que forman el gluten. Puedes tener una harina T45 con mucha fuerza (como una Manitoba W 360) y una harina integral T150 floja de trigo blando."
+    },
+    {
+      "question": "¿Cómo puedo imitar una harina T80 en casa si solo encuentro T55 e integral?",
+      "answer": "Mezclando aproximadamente un 70% u 75% de harina panificable blanca (T55 o T65) con un 25% o 30% de harina integral completa (T150). No es idéntica a una T80 molida directamente a la piedra, pero reproduce muy bien su absorción de agua, su ritmo fermentativo y su equilibrio entre volumen y sabor."
+    },
+    {
+      "question": "¿Por qué la harina Tipo 00 italiana es tan blanca si a veces absorbe bastante agua?",
+      "answer": "Porque la clasificación italiana 00 limita las cenizas a un máximo de 0,55%, lo que exige usar solo el corazón del endospermo. Sin embargo, los molinos seleccionan trigos de alto contenido proteico (12,5%–14%) para que esa harina blanca pura tenga fuerza suficiente para absorber mucha agua en fermentaciones largas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-harinas-de-fuerza-gran-fuerza-amazon",
+    "harina-caputo-manitoba-oro-analisis",
+    "king-arthur-unbleached-bread-flour-analisis",
+    "levadura-saf-instant-roja-vs-oro-analisis"
+  ]
+}

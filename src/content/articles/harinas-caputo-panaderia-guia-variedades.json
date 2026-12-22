@@ -1,0 +1,287 @@
+{
+  "id": 255,
+  "slug": "harinas-caputo-panaderia-guia-variedades",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Harinas Caputo para Panadería Casera: Cuoco, Manitoba, Nuvola y Fioreglut",
+  "metaDescription": "Mapa completo del molino napolitano Caputo en Amazon: fuerza W, proteína, absorción de agua y qué variedad exacta elegir para cada pan.",
+  "primaryKeyword": "harinas caputo guia variedades",
+  "secondaryKeywords": [
+    "caputo cuoco vs manitoba vs nuvola vs fioreglut",
+    "que harina caputo comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): harinas caputo guia variedades",
+  "amazonBrandsModels": [
+    "Caputo Manitoba Oro",
+    "Caputo Cuoco Saccorosso",
+    "Caputo Nuvola",
+    "Caputo Fioreglut Sin Gluten",
+    "Caputo Semola Rimacinata"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Catálogo Molino Caputo (Nápoles)",
+    "hydrationOrCapacity": "60% – 82% según variedad",
+    "flourOrPower": "W 260 a W 380 + Sin Gluten",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Fermentación 6 h a 72 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1690,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo del molino napolitano Caputo ofrece una harina específica para cada necesidad sin añadir mejorantes químicos: Cuoco (W 300–320) es la más equilibrada para masa madre y pizza larga; Manitoba Oro (W 360–380) domina panettones y brioches; Nuvola (Tipo 0) maximiza el alveolado en focaccia; Semola Rimacinata aporta color y crujido, y Fioreglut lidera la panadería sin gluten.",
+  "comparisonTable": {
+    "caption": "Mapa técnico completo de las harinas Caputo más vendidas en Amazon",
+    "headers": [
+      "Variedad Caputo",
+      "Tipo / Molienda",
+      "Fuerza (W)",
+      "Proteína",
+      "Mejor aplicación en casa"
+    ],
+    "rows": [
+      [
+        "Caputo Cuoco / Saccorosso",
+        "Tipo 00",
+        "300 – 320",
+        "13,0 %",
+        "Masa madre 75 %, focaccia y pizza 48 h"
+      ],
+      [
+        "Caputo Manitoba Oro",
+        "Tipo 0",
+        "360 – 380",
+        "14,5 %",
+        "Panettone, roscón, brioche y refuerzo"
+      ],
+      [
+        "Caputo Nuvola (y Super)",
+        "Tipo 0",
+        "260-280 / 320-340",
+        "12,5-13,5 %",
+        "Pizzas contemporáneas y focaccia aérea"
+      ],
+      [
+        "Caputo Semola Rimacinata",
+        "Sémola trigo duro",
+        "N/A (tenaz)",
+        "13,0 %",
+        "Pan siciliano, pasta fresca y base de pala"
+      ],
+      [
+        "Caputo Fioreglut",
+        "Mezcla sin gluten",
+        "N/A",
+        "Almidón trigo deglutinado",
+        "Pan y pizza celíaca con elasticidad real"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Caputo Cuoco / Saccorosso (Bolsa Roja) — El comodín panadero",
+      "badge": "🏆 Más versátil para masa madre y pizza",
+      "bestFor": "Hogazas de masa madre, chapatas, focaccias y pizzas de 24 a 72 horas",
+      "categorySpec": "Harina de trigo blando Tipo 00 de fuerza alta",
+      "capacityOrSize": "1 kg / packs de 5 kg / 25 kg",
+      "powerOrMaterial": "W 300–320 | Proteína 13,0 % | P/L 0,50–0,60",
+      "priceRange": "3,20 € – 4,50 € / kg",
+      "keySpecs": [
+        "Fuerza W 300–320 sin ácido ascórbico añadido",
+        "Equilibrio perfecto entre extensibilidad y tenacidad",
+        "Admite retardo en nevera de 48 h sin colapsar",
+        "Molienda fina Tipo 00 de hidratación rápida"
+      ],
+      "pros": [
+        "Sirve igual de bien para una hogaza al 75 % que para pizza napolitana larga",
+        "Fácil de combinar con un 20 % de harina integral o centeno",
+        "Extensible sin encogerse al formar batards"
+      ],
+      "cons": [
+        "Sabor neutro por ser Tipo 00 sin salvado",
+        "Algo lenta si buscas un pan rápido de 2 horas"
+      ],
+      "analysis": "Si solo vas a comprar una bolsa de Caputo para tener en la despensa y cubrir el 80 % de tus recetas de fin de semana, la Caputo Cuoco es la elección más sensata. Su fuerza W 300–320 soporta sin problemas los ácidos de una masa madre joven y las fermentaciones largas en nevera, pero mantiene una extensibilidad amable que evita pelearte con la masa al formar barras o estirar focaccias.",
+      "queryES": "Caputo Cuoco harina roja 1kg",
+      "queryUS": "Caputo Chef Flour 00 red"
+    },
+    {
+      "name": "Caputo Manitoba Oro — Gran fuerza para bollería fermentada",
+      "badge": "🥐 Imprescindible para masas con mantequilla",
+      "bestFor": "Panettone, roscón de Reyes, brioche pesado, pandoro y refuerzo de harinas flojas",
+      "categorySpec": "Harina Tipo 0 de gran fuerza",
+      "capacityOrSize": "1 kg / packs de 5 kg",
+      "powerOrMaterial": "W 360–380 | Proteína 14,5 %",
+      "priceRange": "3,80 € – 5,00 € / kg",
+      "keySpecs": [
+        "Gluten muy tenaz y elástico capaz de cargar grasas y yemas",
+        "14,5 % de proteína sobre materia seca",
+        "Estabilidad excelente en fermentaciones cálidas prolongadas",
+        "Permite transformar harina normal en harina de fuerza al mezclar"
+      ],
+      "pros": [
+        "Sostiene estructuras altísimas en molde de panettone sin hundirse",
+        "Ideal para corregir harinas todo uso débiles en Latinoamérica o España",
+        "Absorbe grandes cantidades de líquido y huevo"
+      ],
+      "cons": [
+        "Demasiado gomosa y tenaz para usar sola en baguettes o chapatas",
+        "Exige amasado largo o robot amasador"
+      ],
+      "analysis": "La Manitoba Oro es una herramienta especializada de alto rendimiento. Su altísimo contenido proteico forma una red de gluten casi indestructible capaz de envolver hasta un 50 % de mantequilla y azúcar sin deshacerse. En Navidad para roscón y panettone es prácticamente insustituible en el mercado doméstico, y durante el año funciona genial en dosis del 20-30 % para dar músculo a harinas integrales o de supermercado.",
+      "queryES": "Caputo Manitoba Oro harina",
+      "queryUS": "Caputo Manitoba Oro flour"
+    },
+    {
+      "name": "Caputo Nuvola (y Nuvola Super) — Alveolado ligero y bordes huecos",
+      "badge": "🫧 Máxima ligereza en focaccia y pizza",
+      "bestFor": "Pizza contemporánea de borde alto, pinsa romana y focaccia muy aireada",
+      "categorySpec": "Harina Tipo 0 seleccionada de alta fermentación",
+      "capacityOrSize": "1 kg / 5 kg",
+      "powerOrMaterial": "W 260–280 (Nuvola) / W 320–340 (Nuvola Super)",
+      "priceRange": "3,50 € – 4,80 € / kg",
+      "keySpecs": [
+        "Fracción de almidón seleccionada para máxima retención de gas",
+        "Genera cortezas crujientes por fuera y huecas por dentro",
+        "Sin enzimas ni mejorantes químicos",
+        "Excelente comportamiento en bigas y prefermentos al 75-80 % agua"
+      ],
+      "pros": [
+        "Produce un cornicione espectacular en pizza casera",
+        "Miga más ligera y menos densa en focaccia en bandeja",
+        "Fácil de trabajar en hidrataciones elevadas"
+      ],
+      "cons": [
+        "Menos indicada para hogazas rústicas tradicionales de miga cerrada",
+        "Precio ligeramente superior a la Caputo Pizzeria azul"
+      ],
+      "analysis": "Caputo desarrolló la línea Nuvola pensando en la nueva ola de pizzería contemporánea y panadería en bandeja de alta hidratación. Su molienda Tipo 0 conserva componentes del grano que favorecen una miga extremadamente ligera, casi etérea, con paredes celulares muy finas y crujientes. La versión estándar (W 260–280) va genial para maduraciones de 12 a 24 horas, mientras que la Nuvola Super (W 320–340) aguanta bigas largas y nevera de 48 horas.",
+      "queryES": "Caputo Nuvola harina 1kg",
+      "queryUS": "Caputo Nuvola flour"
+    },
+    {
+      "name": "Caputo Fioreglut Sin Gluten — El referente para pan y pizza celíaca",
+      "badge": "🌾 Mejor mezcla sin gluten para pizza y pan",
+      "bestFor": "Panes y pizzas sin gluten con textura casi indistinguible del trigo",
+      "categorySpec": "Preparado panificable sin gluten certificado",
+      "capacityOrSize": "Bolsa de 1 kg o packs de 5 kg",
+      "powerOrMaterial": "Almidón de trigo deglutinado, harina de trigo sarraceno y arroz",
+      "priceRange": "5,50 € – 7,50 € / kg",
+      "keySpecs": [
+        "Certificada sin gluten (<20 ppm) apta para celíacos",
+        "Contiene almidón de trigo deglutinado para elasticidad real",
+        "Incluye psyllium y goma guar ya equilibrados en fórmula",
+        "Permite amasar y estirar pizza a mano sin romperse"
+      ],
+      "pros": [
+        "Logra bordes aireados y miga elástica sin sabor artificial",
+        "Ahorra tener que comprar cinco almidones e hidrocoloides por separado",
+        "Excelente tanto en horno doméstico como en panificadora"
+      ],
+      "cons": [
+        "No apta para alérgicos al trigo (aunque sí para celíacos, al ser deglutinado)",
+        "Precio por kilo alto frente a harinas convencionales"
+      ],
+      "analysis": "Quien convive con la celiaquía sabe lo difícil que es conseguir una masa de pizza o una hogaza sin gluten que no sepa a cartón ni se rompa al doblarla. Caputo Fioreglut marcó un antes y un después al incorporar almidón de trigo deglutinado certificado (libre de gluten por lavado enzimático) combinado con trigo sarraceno, arroz y psyllium. El resultado se estira con las manos, sube en el horno y se conserva tierno mucho mejor que las mezclas comerciales genéricas de maíz.",
+      "queryES": "Caputo Fioreglut sin gluten 1kg",
+      "queryUS": "Caputo Fioreglut gluten free flour"
+    },
+    {
+      "name": "Caputo Semola Rimacinata — Sémola remolida de trigo duro",
+      "badge": "🌻 Color dorado, aroma dulce y crujido",
+      "bestFor": "Pan de sémola siciliano, corteza crujiente en hogazas y espolvoreado de pala",
+      "categorySpec": "Sémola de trigo duro molida dos veces (extraseca y fina)",
+      "capacityOrSize": "1 kg / 5 kg",
+      "powerOrMaterial": "Trigo duro 100 % | Proteína ~13 % | Color amarillo natural",
+      "priceRange": "2,80 € – 3,90 € / kg",
+      "keySpecs": [
+        "Doble molturación fina (rimacinata) apta para panificación directa",
+        "Aporta tono amarillo dorado por carotenoides naturales",
+        "Da corteza extra crujiente y miga dulce con notas a cereal",
+        "Ideal como antiadherente en pala y banneton en lugar de harina blanca"
+      ],
+      "pros": [
+        "Añadiendo solo un 15-25 % transforma el aroma y color de cualquier hogaza",
+        "No se quema tan rápido como la harina blanca sobre la piedra caliente",
+        "Polivalente también para pasta fresca artesanal"
+      ],
+      "cons": [
+        "Al 100 % forma masas muy tenaces y algo menos extensibles",
+        "Requiere un punto extra de hidratación"
+      ],
+      "analysis": "La Semola Rimacinata di Grano Duro es la joya infravalorada del catálogo Caputo para panaderos caseros. A diferencia de la sémola gruesa de cuscús o de espolvoreo basto, la versión remolida es tan fina que se hidrata rápido y puede mezclarse del 20 % al 50 % con Caputo Cuoco para hornear hogazas doradas al estilo siciliano con una corteza inolvidable. Además, un puñado bajo la base de la pizza evita que se pegue a la pala sin dejar gusto a harina quemada.",
+      "queryES": "Caputo Semola Rimacinata 1kg",
+      "queryUS": "Caputo Semola Rimacinata flour"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las harinas italianas Tipo 00 se comportan distinto a las españolas",
+      "level": 2,
+      "paragraphs": [
+        "En España y gran parte de Latinoamérica estamos acostumbrados a clasificar las harinas por su 'fuerza' aproximada o por un porcentaje genérico de proteína en la etiqueta. En Italia, la clasificación Tipo 00, Tipo 0 y Tipo 1 mide exclusivamente el grado de extracción de cenizas (salvado y germen), no la fuerza del gluten.",
+        "Por eso puedes encontrar una harina Tipo 00 floja para bizcochos (W 150) y una Tipo 00 fortísima como la Caputo Cuoco (W 300–320). La ventaja de los molinos italianos profesionales como Caputo es la constancia de su curva alveográfica W y P/L lote tras lote, sin depender de mezclas aleatorias de trigos."
+      ]
+    },
+    {
+      "heading": "Tabla de combinaciones maestras para panadería casera",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas usar una sola variedad en estado puro. Combinar harinas del mismo molino permite afinar el sabor, el color de la corteza y la extensibilidad:"
+      ],
+      "bullets": [
+        "Hogaza rústica de masa madre: 80 % Caputo Cuoco + 20 % harina integral de trigo molida a la piedra.",
+        "Pan dorado siciliano crujiente: 60 % Caputo Cuoco + 40 % Caputo Semola Rimacinata (72 % agua).",
+        "Roscón o brioche ligero de larga fermentación: 70 % Caputo Manitoba Oro + 30 % Caputo Cuoco.",
+        "Focaccia romana en bandeja (80 % agua): 80 % Caputo Nuvola Super + 20 % Semola Rimacinata."
+      ]
+    },
+    {
+      "heading": "Errores frecuentes al sustituir harina de supermercado por Caputo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al estrenar una Caputo Cuoco o Manitoba Oro es aplicar tiempos de fermentación cortos de receta rápida (por ejemplo, 1 hora de bloque con mucha levadura). Al tener una red proteica mucho más fuerte y sin mejorantes aceleradores, la masa queda tensa y le cuesta expandirse.",
+        "El segundo error es no ajustar la hidratación: las harinas Tipo 00 y Tipo 0 de Caputo tienen gran absorción cuando se les da 30 minutos de autólisis previa, admitiendo entre un 3 % y un 5 % más de agua que una harina estándar de supermercado."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si haces pan en el mismo día (3-4 horas) y no quieres esperar 24 horas en nevera, elige Caputo Pizzeria (bolsa azul, W 260–280) en lugar de Cuoco o Manitoba."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué paquete Caputo meter en el carrito",
+    "paragraphs": [
+      "Si estás empezando con masa madre, focaccias y pizzas de fin de semana, compra un pack mixto o de 5 kg de Caputo Cuoco (roja) y añade 1 kg de Semola Rimacinata para espolvorear y dar color a tus hogazas. Con esas dos bolsas cubres casi cualquier pan artesanal.",
+      "Añade Caputo Manitoba Oro solo si preparas bollería enriquecida con mantequilla (panettone, brioche, roscón) o si necesitas reforzar harinas flojas. Y si en casa hay alguien con celiaquía, la Fioreglut merece su precio por encima de cualquier preparado genérico de supermercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Caputo Nuvola y Caputo Nuvola Super?",
+      "answer": "La Nuvola estándar tiene una fuerza W 260–280 pensada para fermentaciones de 12 a 24 horas, mientras que Nuvola Super sube a W 320–340 para soportar prefermentos largos tipo biga y maduraciones de 48 horas en nevera."
+    },
+    {
+      "question": "¿La Caputo Fioreglut sirve para alérgicos al trigo?",
+      "answer": "No. Es apta para celíacos y personas con sensibilidad al gluten (<20 ppm) porque utiliza almidón de trigo deglutinado, pero las personas con alergia específica a las proteínas del trigo deben evitarla y optar por mezclas sin derivados de trigo."
+    },
+    {
+      "question": "¿Cómo conservar los sacos de 5 kg de Caputo si no los gasto en un mes?",
+      "answer": "Guárdalos en un cubo hermético de grado alimentario en un armario fresco y seco, lejos del horno o radiadores. Así conservan intacta su fuerza y aroma durante 8 a 10 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "guia-tipos-harina-pan-fuerza-w-proteina",
+    "equivalencias-harinas-espana-latam-italia-francia-usa",
+    "levadura-fresca-vs-seca-activa-vs-instantanea-conversion",
+    "mezcla-maestra-harinas-sin-gluten-psyllium-xantana"
+  ]
+}

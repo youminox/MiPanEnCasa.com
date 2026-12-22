@@ -1,0 +1,200 @@
+{
+  "id": 52,
+  "slug": "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Greñado del Pan (Scoring): Ángulo de Cuchilla a 30° vs 90° para Sacar Oreja",
+  "metaDescription": "Domina la inclinación, velocidad y profundidad de la cuchilla lame sobre masa fría de nevera para dirigir la expansión del horno y levantar una oreja crujiente.",
+  "primaryKeyword": "como grenar pan masa madre sacar oreja",
+  "secondaryKeywords": [
+    "angulo 30 grados cuchilla lame",
+    "profundidad corte pan antes hornear"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como grenar pan masa madre sacar oreja",
+  "amazonBrandsModels": [
+    "Wire Monkey UFO Lame Madera",
+    "Lame Panadero Mango Nogal Curvo"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Greñado y física de corte",
+    "hydrationOrCapacity": "Ángulo 30° - 45°",
+    "flourOrPower": "Hoja doble filo",
+    "skillLevel": "Intermedio",
+    "bakingTime": "10 - 15 segundos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar una oreja definida en hogazas de masa madre, corta con la cuchilla inclinada a 30°-35° respecto a la superficie del pan, a unos 8-12 mm de profundidad y con un movimiento continuo de un solo trazo sobre masa fría de nevera (4 °C). Un ángulo de 90° abre la miga de forma simétrica sin levantar solapa.",
+  "products": [
+    {
+      "name": "Wire Monkey UFO Lame — Soporte Circular de Madera para Cuchilla",
+      "badge": "🏆 Precisión Ergonómica",
+      "bestFor": "Controlar el ángulo de 30° y greñar dentro de ollas calientes sin quemarse",
+      "categorySpec": "Disco de nogal negro americano con rosca metálica y sujeción segura",
+      "capacityOrSize": "Diámetro 4,8 cm (usa cuchillas estándar de doble filo)",
+      "powerOrMaterial": "Madera maciza de nogal tratada con aceite mineral",
+      "priceRange": "24 - 32 €",
+      "keySpecs": [
+        "La cuchilla queda guardada dentro del disco cuando no se usa",
+        "Permite apoyar los dedos muy cerca del punto de corte para máxima estabilidad",
+        "Compatible con cualquier cuchilla de afeitar clásica de doble filo",
+        "Sin mango largo que choque contra los bordes de una olla Dutch Oven"
+      ],
+      "pros": [
+        "Control milimétrico del ángulo y la profundidad en hogazas curvas",
+        "Muy seguro para guardar en el cajón sin fundas sueltas",
+        "Acabado artesanal duradero"
+      ],
+      "cons": [
+        "Exige desenroscar ligeramente para ocultar o cambiar la hoja",
+        "No curva la cuchilla como un lame de barra"
+      ],
+      "analysis": "El greñado falla muchas veces porque los mangos largos hacen palanca y restan sensibilidad en la muñeca. El diseño circular tipo UFO de Wire Monkey sitúa tus dedos directamente encima de la cuchilla, ofreciendo la misma precisión que un bisturí. Al inclinar el disco a 30 grados sobre un batard frío, la mano se desliza con firmeza en un solo movimiento limpio, sin titubeos ni enganches.",
+      "queryES": "Wire Monkey UFO Lame panadero",
+      "queryUS": "Wire Monkey UFO bread lame"
+    },
+    {
+      "name": "Lame de Panadero con Mango de Nogal y Hoja Curva",
+      "badge": "💡 Clásico para Baguettes",
+      "bestFor": "Greñado tradicional de baguettes, barras y cortes largos rectos",
+      "categorySpec": "Varilla de acero inoxidable con mango ergonómico de nogal y funda de cuero",
+      "capacityOrSize": "Longitud total 18 cm (incluye 5 cuchillas de repuesto)",
+      "powerOrMaterial": "Acero inoxidable 304 y madera de nogal",
+      "priceRange": "12 - 18 €",
+      "keySpecs": [
+        "Curva ligeramente la cuchilla para facilitar la entrada bajo la piel",
+        "Mango largo que mantiene la mano alejada de la superficie pegajosa",
+        "Incluye funda protectora de piel sintética o cuero",
+        "Recambio rápido de hojas estándar de doble filo"
+      ],
+      "pros": [
+        "La curvatura de la hoja ayuda de forma natural a formar solapa",
+        "Ideal para cortes paralelos rápidos en baguettes",
+        "Precio muy económico para empezar"
+      ],
+      "cons": [
+        "El mango largo puede tropezar si greñas con la masa ya dentro de una olla honda",
+        "La hoja puede deslizarse si no se tensa bien en las muescas"
+      ],
+      "analysis": "Para barras y baguettes, o si prefieres greñar sobre papel de hornear antes de transferir a la olla, un lame clásico de varilla curva sigue siendo imbatible. La curvatura natural que imprime el soporte obliga a la cuchilla a entrar por debajo de la epidermis del pan casi sin esfuerzo, levantando esa pestaña fina que luego se convertirá en oreja al recibir el golpe de calor.",
+      "queryES": "cuchilla greñar pan mango nogal lame",
+      "queryUS": "wooden bread lame scoring tool"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física detrás de la oreja: tensión, vapor y dirección del gas",
+      "level": 2,
+      "paragraphs": [
+        "El greñado no es un mero adorno estético; es una válvula de escape controlada. Cuando una masa entra al horno a 250 °C, los gases atrapados (aire, CO2 y agua que se convierte en vapor) se expanden de forma violenta durante los primeros diez minutos. Si no abres un punto débil en la piel tensa del pan, esa presión buscará salida por la base o por un lateral, desgarrando la corteza de manera caótica.",
+        "Para que aparezca una 'oreja' —ese labio de corteza elevado, fino y crujiente que remata las hogazas artesanas— necesitas que el corte se realice de forma sesgada, creando una solapa de masa por encima de la línea de fractura. Al expandirse la miga interior desde abajo, empuja esa solapa hacia arriba y hacia un lado, despegándola del cuerpo del pan mientras el vapor impide que la herida cicatrice demasiado pronto."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Una cuchilla de sierra o un cuchillo de cocina normal arrastran la red de gluten y sellan el corte. Usa siempre hojas de afeitar de doble filo ultrafinas (0,1 mm) y cámbialas cada 8-10 panes."
+      }
+    },
+    {
+      "heading": "Ángulo de 30° vs 90°: qué corte elegir según tu pan",
+      "level": 2,
+      "paragraphs": [
+        "La inclinación de la muñeca decide si la masa abrirá en forma de oreja lateral o en una grieta abierta simétrica. No existe un único ángulo correcto: depende del formato de la pieza y del resultado visual que busques."
+      ],
+      "table": {
+        "caption": "Efecto del ángulo y la profundidad de corte en el horneado",
+        "headers": [
+          "Ángulo respecto a la piel",
+          "Profundidad",
+          "Resultado en el horno",
+          "Panes recomendados"
+        ],
+        "rows": [
+          [
+            "30° - 35° (muy inclinado)",
+            "8 - 12 mm",
+            "Solapa pronunciada y oreja crujiente lateral",
+            "Batards, hogazas ovaladas y baguettes"
+          ],
+          [
+            "45° (intermedio)",
+            "8 - 10 mm",
+            "Apertura equilibrada con ligero labio elevado",
+            "Boules redondas con corte único curvo"
+          ],
+          [
+            "90° (perpendicular)",
+            "6 - 10 mm",
+            "Expansión simétrica en V sin oreja lateral",
+            "Cortes en cruz, espigas y pan de molde"
+          ],
+          [
+            "90° (superficial)",
+            "2 - 3 mm",
+            "Dibujo decorativo que no dirige la expansión",
+            "Diseños de hojas, espigas de trigo o cenefas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué el greñado falla si la masa está mal fermentada o caliente",
+      "level": 2,
+      "paragraphs": [
+        "Muchos panaderos culpan a su pulso o a la cuchilla cuando la masa se desparrama tras el corte, pero el problema casi siempre ocurre horas antes. Si la masa está subfermentada, tiene mucha fuerza y abrirá de golpe, pero a menudo con una miga densa y goma abajo. Si está sobrefermentada, la red de gluten ha perdido elasticidad; al pasar la cuchilla, el corte simplemente se aplana y la masa no tiene empuje para levantar la solapa.",
+        "La temperatura también manda. Greñar una masa a 25 °C recién salida de un banneton a temperatura ambiente es complicado porque la piel es blanda y se pega al metal. En cambio, una masa recién sacada de la nevera a 4 °C presenta una superficie firme y ligeramente seca donde la cuchilla patina con limpieza absoluta."
+      ],
+      "bullets": [
+        "Realiza un único trazo decidido y rápido de extremo a extremo; detenerte a mitad provoca tirones.",
+        "Si greñas un batard ovalado, desplaza la línea de corte ligeramente a un tercio del centro (no justo en la línea ecuatorial) para favorecer el vuelco de la oreja.",
+        "En masas muy hidratadas (>80%), moja ligeramente la hoja con agua fría o una gota mínima de aceite neutro antes de cortar.",
+        "Evita repasar el corte dos veces salvo que notes un hilo de gluten sin seccionar en el fondo."
+      ]
+    },
+    {
+      "heading": "La importancia del vapor en los primeros 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el greñado a 30° más limpio del mundo fracasará si metes la hogaza en un horno seco. Sin vapor, la superficie expuesta del corte se deshidrata y forma costra en menos de cuatro minutos, bloqueando la salida del gas y dejando una cicatriz chata y pálida.",
+        "Cuando horneas dentro de una olla de hierro fundido precalentada y tapada, la propia humedad que evapora la masa queda atrapada y mantiene la herida húmeda durante los primeros 15 a 20 minutos. Si horneas sobre piedra o acero sin tapa, debes generar vapor abundante en los primeros diez minutos mediante bandejas con piedras volcánicas o toallas húmedas hirviendo, retirando el vapor pasado el primer cuarto de hora para que la oreja se tueste y quede crujiente."
+      ]
+    },
+    {
+      "heading": "Greñado decorativo vs corte funcional",
+      "level": 2,
+      "paragraphs": [
+        "Si te gusta dibujar espigas o motivos florales con harina de arroz sobre la corteza, recuerda distinguir entre los cortes decorativos y el corte funcional. Los trazos decorativos deben ser superficiales (2 a 3 milímetros) con la cuchilla a 90°, apenas rompiendo la piel enharinada para crear contraste blanco y dorado.",
+        "Justo después de terminar los dibujos, realiza siempre un corte funcional profundo (10 mm a 30°-45°) en un lateral o rodeando la base del diseño. Si omites el corte funcional, la presión interna del pan romperá por encima de tus dibujos y deformará toda la estética de la hogaza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuchilla arrastra la masa en lugar de cortarla?",
+      "answer": "Suele ocurrir por tres motivos: la hoja ha perdido filo tras varios usos, la masa está demasiado caliente y blanda (no pasó por nevera), o estás moviendo la mano demasiado despacio con miedo a cortar profundo."
+    },
+    {
+      "question": "¿Es mejor la cuchilla recta o curva para principiantes?",
+      "answer": "La cuchilla curva facilita muchísimo el ángulo de 30° en cortes largos y rectos para sacar oreja. La cuchilla recta (como en los soportes UFO) ofrece más precisión para curvas, panes redondos y greñados decorativos."
+    },
+    {
+      "question": "¿Cuánto debo profundizar en un corte para sacar oreja?",
+      "answer": "Entre 8 y 12 milímetros de profundidad real entrando en ángulo sesgado. Si cortas menos de 5 mm, la piel volverá a soldarse rápido; si cortas 25 mm, la hogaza perderá tensión estructural y se abrirá demasiado plana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

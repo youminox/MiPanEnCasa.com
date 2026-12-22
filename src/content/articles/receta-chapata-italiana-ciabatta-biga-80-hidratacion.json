@@ -1,0 +1,232 @@
+{
+  "id": 198,
+  "slug": "receta-chapata-italiana-ciabatta-biga-80-hidratacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Chapata Italiana (Ciabatta) al 80% con Biga: Alveolos Gigantes en Casa",
+  "metaDescription": "Fórmula con biga italiana de 16 horas, corte delicado con rasqueta sobre harina abundante y horneado directo en acero o piedra refractaria.",
+  "primaryKeyword": "receta chapata italiana ciabatta biga",
+  "secondaryKeywords": [
+    "pan chapata 80 hidratacion alveolos",
+    "como cortar y formar chapatas"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta chapata italiana ciabatta biga",
+  "amazonBrandsModels": [
+    "Baking Steel Original 6 mm",
+    "Caputo Cuoco Saccorosso"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Chapata (Ciabatta) al 80%",
+    "hydrationOrCapacity": "80% hidratación + Biga 16 h",
+    "flourOrPower": "Harina fuerte W300–W320",
+    "skillLevel": "Avanzado",
+    "bakingTime": "20–24 min a 245 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr chapatas italianas con alveolos gigantes al 80% de hidratación, parte de una biga sólida (45%–50% de hidratación) fermentada 16 horas a 18 °C, hidrata la masa final añadiendo el último 15% de agua en hilo (bassinage) sobre harina de gran fuerza W300, y traslada las piezas cortadas con rasqueta directamente sobre acero o piedra a 245 °C con vapor.",
+  "products": [
+    {
+      "name": "Baking Steel Original 6 mm — Golpe de calor obligatorio para chapata",
+      "badge": "🔥 Alveolado Desde la Suela",
+      "bestFor": "Evaporar al instante el 80% de agua de la base y disparar los alveolos hacia arriba",
+      "categorySpec": "Plancha de acero al carbono de 6 mm",
+      "capacityOrSize": "40,6 x 35,5 cm x 6 mm",
+      "powerOrMaterial": "Acero A36 precurado",
+      "priceRange": "95 € – 125 € / $99 – $129",
+      "keySpecs": [
+        "Transfiere calor 18 veces más rápido que la piedra cerámica",
+        "Evita que la chapata húmeda quede plana como una tortita",
+        "Admite dos o tres chapatas medianas por tanda",
+        "Irrompible ante salpicaduras de agua de vapor"
+      ],
+      "pros": [
+        "Multiplica la altura y la apertura de la miga en masas al 80%",
+        "Corteza inferior fina y crujiente",
+        "Precalentado estable en 40 minutos"
+      ],
+      "cons": [
+        "Peso de 7,2 kg",
+        "Precio superior a una piedra de cordierita básica"
+      ],
+      "analysis": "La chapata no se hornea en molde ni en olla cerrada con facilidad porque no tiene tensión superficial de bola; es un rectángulo blando que depende al 100% de un golpe de calor violento desde la base en los primeros cuatro minutos. Sobre una bandeja metálica fina del horno, la chapata al 80% se desparrama antes de subir. Sobre el Baking Steel de 6 mm precalentado a 245 °C, el agua de la masa hierve al instante en forma de vapor interno e infla los alveolos característicos de la ciabatta italiana.",
+      "queryES": "Baking Steel Original 6 mm",
+      "queryUS": "Baking Steel Original 1/4 inch"
+    },
+    {
+      "name": "Caputo Cuoco Saccorosso (Tipo 0) — Fuerza W300–W320 para 80% de agua",
+      "badge": "🌾 Harina Italiana Ideal",
+      "bestFor": "Absorber 80% de hidratación tras 16 horas de biga sin perder elasticidad",
+      "categorySpec": "Harina italiana de trigo blando Tipo 0 de fuerza",
+      "capacityOrSize": "Saco de 1 kg (disponible en packs de 3 o 5 kg)",
+      "powerOrMaterial": "Proteína ~13% / Fuerza W300–W320",
+      "priceRange": "4 € – 7 € por kg / $6 – $9",
+      "keySpecs": [
+        "Alta absorción de agua en técnica de bassinage",
+        "Soporta fermentaciones largas de biga sin degradarse",
+        "Miga cremosa y elástica de color marfil claro",
+        "Molienda fina estandarizada italiana"
+      ],
+      "pros": [
+        "Aguanta el 80% de agua sin convertirse en papilla inmanejable",
+        "Muy regular saco tras saco",
+        "Excelente tanto para chapata como para pizza en pala"
+      ],
+      "cons": [
+        "Exige respetar tiempos de reposo para que no quede demasiado elástica",
+        "Más cara por kilo que una harina de fuerza nacional"
+      ],
+      "analysis": "Intentar una chapata al 80% con una harina panadera común de 10% de proteína suele terminar en una masa líquida pegada a la mesa. La Caputo Cuoco Saccorosso aporta el músculo proteico (W300–W320) necesario para retener cuatro quintas partes de su peso en agua durante el amasado y sostener grandes bolsas de gas sin que las paredes de la miga colapsen.",
+      "queryES": "Caputo Cuoco Saccorosso harina 1 kg",
+      "queryUS": "Caputo Cuoco Tipo 0 flour"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula italiana con Biga al 48% (para 3 chapatas de 330 g)",
+      "level": 2,
+      "paragraphs": [
+        "La biga es un prefermento sólido y desmigado típico del norte de Italia. A diferencia del poolish líquido, su baja hidratación (48%) frena la actividad enzimática excesiva y aporta una acidez láctica muy limpia junto a una fuerza tenaz que compensa la altísima hidratación de la masa final."
+      ],
+      "table": {
+        "caption": "Fórmula completa de Chapata al 80% con Biga de 16 horas",
+        "headers": [
+          "Fase",
+          "Ingrediente",
+          "Cantidad",
+          "% Panadero",
+          "Notas de proceso"
+        ],
+        "rows": [
+          [
+            "Biga (16 h antes)",
+            "Harina fuerte W300",
+            "250 g",
+            "45% del total",
+            "Total harina de la receta: 550 g"
+          ],
+          [
+            "Biga (16 h antes)",
+            "Agua fría",
+            "120 g",
+            "48% de la biga",
+            "Mezclar sin amasar hasta dejar grumos sueltos"
+          ],
+          [
+            "Biga (16 h antes)",
+            "Levadura seca instantánea",
+            "0,5 g",
+            "0,2% de la biga",
+            "Fermentar 14–16 h a 17–19 °C"
+          ],
+          [
+            "Masa final",
+            "Harina fuerte W300",
+            "300 g",
+            "55% del total",
+            "Mezclar con toda la biga troceada"
+          ],
+          [
+            "Masa final",
+            "Agua principal",
+            "240 g",
+            "43,6%",
+            "Para arrancar el amasado"
+          ],
+          [
+            "Masa final",
+            "Agua de bassinage (reserva)",
+            "80 g",
+            "14,5%",
+            "Hidratación total de la fórmula: 80%"
+          ],
+          [
+            "Masa final",
+            "Sal fina",
+            "11 g",
+            "2,0%",
+            "Añadir antes del agua de reserva"
+          ],
+          [
+            "Masa final",
+            "Aceite de oliva virgen extra",
+            "15 g",
+            "2,7%",
+            "Opcional para miga aún más tierna"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Preparación de la biga y técnica de bassinage (añadir agua en hilo)",
+      "level": 2,
+      "paragraphs": [
+        "La víspera, mezcla los 250 g de harina, los 120 g de agua y los 0,5 g de levadura en un bol con la mano abierta sin amasar. Debe quedar una masa rota, seca y grumosa. Tápala sin hermetismo total y déjala 16 horas en un lugar fresco (17 °C–19 °C) hasta que huela ligeramente dulce y alcohólica.",
+        "Al día siguiente, trocea la biga dentro del bol de la amasadora (o un bol amplio) con los 300 g de harina y los 240 g de agua inicial. Amasa 6–7 minutos hasta que el gluten forme una masa firme y elástica. Solo entonces, con la masa ya ligada, añade la sal y ve incorporando los últimos 80 g de agua poco a poco (bassinage), esperando a que la masa absorba cada chorrito antes de añadir el siguiente. Termina con el aceite de oliva."
+      ],
+      "callout": {
+        "label": "Regla del Bassinage",
+        "text": "Si echas los 440 g de agua totales desde el principio, la harina patinará en una sopa y tardará el triple en desarrollar gluten. Reservar el último 15% de agua acorta el amasado y da mayor fuerza."
+      }
+    },
+    {
+      "heading": "Fermentación en bloque con pliegues en bandeja aceitada",
+      "level": 2,
+      "paragraphs": [
+        "Vuelca la masa sedosa y brillante en una fuente rectangular ligeramente aceitada. Durante las primeras 90 minutos de fermentación en bloque, realiza 3 series de pliegues tipo 'coil fold' (levantar por el centro y dejar que los extremos caigan debajo) cada 30 minutos con las manos húmedas.",
+        "Después, deja la masa completamente quieta durante otras 2 horas a 24 °C–25 °C hasta que duplique su tamaño, presente bordes redondeados y grandes burbujas translúcidas bajo la piel."
+      ]
+    },
+    {
+      "heading": "Corte con rasqueta sobre harina abundante y traslado sin desgasificar",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde se gana o se pierde el alveolado gigante de la chapata: la masa ya fermentada NO se amasa ni se bolea ni se enrolla. Enharina generosamente la mesa (puedes mezclar 50% harina y 50% sémola fina) y deja caer la masa de la fuente por su propio peso, sin rascar agresivamente.",
+        "Espolvorea harina por encima y estira ligeramente las esquinas con las yemas de los dedos hasta formar un rectángulo suave de unos 2 cm de grosor."
+      ],
+      "bullets": [
+        "Corta el rectángulo con una rasqueta metálica recta en 3 tiras alargadas de unos 10 x 24 cm con un golpe seco y vertical.",
+        "Desliza las manos enharinadas por debajo de cada tira y pásala boca arriba sobre un paño enharinado o directamente sobre papel de hornear.",
+        "Deja reposar las piezas cortadas 30 minutos tapadas sin apretar mientras el horno con el acero o piedra alcanza 245 °C."
+      ]
+    },
+    {
+      "heading": "Horneado a 245 °C con vapor intenso",
+      "level": 2,
+      "paragraphs": [
+        "Traslada las chapatas (sacudiendo ligeramente el exceso de harina suelta si usaste paño) directamente sobre el acero o piedra refractaria muy caliente. Inyecta vapor abundante en la base del horno durante los primeros 10 minutos a 245 °C.",
+        "Pasados 10 minutos, ventila el vapor y baja a 225 °C durante otros 12–14 minutos hasta lograr una corteza fina, crujiente y ligeramente enharinada. Deja enfriar 40 minutos en rejilla antes de abrirla para no aplastar los alveolos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo amasar una chapata al 80% a mano sin amasadora?",
+      "answer": "Sí, usando la técnica de amasado francés (Bertinet) en intervalos de 4 minutos seguidos de 10 minutos de reposo tapado, añadiendo el agua de reserva poco a poco entre reposos."
+    },
+    {
+      "question": "¿Por qué mis chapatas quedan planas como zapatillas sin alveolos grandes?",
+      "answer": "Las tres causas principales son: usar una harina con poca fuerza (<W260), desgasificar la masa al cortarla y moverla a la pala, o entrar en un horno poco precalentado sin acero ni piedra."
+    },
+    {
+      "question": "¿Es obligatorio hacer la biga el día anterior?",
+      "answer": "Es lo que aporta el aroma láctico característico y la extensibilidad sedosa de la chapata italiana, aunque puedes hacer una versión directa más rápida en el mismo día usando 5 g de levadura seca y el mismo método de pliegues."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

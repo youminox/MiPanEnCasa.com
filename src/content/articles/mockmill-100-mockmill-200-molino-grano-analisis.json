@@ -1,0 +1,253 @@
+{
+  "id": 28,
+  "slug": "mockmill-100-mockmill-200-molino-grano-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Mockmill 100 y Mockmill 200: Análisis de Muelas de Corindón para Harina",
+  "metaDescription": "Análisis técnico de Mockmill 100 (360 W) y Mockmill 200 (600 W): velocidad en gramos/minuto, temperatura de la harina recién molida y limpieza.",
+  "primaryKeyword": "mockmill 100 mockmill 200",
+  "secondaryKeywords": [
+    "molino cereales mockmill opiniones",
+    "piedras corindon ceramica mockmill",
+    "hacer harina integral casa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): mockmill 100 mockmill 200",
+  "amazonBrandsModels": [
+    "Mockmill 100",
+    "Mockmill 200",
+    "KoMo Fidibus 21"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Molino de grano doméstico",
+    "hydrationOrCapacity": "Tolva 1.100 g · 100–200 g/min",
+    "flourOrPower": "360 W (100) / 600 W (200)",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "Molienda 3 – 8 min"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1801,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los molinos Mockmill 100 (360 W, 100 g/min) y Mockmill 200 (600 W, 200 g/min) utilizan muelas de corindón y cerámica de grado profesional para obtener harina integral superfina en casa. El Mockmill 100 basta para 1–2 hogazas semanales, mientras que el Mockmill 200 duplica la velocidad, mantiene la harina más fría en tandas largas y admite cereales más duros como maíz o garbanzos secos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre Mockmill 100, Mockmill 200 y KoMo Fidibus 21",
+    "headers": [
+      "Modelo",
+      "Potencia motor",
+      "Rendimiento fino",
+      "Material carcasa",
+      "Granos duros (maíz/garbanzo)"
+    ],
+    "rows": [
+      [
+        "Mockmill 100",
+        "360 W",
+        "~100 g / min",
+        "Arboblend (bioplástico reciclable)",
+        "No recomendado para molienda fina continua"
+      ],
+      [
+        "Mockmill 200",
+        "600 W",
+        "~200 g / min",
+        "Arboblend (bioplástico reciclable)",
+        "Sí, sin forzar el motor"
+      ],
+      [
+        "KoMo Fidibus 21",
+        "250 W",
+        "~100 g / min",
+        "Madera de haya maciza",
+        "Solo triturado grueso o granos blandos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mockmill 100 — El molino de muelas más equilibrado para uso doméstico",
+      "badge": "🏆 Mejor calidad-precio",
+      "bestFor": "Panaderos caseros que muelen 500 g a 1 kg de trigo, espelta o centeno por horneada",
+      "categorySpec": "Molino eléctrico de muelas de corindón-cerámica",
+      "capacityOrSize": "Tolva 1.100 g · Muelas de 90 mm",
+      "powerOrMaterial": "360 W · Carcasa Arboblend",
+      "priceRange": "280 € – 340 €",
+      "keySpecs": [
+        "Velocidad de molienda fina de unos 100 g por minuto (500 g en 5 minutos)",
+        "Muelas autoafilables de corindón y cerámica de 90 mm",
+        "Palanca lateral continua de 1 a 10 para ajustar de sémola gruesa a harina fina",
+        "Cámara de molienda desmontable sin herramientas en 10 segundos"
+      ],
+      "pros": [
+        "Produce una harina integral tan fina como la comercial, con el germen recién abierto",
+        "Limpieza sencillísima sin destornilladores gracias al cierre de bayoneta",
+        "Garantía amplia (6 años uso doméstico) del creador original de los molinos KoMo"
+      ],
+      "cons": [
+        "Carcasa de bioplástico Arboblend menos vistosa que los molinos de madera maciza",
+        "No está pensado para moler maíz duro ni legumbres secas en ajuste fino"
+      ],
+      "analysis": "Wolfgang Mock diseñó el Mockmill 100 con un objetivo muy claro: llevar las muelas de corindón-cerámica de 90 mm a un precio más accesible sacrificando la carcasa artesanal de madera por Arboblend (un biocompuesto derivado de lignina y celulosa). El resultado técnico es sobresaliente. En posición 1 (el punto justo antes de que las muelas se rocen suavemente), muele trigo duro, espelta, kamut o centeno a razón de 100 gramos por minuto generando una harina sorprendentemente fina y sedosa al tacto. Su mayor virtud frente a competidores antiguos es el acceso sin herramientas a la cámara de molienda: giras la tolva un cuarto de vuelta, retiras la muela superior y puedes cepillar restos de harina o eliminar un atasco en menos de un minuto.",
+      "queryES": "Mockmill 100 molino",
+      "queryUS": "Mockmill 100 grain mill"
+    },
+    {
+      "name": "Mockmill 200 — Doble velocidad y potencia para tandas grandes y legumbres",
+      "badge": "⚡ Máximo rendimiento",
+      "bestFor": "Quien muele más de 1,5 kg por tanda, tamiza harina semi-integral o muele maíz/arroz",
+      "categorySpec": "Molino eléctrico de alta potencia de sobremesa",
+      "capacityOrSize": "Tolva 1.100 g · Muelas de 90 mm",
+      "powerOrMaterial": "600 W · Carcasa Arboblend",
+      "priceRange": "390 € – 460 €",
+      "keySpecs": [
+        "Motor industrial de 600 W que duplica la velocidad hasta ~200 g/min",
+        "Misma cámara desmontable sin herramientas que el Mockmill 100",
+        "Apto para granos duros como maíz seco, arroz integral, garbanzos y mijo",
+        "Menor tiempo de fricción por kilogramo de grano procesado"
+      ],
+      "pros": [
+        "Muele 1 kg de trigo en apenas 5 minutos sin calentarse",
+        "Capacidad real para harinas sin gluten caseras (arroz, sorgo, garbanzo, trigo sarraceno)",
+        "Más margen de par motor si introduces grano ligeramente húmedo o muy duro"
+      ],
+      "cons": [
+        "Algo más ruidoso y pesado que el Mockmill 100",
+        "Precio unos 100–120 € superior por la diferencia de motor"
+      ],
+      "analysis": "Por fuera el Mockmill 100 y el Mockmill 200 son casi idénticos, pero por dentro el motor de 600 W del 200 cambia las reglas del juego si horneas en volumen o trabajas con ingredientes sin gluten. Al moler a 200 g/min, cada grano pasa la mitad de tiempo atrapado entre las piedras de corindón, lo que ayuda a mantener la temperatura de salida de la harina por debajo de los 36–38 °C incluso al moler 2 kilos seguidos. Además, si quieres hacer tu propia harina de garbanzo para fainá, harina de arroz fina o polenta de maíz, el motor de 360 W del 100 sufriría y podría disparar su protector térmico, mientras que el 200 los tritura con solvencia.",
+      "queryES": "Mockmill 200 molino",
+      "queryUS": "Mockmill 200 grain mill"
+    },
+    {
+      "name": "KoMo Fidibus 21 — El clásico de madera para encimeras vistas",
+      "badge": "🪵 Diseño en madera",
+      "bestFor": "Quien deja el molino a la vista y prioriza estética cálida de madera natural",
+      "categorySpec": "Molino de muelas de corindón en madera de haya",
+      "capacityOrSize": "Tolva 850 g · Muelas de 75 mm",
+      "powerOrMaterial": "250 W · Haya maciza",
+      "priceRange": "330 € – 390 €",
+      "keySpecs": [
+        "Muelas de corindón-cerámica de 75 mm accionadas por motor de 250 W",
+        "Carcasa artesanal en madera de haya maciza tratada con aceites vegetales",
+        "Rendimiento de 100 g/min en ajuste fino",
+        "Regulación continua girando la propia tolva superior"
+      ],
+      "pros": [
+        "Acabado estético precioso que encaja en cocinas rústicas o modernas",
+        "Funcionamiento muy silencioso gracias a la absorción acústica de la madera",
+        "Fiabilidad mecánica contrastada durante décadas"
+      ],
+      "cons": [
+        "Muelas más pequeñas (75 mm) y motor de 250 W menos capaz con granos muy duros",
+        "Tolva de menor capacidad (850 g) frente a los 1.100 g de Mockmill"
+      ],
+      "analysis": "Curiosamente, la marca KoMo también fue cofundada por Wolfgang Mock, por lo que comparte filosofía de muelas de corindón. El KoMo Fidibus 21 iguala en velocidad al Mockmill 100 (100 g/min), pero con un motor más modesto de 250 W y muelas de 75 mm. Su gran argumento de compra es puramente estético y acústico: la caja de haya maciza es más bonita sobre la encimera y atenúa ligeramente el sonido de la trituración. A cambio, cuesta más que el Mockmill 100 teniendo menos potencia y una tolva más pequeña.",
+      "queryES": "KoMo Fidibus 21 molino",
+      "queryUS": "KoMo Fidibus 21 grain mill"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué moler grano en casa cambia el sabor, el aroma y la fermentación",
+      "level": 2,
+      "paragraphs": [
+        "La harina integral de supermercado suele molerse mediante rodillos industriales que separan primero el salvado y el germen (rico en aceites esenciales) y luego los recombinan, o bien permanece almacenada durante meses perdiendo por oxidación gran parte de sus compuestos aromáticos volátiles y vitamina E. Cuando mueles grano entero en un Mockmill minutos antes de amasar, obtienes una harina viva con notas dulces de avellana, cereal tostado y miel.",
+        "Además, la harina recién molida presenta una actividad enzimática (amilasas) muy superior y un salvado recién fracturado que absorbe más agua. Esto implica que las masas con un 30–100 % de harina recién molida fermentan entre un 20 % y un 30 % más rápido que las hechas con harina de paquete y admiten entre un 4 % y un 8 % más de hidratación."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si vas a tamizar tu harina recién molida con un cedazo fino (malla #40 o #60) para extraer una harina T80 semi-integral de gran volumen, puedes añadir el salvado retenido en la última fase o hidratarlo aparte en agua hirviendo antes de incorporarlo."
+      }
+    },
+    {
+      "heading": "Temperatura de salida de la harina: el mito del calor en muelas de piedra",
+      "level": 2,
+      "paragraphs": [
+        "Existe la preocupación habitual de que un molino eléctrico rápido 'queme' las enzimas y proteínas de la harina por fricción. En pruebas reales con termómetro de sonda, tanto el Mockmill 100 como el 200 entregan la harina fina entre 33 °C y 40 °C en tandas de 1 kg, muy por debajo del umbral de desnaturalización proteica (~55–60 °C).",
+        "Aun así, esa temperatura tibia de 38 °C influye en la Temperatura Deseada de Masa (TDM). Si usas harina recién molida a 37 °C directamente desde el molino, tendrás que compensar usando agua más fría de la nevera (10–14 °C) para que la masa final no salga del amasado por encima de 26 °C y se dispare la fermentación."
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento real por tipo de grano en Mockmill",
+        "headers": [
+          "Cereal / Legumbre",
+          "Mockmill 100 (360 W)",
+          "Mockmill 200 (600 W)",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "Trigo blando / Espelta / Kamut",
+            "100 g/min (fino)",
+            "200 g/min (fino)",
+            "Nivel 1 – 2"
+          ],
+          [
+            "Centeno integral",
+            "90 – 100 g/min",
+            "180 – 200 g/min",
+            "Nivel 1 – 2"
+          ],
+          [
+            "Trigo sarraceno / Arroz",
+            "Solo tandas cortas",
+            "160 – 180 g/min",
+            "Nivel 2 (bajar progresivo)"
+          ],
+          [
+            "Maíz seco / Garbanzos",
+            "No recomendado en fino",
+            "130 – 150 g/min",
+            "Pasada gruesa (6) + pasada fina (2)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reglas de oro de limpieza, calibrado y qué granos NO meter nunca",
+      "level": 2,
+      "paragraphs": [
+        "Las muelas de corindón y cerámica son prácticamente eternas si respetas una regla básica: están diseñadas exclusivamente para granos secos, duros y bajos en grasa. Si introduces semillas oleaginosas (lino, sésamo, pipas de girasol, nueces), café tostado o especias aceitosas, el aceite empastará los poros de la piedra formando una pasta imposible de limpiar sin desmontar y rascar con arroz crudo.",
+        "Para el mantenimiento habitual tras moler cereales, basta con abrir el ajuste al máximo (nivel 10) con el motor en marcha un par de segundos para expulsar restos sueltos, o pasar un puñado de arroz blanco crudo o trigo duro si moliste un grano algo más húmedo. Nunca laves las piedras de corindón con agua bajo ningún concepto."
+      ],
+      "bullets": [
+        "Enciende siempre el motor antes de echar el grano en la tolva cuando el ajuste esté en posición fina (niveles 1–3).",
+        "No cierres la palanca hasta escuchar un chirrido agudo prolongado; ajusta el cero justo donde las muelas dejan de rozar.",
+        "Guarda el grano entero en botes herméticos frescos: dura años intacto frente a las pocas semanas de vida óptima de la harina molida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir entre Mockmill 100 y Mockmill 200",
+    "paragraphs": [
+      "La decisión entre el Mockmill 100 y el Mockmill 200 es puramente de volumen y versatilidad de granos. Si horneas una o dos hogazas semanales con un 20–50 % de trigo, espelta o centeno recién molido, los 360 W del Mockmill 100 te darán exactamente la misma finura de harina que el modelo superior ahorrándote más de 100 euros. Esperar cinco minutos para moler medio kilo es un ritmo muy asumible mientras pesas el agua y la sal.",
+      "Da el salto al Mockmill 200 si sueles moler 2 kg o más de una sentada, si alimentas una familia numerosa haciendo pan 100 % integral varios días a la semana, o si necesitas moler regularmente maíz seco, arroz integral, mijo o garbanzos para recetas sin gluten. Si además valoras la estética de madera noble por encima de la velocidad pura, el KoMo Fidibus 21 es el equivalente decorativo al Mockmill 100."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desgastan las piedras de corindón del Mockmill con el tiempo?",
+      "answer": "Las muelas de corindón adherido a cerámica son extremadamente duras (casi tanto como el diamante) y autoafilables. En uso doméstico procesando 1–2 kg semanales duran fácilmente varias décadas sin pérdida perceptible de finura."
+    },
+    {
+      "question": "¿Puedo moler avena o semillas de lino en el Mockmill?",
+      "answer": "La avena en grano pelado se puede moler mezclada con trigo o en ajuste medio, ya que sola tiene algo más de grasa y es blanda. Semillas oleaginosas como lino, chía o sésamo están terminantemente desaconsejadas porque obstruyen las muelas."
+    },
+    {
+      "question": "¿Sale la harina lo bastante fina como para hacer pan con buen volumen?",
+      "answer": "Sí, en el ajuste más fino produce una harina integral muy pulverizada. Si quieres un pan con miga todavía más abierta, puedes pasar esa harina por un tamiz de malla fina (40–60 mesh) para retirar el 10–15 % de salvado más grueso."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

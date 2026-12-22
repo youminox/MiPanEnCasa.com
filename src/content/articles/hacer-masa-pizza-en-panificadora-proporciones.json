@@ -1,0 +1,203 @@
+{
+  "id": 216,
+  "slug": "hacer-masa-pizza-en-panificadora-proporciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "Masa de Pizza Artesanal en Panificadora: Fórmula y Maduración en Frío",
+  "metaDescription": "Usa el ciclo de masa de tu panificadora para amasar pizza con harina Caputo y remata con 24–48 horas en nevera para un borde ligero y crujiente.",
+  "primaryKeyword": "masa de pizza en panificadora",
+  "secondaryKeywords": [
+    "programa masa pizza maquina pan",
+    "fermentacion en frio masa panificadora"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: masa de pizza en panificadora",
+  "amazonBrandsModels": [
+    "Caputo Cuoco Saccorosso",
+    "Baking Steel Original 6 mm"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Masa de pizza en panificadora",
+    "hydrationOrCapacity": "62%–65% hidratación equilibrada",
+    "flourOrPower": "Harina Tipo 00 fuerza W300–W320",
+    "skillLevel": "Básico / Intermedio",
+    "bakingTime": "20 min amasado + 24–48 h en frío"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer masa de pizza artesanal en panificadora sin que quede apelmazada, utiliza harina italiana Tipo 00 de fuerza media-alta (W300–W320), hidrata al 63%–65% con solo un 0,3% de levadura seca y selecciona únicamente el ciclo de amasado (sin dejar que fermente caliente dentro de la máquina). Divide en bolas y madura 24–48 horas en nevera a 4 °C.",
+  "products": [
+    {
+      "name": "Caputo Cuoco Saccorosso (Tipo 00) — Harina especial para fermentaciones largas de pizza",
+      "badge": "🏆 Harina ideal para maduración en nevera",
+      "bestFor": "Masas de pizza amasadas en máquina que reposarán 24–72 horas en frío",
+      "categorySpec": "Harina italiana Tipo 00 fuerza W300–W320",
+      "capacityOrSize": "Paquete 1 kg / 5 kg",
+      "powerOrMaterial": "13% proteína · W300–W320",
+      "priceRange": "3 € – 4,50 € / kg",
+      "keySpecs": [
+        "Extensibilidad excelente para estirar discos finos a mano sin que se encojan",
+        "Fuerza W300–W320 calibrada para aguantar 24–48 h en frigorífico",
+        "Molienda extrafina Tipo 00 que da bordes ligeros y crujientes",
+        "Absorbe bien el 63%–66% de agua en cubeta de panificadora"
+      ],
+      "pros": [
+        "Evita el efecto goma o masa elástica imposible de estirar",
+        "Se dora con manchas tostadas (leoparding) incluso en horno doméstico",
+        "Muy económica y fácil de comprar en packs en Amazon"
+      ],
+      "cons": [
+        "No admite fermentaciones rápidas de 1 hora (para eso es mejor la Pizzeria azul)"
+      ],
+      "analysis": "La mayoría de recetas rápidas de panificadora usan harina normal de supermercado y mucha levadura, lo que da bases gruesas tipo bizcocho que se encogen al estirarlas. La Caputo Cuoco Saccorosso está formulada precisamente para resistir las proteasas durante 24–48 horas de nevera, desarrollando un borde aireado (cornicione) y una digestibilidad ligera nada más salir del horno.",
+      "queryES": "Caputo Cuoco Saccorosso harina pizza",
+      "queryUS": "Caputo Tipo 00 Chef Flour"
+    },
+    {
+      "name": "Baking Steel Original 6 mm — Plancha de acero para hornear la pizza en casa",
+      "badge": "🔥 Multiplica el empuje de horno en 5 minutos",
+      "bestFor": "Conseguir base crujiente y bordes inflados en un horno doméstico de 250–275 °C",
+      "categorySpec": "Plancha térmica de acero al carbono de 6 mm",
+      "capacityOrSize": "40 x 35 x 0,6 cm (~7 kg)",
+      "powerOrMaterial": "Acero al carbono precurado",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Conductividad térmica 18 veces superior a una piedra cerámica",
+        "Transfiere calor brutal a la base en 4–5 minutos de cocción",
+        "Irrompible de por vida frente a piedras que se parten",
+        "Apta también para pan de cristal, focaccia y chapatas"
+      ],
+      "pros": [
+        "Hornea pizzas artesanales en 5–6 minutos bajo el gratinador del horno",
+        "Deja la base crujiente con alvéolos grandes en el borde",
+        "No se agrieta por cambios de temperatura ni humedad"
+      ],
+      "cons": [
+        "Pesa unos 7 kg y requiere 45 minutos de precalentamiento previo"
+      ],
+      "analysis": "Amasar una gran masa en la panificadora y luego hornearla sobre una bandeja fina negra de chapa desperdicia el 70% del potencial de la fermentación fría. Colocar una Baking Steel de 6 mm en la bandeja superior a unos 12 cm del grill y precalentarla 45 minutos a tope simula el suelo de un horno de pizzería, cociendo la pizza en 5 minutos sin secar el queso ni la salsa.",
+      "queryES": "Baking Steel 6mm plancha horno",
+      "queryUS": "Baking Steel Original 1/4 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El fallo clásico del programa automático 'Pizza' de las panificadoras",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las panificadoras traen un botón llamado 'Pizza' o 'Masa' que dura entre 45 y 90 minutos. El problema es que, tras los primeros 15–20 minutos de amasado, muchas máquinas encienden suavemente la resistencia inferior para calentar la cubeta a 32–35 °C y acelerar un levado exprés.",
+        "Para hacer pizza de verdad, ese calor artificial es contraproducente: dispara la levadura demasiado rápido sin dar tiempo a que se formen aromas ni a que se relaje el gluten. La solución es sencilla: usa la panificadora solo como amasadora automática durante los primeros 15–20 minutos, saca la masa en cuanto termine el amasado y pasa la fermentación a la nevera."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu panificadora tiene programa de 'Solo Amasado' (como las Panasonic o Moulinex modernas), úsalo directamente. Si no, pon el programa Pizza o Masa y apaga la máquina manualmente en cuanto termine la fase de amasado (a los 15–20 minutos)."
+      }
+    },
+    {
+      "heading": "Proporciones exactas para 4 pizzas medianas de 260 g",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula está calibrada para aprovechar el par de amasado de cualquier panificadora estándar de 1 kg sin sobrecargar el motor, logrando 4 bolas generosas de unos 260 g cada una:"
+      ],
+      "table": {
+        "caption": "Fórmula de masa de pizza en panificadora para maduración en frío (4 pizzas)",
+        "headers": [
+          "Ingrediente",
+          "Peso exacto",
+          "% Panadero",
+          "Orden de carga en cubeta"
+        ],
+        "rows": [
+          [
+            "Agua fría del grifo (14–16 °C)",
+            "390 g",
+            "63% (sube a 65% con práctica)",
+            "1.º en el fondo de la cubeta"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "12 g",
+            "2%",
+            "2.º junto al agua (ayuda al dorado en horno casero)"
+          ],
+          [
+            "Sal fina",
+            "15 g",
+            "2,4%",
+            "3.º disuelta en el agua"
+          ],
+          [
+            "Harina Caputo Cuoco Saccorosso (Tipo 00)",
+            "620 g",
+            "100%",
+            "4.º cubriendo el líquido"
+          ],
+          [
+            "Levadura seca instantánea",
+            "1,8 g (½ cucharadita rasa)",
+            "0,3%",
+            "5.º encima de la harina"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso: del amasado en máquina a la nevera en 25 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El agua fría es clave porque el roce de la pala de la panificadora contra una masa al 63% calienta el bloque unos 4–5 °C. Empezar con agua fresca mantiene la masa final por debajo de 23 °C para que no arranque a fermentar desbocados.",
+        "Sigue esta rutina rápida y limpia:"
+      ],
+      "bullets": [
+        "Carga los ingredientes en el orden de la tabla y ejecuta 15–20 minutos de amasado hasta que la bola quede lisa y despegada de las paredes.",
+        "Saca la masa de la cubeta, déjala reposar 20 minutos tapada sobre la encimera para que se relaje el gluten y divídela en 4 porciones de ~260 g.",
+        "Bolea cada porción con tensión suave, colócalas en tápers individuales ligeramente aceitados (o una caja de fermentación amplia) y mételas en la nevera a 4 °C entre 24 y 48 horas."
+      ]
+    },
+    {
+      "heading": "Atemperado y estirado sin rodillo antes de hornear",
+      "level": 2,
+      "paragraphs": [
+        "Nunca intentes estirar una bola de masa recién sacada de la nevera a 4 °C: el gluten frío estará rígido y el disco se encogerá como un elástico en cuanto lo sueltes. Saca los tápers de la nevera entre 2 y 3 horas antes de cenar (o 90 minutos en pleno verano) para que la masa alcance los 20–21 °C.",
+        "Espolvorea sémola fina o harina sobre la encimera, presiona con las yemas de los dedos desde el centro hacia afuera dejando un anillo de 1,5 cm sin aplastar en el borde y pasa nunca el rodillo: el rodillo aplasta el gas que tardaste 48 horas en crear."
+      ]
+    },
+    {
+      "heading": "Horneado óptimo en horno doméstico con o sin piedra",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno al máximo real (250 °C–275 °C) durante al menos 40 minutos con tu plancha Baking Steel, piedra refractaria o una bandeja metálica gruesa puesta boca abajo en el nivel superior.",
+        "Hornea cada pizza de 5 a 7 minutos (si usas piedra/acero, puedes encender el grill superior los últimos 2 minutos) hasta que el borde presente burbujas doradas y la base esté firme y crujiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la masa el mismo día si no tengo 24 horas?",
+      "answer": "Sí, sube la levadura seca a 4 g (0,65%), deja fermentar la masa 1,5 horas en bloque a temperatura ambiente tras sacarla de la panificadora, forma las 4 bolas y déjalas levar otras 2 horas tapadas antes de estirar."
+    },
+    {
+      "question": "¿Por qué lleva un 2% de aceite si la pizza napolitana no lleva?",
+      "answer": "La pizza napolitana se cuece a 450 °C en 70 segundos y no necesita grasa. En un horno doméstico de 250 °C la cocción dura 6–7 minutos; ese 2% de aceite de oliva mantiene la miga tierna y evita que el borde quede duro como galleta."
+    },
+    {
+      "question": "¿Se puede congelar la masa de pizza hecha en panificadora?",
+      "answer": "Sí, congela las bolas justo después de bolearlas (en bolsas individuales aceitadas). Cuando las quieras usar, pásalas a la nevera la noche anterior y atempéralas 2 horas antes de estirar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

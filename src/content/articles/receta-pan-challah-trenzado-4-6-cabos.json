@@ -1,0 +1,216 @@
+{
+  "id": 192,
+  "slug": "receta-pan-challah-trenzado-4-6-cabos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Pan Challah Trenzado de 4 y 6 Cabos: Fórmula y Guía de Trenzado",
+  "metaDescription": "Paso a paso para amasar, hidratar y trenzar un pan Challah tierno y brillante sin mantequilla ni leche, logrando hebras definidas y corteza caoba.",
+  "primaryKeyword": "receta pan challah trenzado",
+  "secondaryKeywords": [
+    "como trenzar pan 4 y 6 cabos",
+    "pan jala esponjoso sin lacteos"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan challah trenzado",
+  "amazonBrandsModels": [
+    "Kenwood kMix KMX750",
+    "ThermoPro TP19H"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan Challah trenzado",
+    "hydrationOrCapacity": "55%–58% hidratación (huevo + aceite)",
+    "flourOrPower": "Harina de fuerza W260–W300",
+    "skillLevel": "Intermedio",
+    "bakingTime": "32–36 min a 180 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan Challah logra su miga algodonosa y en hebras sin lácteos combinando harina de fuerza, huevo entero, yemas adicionales, miel o azúcar y aceite vegetal suave a una hidratación firme del 55%–58%. Esa firmeza permite estirar cabos largos que mantienen el dibujo del trenzado de 4 o 6 cabos sin fundirse en el horno.",
+  "products": [
+    {
+      "name": "Kenwood kMix KMX750 — Potencia y gancho sólido para masas enriquecidas",
+      "badge": "⚙️ Mejor Amasado Enriquecido",
+      "bestFor": "Desarrollar gluten en masas firmes de Challah y brioche con huevo y azúcar",
+      "categorySpec": "Amasadora planetaria metálica de 1000 W",
+      "capacityOrSize": "Bol de 5 litros en acero inoxidable con asa",
+      "powerOrMaterial": "1000 W / Cuerpo metálico fundido",
+      "priceRange": "280 € – 360 € / $310 – $390",
+      "keySpecs": [
+        "Motor de 1000 W con control electrónico de velocidad",
+        "Chasis metálico pesado (9,1 kg) sin cabeceo",
+        "Gancho amasador robusto en acero inoxidable",
+        "Arreglo planetario que recoge bien masas firmes al 56%"
+      ],
+      "pros": [
+        "Soporta masas ricas en huevo y azúcar sin calentarse rápido",
+        "Estabilidad sobresaliente en velocidades 1 y 2",
+        "Fácil limpieza de accesorios en lavavajillas"
+      ],
+      "cons": [
+        "Peso elevado si se guarda en un armario cada semana",
+        "Tapa antisalpicaduras algo aparatosa"
+      ],
+      "analysis": "Una masa de Challah tiene mucha menos agua libre que un pan rústico: el azúcar y los huevos compiten por la hidratación y vuelven la masa firme y elástica tras los primeros minutos. La Kenwood kMix KMX750 destaca precisamente en este terreno gracias a su chasis metálico de más de nueve kilos y su gancho de acero, que trabajan 900 gramos de masa enriquecida a velocidad baja durante 10–12 minutos hasta superar la prueba de la membrana sin vibraciones.",
+      "queryES": "Kenwood kMix KMX750 amasadora",
+      "queryUS": "Kenwood kMix stand mixer"
+    },
+    {
+      "name": "ThermoPro TP19H — Sonda instantánea para no resecar la miga dulce",
+      "badge": "🌡️ Punto Exacto de Miga",
+      "bestFor": "Comprobar los 90 °C–92 °C internos antes de que el azúcar queme la corteza",
+      "categorySpec": "Termómetro digital de sonda plegable",
+      "capacityOrSize": "Lectura en 2–3 segundos / Pantalla retroiluminada",
+      "powerOrMaterial": "Sonda de acero inoxidable impermeable IP65",
+      "priceRange": "18 € – 26 € / $18 – $25",
+      "keySpecs": [
+        "Respuesta ultrarrápida de 2–3 segundos",
+        "Precisión de ±0,5 °C en rango de panadería",
+        "Imán trasero y pantalla giratoria 180°",
+        "Punta fina que no deja agujero visible en la trenza"
+      ],
+      "pros": [
+        "Evita sacar el Challah crudo por dentro al dorarse pronto",
+        "Impide pasarse de cocción y secar la miga",
+        "Útil también para medir la temperatura del agua de amasado"
+      ],
+      "cons": [
+        "Requiere pila AAA incluida",
+        "No debe dejarse dentro del horno cerrado"
+      ],
+      "analysis": "Los panes con huevo y miel doran muy rápido por fuera, engañando a la vista cuando el centro de la trenza aún está crudo a 78 °C. Pinchar la base de la pieza con la punta fina del ThermoPro TP19H te confirma en dos segundos si el corazón ya alcanzó los 90 °C–92 °C ideales para una miga tierna y cocida.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula equilibrada de Pan Challah (para 2 trenzas medianas o 1 grande)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del brioche francés, el Challah tradicional es parve (sin lácteos), sustituyendo la mantequilla y la leche por aceite vegetal neutro y agua, mientras que los huevos enteros y las yemas aportan lecitina, color dorado y una estructura de miga suave que se deshilacha en hebras."
+      ],
+      "table": {
+        "caption": "Ingredientes y porcentajes panaderos para Pan Challah tradicional",
+        "headers": [
+          "Ingrediente",
+          "Cantidad",
+          "% Panadero",
+          "Función en la masa"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza (12%–13% proteína)",
+            "500 g",
+            "100%",
+            "Sostiene el trenzado sin deformarse"
+          ],
+          [
+            "Agua templada (26 °C)",
+            "155 g",
+            "31%",
+            "Hidratación base junto al huevo"
+          ],
+          [
+            "Huevos enteros + 1 yema (~125 g)",
+            "2 huevos + 1 yema",
+            "25%",
+            "Aporta ternura, color y emulsión"
+          ],
+          [
+            "Aceite vegetal suave (girasol u oliva suave)",
+            "55 g",
+            "11%",
+            "Mantiene la miga tierna 3–4 días"
+          ],
+          [
+            "Miel o azúcar blanco",
+            "55 g",
+            "11%",
+            "Dulzor equilibrado y tono caoba"
+          ],
+          [
+            "Sal fina",
+            "9 g",
+            "1,8%",
+            "Realza el sabor y regula levadura"
+          ],
+          [
+            "Levadura seca instantánea",
+            "5 g",
+            "1,0%",
+            "Levado controlado sin excesos"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Amasado y fermentación sin exceso de calor",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla la harina, la levadura, el azúcar o miel, el agua y los huevos en el bol hasta que no quede harina suelta. Deja reposar 15 minutos tapado para que la harina se hidrate; este breve descanso facilita muchísimo el desarrollo del gluten en masas firmes.",
+        "Añade la sal y amasa 4 minutos. Incorpora el aceite poco a poco mientras amasas otros 6–8 minutos hasta lograr una bola lisa, sedosa y nada pegajosa. Fermenta en bloque tapado unos 60–75 minutos a 24 °C–26 °C hasta que doble su volumen, sin dejar que sobrefermente para que los cabos no pierdan definición."
+      ],
+      "callout": {
+        "label": "Truco de Trenzado",
+        "text": "Si al estirar un cabo notas que se encoge como una goma elástica, déjalo reposar tapado 8 minutos sobre la mesa antes de estirarlo hasta la longitud final de 35–40 cm."
+      }
+    },
+    {
+      "heading": "Cómo trenzar de 4 cabos y de 6 cabos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Divide la masa en 4 o 6 porciones pesadas con báscula (unos 150 g cada una para una trenza grande, o 75 g si haces dos medianas). Bolea cada pieza, déjala reposar 10 minutos y ruédala sobre la mesa sin harina (o con apenas una pizca) hasta obtener cordones de 35–40 cm algo más gruesos en el centro y finos en las puntas."
+      ],
+      "bullets": [
+        "Trenza de 4 cabos (numera 1-2-3-4 de izquierda a derecha): une las puntas arriba. Pasa el cabo 4 (extremo derecho) por encima del 2 y por debajo del 3? Más fácil en patrón fijo: pasa el 4 sobre el 2, luego el 1 sobre el 3, y cruza los dos centrales (el nuevo 2 sobre el 3). Repite esa secuencia hasta el final.",
+        "Trenza de 6 cabos (numera 1-2-3-4-5-6 de izquierda a derecha): une las puntas arriba. Empieza pasando el cabo 6 (extremo derecho) por encima de todos hasta quedar en la posición 1 (extremo izquierdo).",
+        "Después sigue siempre este ritmo alterno: lleva el cabo 2 (segundo desde la izquierda) al centro y pásalo hacia la derecha; luego lleva el 1 (extremo izquierdo) hasta el centro.",
+        "A continuación, lleva el extremo derecho (posición 6) hacia el centro y el siguiente derecho hacia el centro. Repite izquierda-derecha hasta cerrar la trenza y mete las puntas ligeramente debajo."
+      ]
+    },
+    {
+      "heading": "Segundo levado, doble barniz de huevo y horneado a 180 °C",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la trenza sobre papel de horno y píntala con huevo batido mezclado con una cucharada de agua y una pizca de sal. Deja levar tapada sin apretar unos 45–55 minutos hasta que aumente un 70%–80% de volumen y al presionarla suavemente la huella vuelva despacio.",
+        "Justo antes de hornear, aplica una segunda capa fina de huevo batido (eso crea el brillo de espejo característico) y espolvorea sésamo o semillas de amapola. Hornea a 180 °C con calor arriba y abajo durante 32–36 minutos. Si ves que se oscurece demasiado a los 22 minutos, cubre suavemente con papel de aluminio sin apretar hasta que alcance 90 °C–92 °C en el centro."
+      ]
+    },
+    {
+      "heading": "Por qué a veces se abren grietas blancas entre los cabos",
+      "level": 2,
+      "paragraphs": [
+        "Esas franjas pálidas en las uniones de la trenza aparecen cuando la masa entra al horno ligeramente subfermentada (se expande demasiado rápido rompiendo las costuras barnizadas) o cuando apretaste demasiado los cabos al trenzar. Dejar la trenza holgada y respetar la segunda fermentación completa antes del segundo barniz elimina este defecto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el pan Challah con harina panadera normal en vez de harina de fuerza?",
+      "answer": "Sí, si tiene al menos 11% de proteína funcionará bien bajando unos 10–15 g el agua inicial para que los cabos mantengan firmeza al trenzar."
+    },
+    {
+      "question": "¿Se puede preparar la masa por la noche y trenzar por la mañana?",
+      "answer": "Sí. Tras el amasado, deja fermentar la masa 20 minutos a temperatura ambiente y métela en la nevera bien tapada toda la noche. Al día siguiente divide, forma los cabos tras 15 minutos de atemperado y sigue el proceso normal."
+    },
+    {
+      "question": "¿Por qué se usa aceite en lugar de mantequilla en el Challah?",
+      "answer": "Por tradición dietética judía (kosher parve), para poder servirlo en comidas tanto con carne como con lácteos. Además, el aceite mantiene la miga sorprendentemente tierna incluso en frío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

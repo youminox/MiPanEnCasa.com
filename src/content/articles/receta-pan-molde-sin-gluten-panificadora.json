@@ -1,0 +1,213 @@
+{
+  "id": 136,
+  "slug": "receta-pan-molde-sin-gluten-panificadora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "Pan de Molde Sin Gluten en Panificadora: Proporciones que No Fallan",
+  "metaDescription": "Fórmula exacta con psyllium y mezcla panificable para lograr pan sin gluten alto, tierno y sin desmoronarse usando el programa específico de tu panificadora.",
+  "primaryKeyword": "receta pan sin gluten en panificadora",
+  "secondaryKeywords": [
+    "proporciones pan celiacos maquina pan",
+    "pan sin gluten esponjoso panificadora"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan sin gluten en panificadora",
+  "amazonBrandsModels": [
+    "Imetec Zero-Glu Pro",
+    "Caputo Fioreglut Sin Gluten"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan Sin Gluten",
+    "hydrationOrCapacity": "85% – 95% hidratación",
+    "flourOrPower": "Psyllium + mix panificable",
+    "skillLevel": "Principiante / Intermedio",
+    "bakingTime": "2h 15min (1 solo levado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan sin gluten en panificadora requiere mucha más hidratación que el trigo (85%–95%) y un aglutinante como cáscara de psyllium (12–15 g por cada 450 g de mezcla) para retener el gas sin desmoronarse. Utiliza siempre el programa específico Sin Gluten, que realiza un único amasado rápido y un solo levado para evitar que la masa colapse.",
+  "products": [
+    {
+      "name": "Imetec Zero-Glu Pro — Panificadora Especializada Sin Gluten",
+      "badge": "🏆 Referencia para celíacos",
+      "bestFor": "Hogares con celiaquía que buscan moldes específicos de chapata, panecillos y molde",
+      "categorySpec": "Panificadora con doble pala y accesorios",
+      "capacityOrSize": "Hasta 1 kg (incluye moldes de chapata y bollos)",
+      "powerOrMaterial": "920 W / 20 programas dedicados",
+      "priceRange": "155€ – 195€",
+      "keySpecs": [
+        "7 programas calibrados exclusivamente para harinas sin gluten",
+        "Incluye molde principal + accesorios para hacer chapatas y panecillos",
+        "Doble pala amasadora que evita bolsas secas en masas espesas sin gluten"
+      ],
+      "pros": [
+        "Control térmico y tiempos de un solo levado pensados desde cero para harinas sin gluten",
+        "Evita contaminación cruzada si se dedica solo a uso sin gluten",
+        "Muy buenos resultados tanto en pan de molde como en chapatas"
+      ],
+      "cons": [
+        "Más ancha que una panificadora vertical estándar",
+        "El recetario incluido tiene algunas fórmulas mejorables ajustando agua"
+      ],
+      "analysis": "Aunque casi cualquier panificadora moderna incluye un programa Sin Gluten, la Imetec Zero-Glu Pro destaca porque sus ciclos están diseñados para la textura de papilla espesa de estas masas. Su doble pala barre las esquinas de la cubeta rectangular sin dejar harina pegada en los bordes, algo muy común cuando amasas mezclas de arroz, maíz y psyllium.",
+      "queryES": "Imetec Zero-Glu Pro panificadora",
+      "queryUS": "Imetec Zero-Glu bread maker"
+    },
+    {
+      "name": "Caputo Fioreglut Sin Gluten (1 kg) — Harina Panificable Profesional",
+      "badge": "🌾 Mejor textura tipo trigo",
+      "bestFor": "Conseguir miga elástica, alveolos tiernos y sabor neutro sin regusto a legumbre",
+      "categorySpec": "Preparado panificable sin gluten",
+      "capacityOrSize": "Paquete 1 kg",
+      "powerOrMaterial": "Almidón de trigo deglutinado, arroz, patata y fibra",
+      "priceRange": "6€ – 9€",
+      "keySpecs": [
+        "Certificada sin gluten (<20 ppm) con almidón de trigo deglutinado",
+        "Elástica y muy fácil de hidratar en panificadora",
+        "Apta para pan de molde, focaccia y masa de pizza"
+      ],
+      "pros": [
+        "Sabor y elasticidad sorprendentemente cercanos al pan tradicional",
+        "No se desmigaja al rebanar al día siguiente"
+      ],
+      "cons": [
+        "Contiene almidón de trigo deglutinado (no apta para alérgicos al trigo, sí para celíacos)",
+        "Precio por kilo superior al de harinas simples"
+      ],
+      "analysis": "Si estás cansado de panes sin gluten con textura de ladrillo o sabor fuerte a garbanzo o maíz, la Caputo Fioreglut cambia por completo la experiencia en panificadora. Ya incorpora espesantes equilibrados y da una miga blanca y elástica que aguanta tostadas y sándwiches sin romperse.",
+      "queryES": "Caputo Fioreglut sin gluten 1kg",
+      "queryUS": "Caputo Fioreglut gluten free flour"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las masas sin gluten funcionan al revés que el trigo",
+      "level": 2,
+      "paragraphs": [
+        "En el pan tradicional, el amasado prolongado desarrolla una red elástica de gluten capaz de atrapar el gas en múltiples fermentaciones. En las harinas sin gluten (arroz, maíz, trigo sarraceno, mandioca o patata), esa red no existe. Por eso, si metes una masa sin gluten en el Programa 1 (Básico) de tu panificadora, el segundo amasado y desgasificado destruirá todas las burbujas que habían subido y el pan saldrá como un bloque compacto.",
+        "Además, la consistencia visual es completamente distinta: mientras en el pan de trigo buscas una bola firme que no se pegue, en el pan sin gluten debes obtener una masa espesa y cremosa, parecida a la masa de un bizcocho denso o un puré espeso. Si queda como una bola seca de plastilina, el pan se agrietará y quedará duro."
+      ]
+    },
+    {
+      "heading": "Fórmula exacta en gramos para pan de molde sin gluten (750 g)",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula está calibrada para funcionar tanto con preparados comerciales (como Caputo Fioreglut, Schär Mix B o Hacendado) como con mezcla casera de harinas puras añadiendo psyllium."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para cubeta estándar (molde ~750 g)",
+        "headers": [
+          "Ingrediente",
+          "Opción A: Con Mix Panificable",
+          "Opción B: Mezcla Casera Pura",
+          "Función en la masa"
+        ],
+        "rows": [
+          [
+            "Agua templada (35 °C)",
+            "410 g",
+            "430 g",
+            "Hidratación alta (90%–95%) para gelificar"
+          ],
+          [
+            "Harina panificable / Mix",
+            "450 g Mix sin gluten",
+            "250 g arroz + 120 g almidón maíz + 80 g sarraceno",
+            "Base estructural y sabor"
+          ],
+          [
+            "Cáscara de Psyllium en polvo",
+            "8 g (opcional si el mix ya lleva)",
+            "15 g (imprescindible)",
+            "Crea red gelatinosa elástica"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "25 g",
+            "25 g",
+            "Mantiene miga tierna 3 días"
+          ],
+          [
+            "Sal fina",
+            "8 g",
+            "8 g",
+            "Sabor y control de levadura"
+          ],
+          [
+            "Azúcar o miel",
+            "10 g",
+            "12 g",
+            "Coloración de corteza y alimento"
+          ],
+          [
+            "Levadura seca panadero (sin gluten)",
+            "6 g",
+            "6 g",
+            "Empuje rápido en un solo levado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El truco de la espátula a los 3 minutos de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Como la masa sin gluten no forma una bola cohesiva que barra las paredes de la cubeta, es muy frecuente que quede harina seca pegada en las cuatro esquinas inferiores. A los 3 minutos de haber iniciado el programa Sin Gluten, abre la tapa con la máquina en marcha y pasa una espátula de silicona por los bordes para empujar toda la harina hacia el centro de la pala.",
+        "En ese mismo momento comprueba la textura: el psyllium tarda un par de minutos en absorber el agua y espesar. Si ves la masa demasiado líquida tras cuatro minutos de mezcla, añade una cucharada de harina; si la pala suena forzada y la masa se parte en trozos secos, añade una cucharada de agua tibia."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu hogar tiene una persona celíaca y compartes la cocina, dedica una cubeta y pala exclusivas para sin gluten (o una panificadora dedicada) y revisa que tu levadura seca certifique estar libre de trazas de trigo."
+      }
+    },
+    {
+      "heading": "Reglas de oro para que no se desmorone ni quede crudo por dentro",
+      "level": 2,
+      "paragraphs": [
+        "El pan sin gluten tiene mucha más agua libre en su interior que un pan de trigo, por lo que requiere disciplina tanto en el horneado como en el enfriado."
+      ],
+      "bullets": [
+        "Selecciona siempre el programa Sin Gluten (dura unas 2h 10min – 2h 30min) y el nivel de tostado Oscuro (Dark) para que la corteza fije bien.",
+        "No uses el temporizador diferido con psyllium: el psyllium absorbe el agua en minutos formando un gel sólido antes de que empiece el amasado.",
+        "Espera mínimo 2 horas sobre rejilla antes de cortar la primera rebanada. Cortar en caliente libera el vapor antes de que los almidones retrograden y deja la miga pegajosa.",
+        "Rebana todo el pan una vez frío y congela en bolsas herméticas: pasa directo del congelador a la tostadora quedando perfecto."
+      ]
+    },
+    {
+      "heading": "Cómo prevenir la contaminación cruzada en panificadoras compartidas",
+      "level": 2,
+      "paragraphs": [
+        "Si en casa conviven personas celíacas y no celíacas, hornear pan con harina de trigo en la misma máquina deja partículas volátiles de gluten alojadas en la resistencia, el ventilador interno o las juntas del eje de la cubeta. Para un celíaco estricto, lo más seguro es tener una panificadora exclusiva para pan sin gluten o hornear siempre el pan sin gluten en molde cerrado aparte dentro del horno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir el psyllium por goma xantana?",
+      "answer": "Sí, aunque el resultado es distinto. La goma xantana (unos 8–10 g para 450 g de harina) aporta cohesión, pero el psyllium da mucha más elasticidad tipo esponja y evita que el pan se desmigue al día siguiente."
+    },
+    {
+      "question": "¿Por qué mi pan sin gluten sube mucho y luego se hunde formando un cráter?",
+      "answer": "Porque ha sobrefermentado o tiene exceso de agua/levadura. Reduce el agua en 20 g o baja la levadura de 6 g a 4,5 g en tu siguiente intento."
+    },
+    {
+      "question": "¿Es obligatorio usar huevos o lácteos para que quede esponjoso?",
+      "answer": "No. La fórmula de nuestra tabla es 100% vegana y sin lácteos; el psyllium y el aceite de oliva cumplen perfectamente la función de dar estructura y jugosidad sin necesidad de huevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

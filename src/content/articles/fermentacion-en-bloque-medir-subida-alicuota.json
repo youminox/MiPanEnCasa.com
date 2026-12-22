@@ -1,0 +1,206 @@
+{
+  "id": 48,
+  "slug": "fermentacion-en-bloque-medir-subida-alicuota",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Fermentación en Bloque (Bulk Fermentation): Cómo Clavar el Punto Exacto",
+  "metaDescription": "Tabla de porcentaje de subida recomendado (30%, 50% o 75%) según la temperatura interna de la masa usando cubeta graduada o tarro alícuota.",
+  "primaryKeyword": "fermentacion en bloque masa madre",
+  "secondaryKeywords": [
+    "bulk fermentation porcentaje subida temperatura",
+    "metodo tarro alicuota pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: fermentacion en bloque masa madre",
+  "amazonBrandsModels": [
+    "Cambro CamSquare 6 Qt con Tapa",
+    "ThermoPro TP19H"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Fermentación en bloque",
+    "hydrationOrCapacity": "30% - 75% subida",
+    "flourOrPower": "Masa madre 20%",
+    "skillLevel": "Intermedio",
+    "bakingTime": "3 - 6 horas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1603,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fermentación en bloque termina cuando la masa alcanza entre un 30% y un 75% de subida de volumen, no cuando el reloj marca cuatro horas. Cuanto más caliente esté la masa (26-27 °C), antes debes cortar el bloque (30-40%), porque seguirá fermentando en la nevera durante horas antes de enfriarse.",
+  "products": [
+    {
+      "name": "Cambro CamSquare 6 Qt (5,7 L) con Tapa — Cubeta Recta Graduada",
+      "badge": "🏆 Estándar de Obrador",
+      "bestFor": "Medir la subida real de volumen sin errores de geometría",
+      "categorySpec": "Policarbonato transparente con escala métrica y en cuartos",
+      "capacityOrSize": "5,7 litros (ideal para 1 a 3 kg de masa)",
+      "powerOrMaterial": "Policarbonato resistente a manchas y ácidos lácticos",
+      "priceRange": "20 - 30 €",
+      "keySpecs": [
+        "Paredes rectas verticales para lectura exacta del volumen",
+        "Marcas graduadas en litros y cuartos impresas en rojo",
+        "Tapa hermética que evita la formación de costra superficial",
+        "Apta para lavavajillas y uso alimentario profesional"
+      ],
+      "pros": [
+        "Permite hacer pliegues (coil folds) directamente dentro",
+        "Lectura visual inmediata del 30%, 50% o 75% de crecimiento",
+        "Prácticamente indestructible frente a golpes térmicos"
+      ],
+      "cons": [
+        "Ocupa más espacio en alacena que un bol apilable",
+        "La tapa en algunos vendedores se vende aparte"
+      ],
+      "analysis": "Medir la subida de una masa dentro de un bol semiesférico engaña por pura geometría: al ensancharse hacia arriba, un mismo aumento de altura representa mucho más volumen en la parte superior que en la base. Una cubeta cuadrada de paredes rectas como la Cambro CamSquare elimina esa ilusión óptica. Si tu masa recién mezclada llega a la marca de 1,5 litros, sabrás con precisión matemática que un 50% de subida corresponde exactamente a 2,25 litros. Además, la transparencia del policarbonato deja ver la red de alveolos pegada a las paredes, otro indicador clave del avance fermentativo.",
+      "queryES": "Cambro CamSquare 6 Qt tapa",
+      "queryUS": "Cambro 6 Qt square container lid"
+    },
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital de Lectura Instantánea",
+      "badge": "🎯 Control Térmico Real",
+      "bestFor": "Medir la temperatura interna en el corazón de la masa",
+      "categorySpec": "Sonda fina impermeable IP65 con lectura en 2-3 segundos",
+      "capacityOrSize": "Rango de -50 °C a 300 °C (precisión ±0,5 °C)",
+      "powerOrMaterial": "Acero inoxidable grado alimenticio y cuerpo magnético",
+      "priceRange": "18 - 25 €",
+      "keySpecs": [
+        "Pantalla retroiluminada giratoria 180 grados para zurdos y diestros",
+        "Sonda ultrafina que no desgasifica la masa al pinchar",
+        "Función de bloqueo (Hold) y calibración manual",
+        "Imán trasero para tenerlo pegado a la campana o nevera"
+      ],
+      "pros": [
+        "Lectura casi instantánea sin esperar 15 segundos",
+        "Sirve tanto para masa cruda como para comprobar 96 °C internos al hornear",
+        "Impermeable: se lava bajo el grifo sin miedo"
+      ],
+      "cons": [
+        "Usa pila AAA en lugar de batería recargable USB-C",
+        "Algo voluminoso para guardar en cajones muy estrechos"
+      ],
+      "analysis": "Confiar en la temperatura ambiente de la cocina es el error más frecuente al fermentar con masa madre. Una masa amasada con agua templada puede estar a 27 °C mientras tu cocina marca 21 °C, lo que duplica la velocidad de las levaduras salvajes y bacterias lácticas respecto a lo previsto. Pinchar el centro de la masa con una sonda fina como la ThermoPro TP19H te da el dato real que gobierna la fermentación. Con esa cifra en mano, solo tienes que consultar la tabla de porcentaje de subida para saber cuándo pasar al preformado.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el reloj miente en la fermentación en bloque",
+      "level": 2,
+      "paragraphs": [
+        "La fermentación en bloque (bulk fermentation) comienza en el instante en que el fermento —masa madre o prefermento— entra en contacto con la harina y termina cuando vuelcas la masa sobre la mesa para dividir y preformar. Durante esa ventana ocurren dos fenómenos paralelos: las levaduras consumen azúcares simples para producir dióxido de carbono y las bacterias ácido-lácticas acidifican el medio, modificando la extensibilidad y tenacidad del gluten.",
+        "Seguir una receta que dice 'dejar fermentar 4 horas a temperatura ambiente' funciona únicamente si tu harina, tu agua, el vigor de tu masa madre y la temperatura de tu cocina coinciden por casualidad con los del autor. Una diferencia de apenas 3 °C en el corazón de la masa altera la actividad metabólica alrededor de un 35%. En verano, cuatro horas pueden dejarte una masa caída, ácida y pegajosa imposible de formar; en invierno, esas mismas cuatro horas producen un ladrillo denso con grandes cavernas bajo la corteza."
+      ],
+      "callout": {
+        "label": "Dato de Obrador",
+        "text": "Una masa a 26 °C tarda unas 4 a 5 horas en enfriarse hasta los 5 °C dentro de una nevera doméstica. Durante todo ese descenso térmico sigue fermentando y ganando volumen en el banneton."
+      }
+    },
+    {
+      "heading": "Tabla de porcentaje de subida según la temperatura de la masa",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro para no sobrefermentar en el retardo en frío consiste en ajustar el porcentaje de crecimiento en bloque de forma inversamente proporcional a la temperatura interna de la masa. Si la masa está caliente, entrará en la nevera con mucha inercia térmica y tardará horas en frenarse, así que debes cortar el bloque pronto.",
+        "La siguiente tabla aplica a fórmulas estándar de pan de masa madre con 20% de fermento (hidratación 100%), harinas panificables o de media fuerza (W 220-280) y un retardo posterior en nevera a 4 °C durante 12 a 16 horas."
+      ],
+      "table": {
+        "caption": "Porcentaje de subida objetivo en bloque según temperatura interna (20% masa madre)",
+        "headers": [
+          "Temperatura de la masa",
+          "Subida recomendada en bloque",
+          "Tiempo orientativo total",
+          "Motivo térmico en nevera"
+        ],
+        "rows": [
+          [
+            "27 °C - 28 °C",
+            "30% - 35%",
+            "3 h 30 min - 4 h",
+            "Inercia térmica alta; sigue subiendo mucho al enfriar"
+          ],
+          [
+            "25 °C - 26 °C",
+            "40% - 50%",
+            "4 h 30 min - 5 h 30 min",
+            "Equilibrio ideal entre volumen y retención de forma"
+          ],
+          [
+            "23 °C - 24 °C",
+            "55% - 65%",
+            "5 h 30 min - 7 h",
+            "Enfriado rápido en nevera; necesita más empuje previo"
+          ],
+          [
+            "20 °C - 22 °C",
+            "70% - 80%",
+            "7 h 30 min - 10 h",
+            "Actividad lenta; si cortas antes quedará subfermentada"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El método del tarro alícuota paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si amasas en un bol redondo de cerámica o acero inoxidable y no quieres comprar una cubeta cuadrada, el tarro alícuota es la herramienta más barata y precisa que puedes usar. Consiste en separar una pequeña muestra representativa de la masa principal en un recipiente cilíndrico pequeño y estrecho de vidrio o plástico transparente.",
+        "Al tener paredes rectas y una base estrecha, cualquier expansión de gas se traduce en un desplazamiento vertical muy fácil de medir con una goma elástica o un rotulador permanente. Eso sí, para que el tarro alícuota refleje la realidad de la masa grande, debes evitar dos trampas clásicas: que la muestra se enfríe o caliente distinto que el bloque grande, y que pierda humedad."
+      ],
+      "bullets": [
+        "Corta un trozo de unos 35 a 45 gramos justo después de incorporar la sal y terminar el primer amasado o primer pliegue.",
+        "Presiona la muestra suavemente en el fondo de un tarro recto pequeño (de especias o mermelada estrecho) para eliminar bolsas de aire falsas.",
+        "Coloca una goma elástica marcando la altura inicial (0%) y otra goma o marca a la altura objetivo (por ejemplo, 50% más arriba).",
+        "Guarda el tarro cerrado junto al bol grande, o mejor aún, mete el tarro directamente dentro de la cubeta tapada para que comparta exactamente la misma temperatura."
+      ]
+    },
+    {
+      "heading": "Señales sensoriales que confirman el fin del bloque",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la cubeta graduada y el tarro alícuota te den un número exacto, un panadero experimentado siempre cruza el dato visual con las señales táctiles y olfativas de la masa. La harina cambia entre cosechas y marcas, y una harina con mucha actividad enzimática puede degradar el gluten antes de llegar al 60%.",
+        "Observa la superficie: debe verse abombada (en forma de cúpula ligera junto a las paredes de la cubeta), nunca plana ni hundida. Al sacudir suavemente el recipiente, la masa debe temblar como un flan aireado. Al hundir un dedo enharinado un centímetro, la huella tiene que recuperarse despacio dejando una pequeña marca, sin rebotar al instante como una pelota de goma ni quedarse hundida sin retorno."
+      ],
+      "bullets": [
+        "Aroma láctico suave, a yogur fresco o manzana verde; si huele a acetona o vinagre punzante, ya está al límite.",
+        "Burbujas visibles bajo la superficie fina y uniforme en las paredes de la cubeta.",
+        "Despegue limpio de los bordes al inclinar el recipiente con una rasqueta flexible."
+      ]
+    },
+    {
+      "heading": "Errores habituales que arruinan la lectura",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es medir la altura antes de que la masa se relaje tras los pliegues iniciales. Si haces tres tandas de pliegues (stretch and folds) cada 30 minutos, la masa queda tensa en el centro y más alta de lo real; deja que se asiente tras el último pliegue o toma la referencia de volumen justo antes de empezar los pliegues cuando la masa está plana en la cubeta.",
+        "El segundo fallo ocurre en invierno al apoyar el tarro alícuota sobre una encimera de mármol o granito fría mientras el bol grande descansa sobre una tabla de madera o dentro del horno apagado con la luz encendida. Una diferencia de 4 °C entre la muestra pequeña y el bloque grande invalida por completo la lectura. Mantén siempre ambos recipientes en el mismo microclima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El porcentaje de subida empieza a contar desde cero o desde que termino los pliegues?",
+      "answer": "Cuenta desde el volumen inicial de la masa recién mezclada y asentada en plano dentro de la cubeta, antes de hacer los pliegues. Hacer pliegues redistribuye el gas y da tensión, pero no reduce el volumen real de masa."
+    },
+    {
+      "question": "¿Qué hago si voy a hornear el mismo día sin retardo en nevera?",
+      "answer": "Si vas a fermentar la segunda etapa (en el banneton) a temperatura ambiente durante 1,5 a 2 horas, puedes llevar la fermentación en bloque hasta el 65%-75% de subida independientemente de la temperatura, ya que no habrá enfriamiento lento posterior."
+    },
+    {
+      "question": "¿Sirve el método del tarro alícuota para masas muy hidratadas de más del 80%?",
+      "answer": "Sí, aunque en masas muy líquidas como chapata o pan cristal cuesta más apelmazar la muestra en el fondo sin manchar las paredes. Unta ligeramente el interior del tarro con una gota de aceite neutro para que la masa suba sin frenarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

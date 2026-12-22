@@ -1,0 +1,205 @@
+{
+  "id": 57,
+  "slug": "levadura-fresca-vs-seca-activa-vs-instantanea-conversion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Levadura Fresca vs Seca Activa vs Instantánea: Tabla de Conversión (3:1)",
+  "metaDescription": "Cómo convertir gramos entre levadura prensada fresca, seca activa y seca instantánea, temperaturas de hidratación y vida útil en nevera o congelador.",
+  "primaryKeyword": "equivalencia levadura fresca y seca tabla",
+  "secondaryKeywords": [
+    "regla 3 a 1 levadura panaderia",
+    "diferencia levadura seca activa e instantanea"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: equivalencia levadura fresca y seca tabla",
+  "amazonBrandsModels": [
+    "Lesaffre Saf-Instant Roja",
+    "Tanita KD-321"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Conversión de levaduras",
+    "hydrationOrCapacity": "Regla 3 : 1",
+    "flourOrPower": "Instantánea / Fresca",
+    "skillLevel": "Básico",
+    "bakingTime": "Conversión inmediata"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla práctica de conversión es 3:1 entre levadura fresca y seca instantánea: 15 g de levadura prensada fresca equivalen a 5 g de levadura seca instantánea (y a unos 6 g de levadura seca activa). La instantánea se mezcla directa con la harina; la seca activa debe rehidratarse antes en agua templada a 38 °C.",
+  "products": [
+    {
+      "name": "Lesaffre Saf-Instant Roja (500 g) — Levadura Seca Instantánea Profesional",
+      "badge": "🏆 Estándar de Obradores",
+      "bestFor": "Masas de pan rústico, baguettes, pizza y prefermentos poolish o biga",
+      "categorySpec": "Levadura seca instantánea al vacío para masas con hasta 5% de azúcar",
+      "capacityOrSize": "Paquete envasado al vacío de 500 g",
+      "powerOrMaterial": "Saccharomyces cerevisiae deshidratada en microgránulos finos",
+      "priceRange": "7 - 10 €",
+      "keySpecs": [
+        "No requiere disolución previa en agua caliente",
+        "Se conserva hasta 2 años cerrada y más de 1 año en congelador una vez abierta",
+        "Dosificación estable sin caducidad semanal como el cubo fresco",
+        "Versión Roja para pan común; versión Oro para masas muy dulces (>10% azúcar)"
+      ],
+      "pros": [
+        "Cuesta una fracción que comprar sobrecitos pequeños en el súper",
+        "Arranque fermentativo muy rápido y predecible",
+        "Nunca se estropea en la nevera si la pasas a un tarro en el congelador"
+      ],
+      "cons": [
+        "El paquete de 500 g es grande para quien hornea una vez al mes",
+        "Requiere báscula precisa si dosificas 1 o 2 gramos para fermentaciones lentas"
+      ],
+      "analysis": "Cambiar de los cubitos frescos de supermercado a un paquete de Saf-Instant Roja elimina el clásico problema de encontrar la levadura mohosa o muerta en la nevera el sábado por la mañana. Sus microgránulos se disuelven al contacto con la humedad de la harina, y si guardas el sobrante en un bote hermético dentro del congelador, mantiene prácticamente el 100% de su vigor durante más de un año sin llegar a congelarse en bloque.",
+      "queryES": "Saf Instant Roja 500g levadura",
+      "queryUS": "Saf Instant Yeast Red 1 lb"
+    },
+    {
+      "name": "Tanita KD-321 — Báscula Digital de Precisión 0,1 g",
+      "badge": "🎯 Exactitud en Dosis Mínimas",
+      "bestFor": "Pesar 0,5 g o 1,2 g de levadura seca y sal sin errores de redondeo",
+      "categorySpec": "Báscula japonesa de alta sensibilidad (0,1 g hasta 300 g / 1 g hasta 3 kg)",
+      "capacityOrSize": "Capacidad máxima 3 kg con plato de acero inoxidable",
+      "powerOrMaterial": "Acero inoxidable extraíble y cuerpo compacto",
+      "priceRange": "45 - 60 €",
+      "keySpecs": [
+        "Resolución de 0,1 gramos en el rango de 0 a 300 gramos",
+        "Respuesta instantánea al caer cada grano de levadura seca",
+        "Plato lavable y pantalla de alto contraste",
+        "Modo agua/leche en mililitros y modo gramos"
+      ],
+      "pros": [
+        "Imprescindible para hacer poolish o biga (que usan 0,3 g - 0,8 g de levadura)",
+        "Evita el error típico de las básculas de 1 g que no detectan dosis pequeñas",
+        "Sirve tanto para levadura como para masas completas de hasta 3 kg"
+      ],
+      "cons": [
+        "Precio superior a una báscula básica de supermercado",
+        "No tiene conector de corriente; funciona con pilas AA"
+      ],
+      "analysis": "Cuando pasas de levadura fresca a levadura seca instantánea, el peso se divide entre tres: una receta con 3 g de fresca pasa a pedir 1 g de seca, y un prefermento nocturno puede pedir 0,4 g. Una báscula doméstica convencional de 1 g de resolución suele quedarse clavada en cero hasta que echas casi el doble. La Tanita KD-321 resuelve esto midiendo décimas de gramo reales en el mismo aparato con el que pesas la harina.",
+      "queryES": "Tanita KD 321 bascula precision",
+      "queryUS": "Tanita KD-321 digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre los tres formatos de levadura de panadero",
+      "level": 2,
+      "paragraphs": [
+        "Las tres levaduras biológicas de panadería son exactamente el mismo microorganismo: Saccharomyces cerevisiae. Lo que cambia entre ellas es únicamente el porcentaje de humedad y el tamaño del gránulo, lo que determina cómo debes almacenarlas y si necesitan despertarse antes de tocar la harina.",
+        "La levadura fresca prensada contiene cerca de un 70% de agua y viene en cubos blandos refrigerados que caducan en pocas semanas. La levadura seca activa está deshidratada en bolitas más gruesas recubiertas por una capa de células inactivas; necesita rehidratarse en agua tibia (35 °C - 40 °C) durante 10 minutos antes de amasar. Por último, la levadura seca instantánea tiene gránulos muy finos y porosos con apenas un 5% de humedad y células vivas en el exterior: se mezcla directamente con la harina seca sin hidratación previa."
+      ],
+      "callout": {
+        "label": "No Confundir",
+        "text": "El polvo de hornear (levadura química tipo Royal) es bicarbonato con un ácido, no un ser vivo. No sirve para fermentar masas de pan ni se puede convertir con la regla 3:1."
+      }
+    },
+    {
+      "heading": "Tabla de conversión 3:1 para cualquier receta",
+      "level": 2,
+      "paragraphs": [
+        "Como la levadura fresca tiene un 70% de agua y las levaduras secas apenas un 5%, hace falta aproximadamente tres veces menos peso de levadura instantánea que de fresca para aportar el mismo número de células vivas. La seca activa rinde ligeramente menos por su capa protectora, por lo que se calcula multiplicando la instantánea por 1,25."
+      ],
+      "table": {
+        "caption": "Equivalencias exactas entre levadura fresca, seca instantánea y seca activa",
+        "headers": [
+          "Levadura Fresca Prensada",
+          "Levadura Seca Instantánea",
+          "Levadura Seca Activa",
+          "Uso habitual (para 500 g harina)"
+        ],
+        "rows": [
+          [
+            "3 g",
+            "1 g",
+            "1,25 g",
+            "Fermentación lenta nocturna / Prefermento"
+          ],
+          [
+            "9 g",
+            "3 g",
+            "3,75 g",
+            "Pan artesano en el día (3-4 horas)"
+          ],
+          [
+            "15 g",
+            "5 g",
+            "6,25 g",
+            "Pan rápido o pizza en el día (1,5-2 horas)"
+          ],
+          [
+            "21 g",
+            "7 g (1 sobre estándar)",
+            "8,75 g",
+            "Brioche / masas pesadas con grasa y azúcar"
+          ],
+          [
+            "25 g (1 cubito súper)",
+            "8,3 g",
+            "10,4 g",
+            "Roscón o bollería rápida (500-600 g harina)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo usar y activar cada tipo sin quemar las células",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al usar levadura seca instantánea es echarla directamente sobre la sal fina o dentro de agua helada en invierno: la sal deshidrata por ósmosis las células más expuestas y el agua fría retrasa el arranque. Lo ideal es repartirla sobre la harina en un lado del bol y poner la sal en el lado opuesto antes de verter el agua.",
+        "Si usas levadura seca activa (bolitas gruesas), disuélvela en una pequeña parte del agua de la receta a 38 °C-40 °C con una pizca de harina o azúcar durante 8 a 10 minutos. Si tras ese tiempo no forma una espuma cremosa en la superficie, la levadura está muerta y habrás salvado la harina antes de amasar."
+      ],
+      "bullets": [
+        "Nunca uses agua por encima de 48 °C al hidratar levadura: a partir de 55 °C muere casi de inmediato.",
+        "La levadura fresca puede disolverse en el agua templada de la receta o desmenuzarse con los dedos sobre la harina.",
+        "En masas con más de un 10% de azúcar (panettone, roscón, brioche dulce), usa levadura osmotolerante (Saf-Instant Oro) o aumenta ligeramente la dosis de levadura normal."
+      ]
+    },
+    {
+      "heading": "Conservación en nevera y congelador sin perder vigor",
+      "level": 2,
+      "paragraphs": [
+        "La levadura fresca prensada es muy perecedera: dura entre 3 y 4 semanas a 4 °C bien envuelta, y pierde fuerza en cuanto oscurece sus bordes o huele a amoníaco. Puedes congelarla en porciones de 10 o 15 gramos envueltas en film transparente hasta 3 meses, aunque al descongelar se vuelve pastosa y pierde alrededor de un 15% de empuje.",
+        "La levadura seca instantánea cerrada al vacío aguanta hasta 2 años en despensa fresca. Una vez abierto el paquete, pásala a un tarro de vidrio hermético y guárdala en el congelador: como casi no contiene agua libre, no forma cristales de hielo y puedes coger cucharadas directamente congeladas durante más de 12 meses."
+      ]
+    },
+    {
+      "heading": "Cuánto aporta la levadura en una fermentación larga vs rápida",
+      "level": 2,
+      "paragraphs": [
+        "Muchos recetarios antiguos recomiendan un cubito entero de 25 g de levadura fresca para apenas 500 g de harina (un 5% en porcentaje panadero). Eso dispara la fermentación en 45 minutos, pero deja un pan con aroma alcohólico, miga seca al día siguiente y sabor plano.",
+        "Si bajas la dosis al 0,6% - 1% de levadura fresca (o 0,2% - 0,3% de instantánea) y dejas fermentar 4 horas a temperatura ambiente o toda la noche en nevera, los aromas lácticos y complejos del trigo aparecen de forma natural y el pan conserva su frescura varios días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar levadura seca instantánea sin disolverla antes en agua?",
+      "answer": "Sí, está diseñada precisamente para mezclarse en seco con la harina antes de añadir el agua. Solo en masas muy secas (menos del 55% de hidratación, como bagels) conviene disolverla antes para asegurar un reparto uniforme."
+    },
+    {
+      "question": "¿Qué hago si mi receta pide un sobre de 7 g de levadura seca y solo tengo fresca?",
+      "answer": "Multiplica 7 g por 3: necesitarás 21 gramos de levadura fresca prensada (casi un cubito estándar de 25 g)."
+    },
+    {
+      "question": "¿Cómo sé si un sobre viejo de levadura seca sigue vivo?",
+      "answer": "Mezcla media cucharadita de levadura en 50 ml de agua tibia (38 °C) con media cucharadita de azúcar. Si a los 10 minutos no ha generado una capa de espuma burbujeante, deséchala."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-harinas-de-fuerza-gran-fuerza-amazon",
+    "harina-caputo-manitoba-oro-analisis",
+    "king-arthur-unbleached-bread-flour-analisis",
+    "levadura-saf-instant-roja-vs-oro-analisis"
+  ]
+}

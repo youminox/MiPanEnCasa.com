@@ -1,0 +1,216 @@
+{
+  "id": 278,
+  "slug": "receta-focaccia-genovesa-salmuera-aceite-oliva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Focaccia Genovesa Auténtica con Salmuera y Aceite de Oliva Virgen Extra",
+  "metaDescription": "Fórmula profesional con emulsión de salmuera en los hoyuelos para conseguir una superficie dorada y crujiente con interior esponjoso y aromático.",
+  "primaryKeyword": "receta focaccia genovesa autentica",
+  "secondaryKeywords": [
+    "emulsion agua aceite focaccia",
+    "focaccia masa madre o levadura alveolada"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta focaccia genovesa autentica",
+  "amazonBrandsModels": [
+    "USA Pan Bandeja Rectangular",
+    "Caputo Cuoco Saccorosso"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Focaccia alla Genovese Tradicional",
+    "hydrationOrCapacity": "72% agua + salmuera (salamoia)",
+    "flourOrPower": "Harina media-fuerza (W 260–300)",
+    "skillLevel": "Básico / Intermedio",
+    "bakingTime": "22 – 25 min a 230 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de la focaccia genovesa auténtica no es poner más aceite encima, sino verter una emulsión batida de agua, aceite de oliva virgen extra y sal (la salamoia) justo antes de la última fermentación y del horneado. Esa salmuera se acumula en los hoyuelos, creando una corteza fina, crujiente y salada con motas blancas mientras la miga inferior permanece aireada y jugosa.",
+  "products": [
+    {
+      "name": "USA Pan Bandeja Rectangular de Horno — Conducción Uniforme Sin Pegarse",
+      "badge": "🥖 Mejor Bandeja para Focaccia",
+      "bestFor": "Conseguir una base dorada y crujiente sin que la focaccia se pegue ni se queme en las esquinas",
+      "categorySpec": "Bandeja rectangular acero aluminizado",
+      "capacityOrSize": "33 x 23 cm (ideal para 500 g de harina) o 43 x 30 cm",
+      "powerOrMaterial": "Acero aluminizado grueso con recubrimiento Americoat",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Acero aluminizado que reparte el calor rápido hacia la base de la masa",
+        "Bordes altos y rectos que contienen la salmuera sin derrames",
+        "Superficie acanalada antiadherente muy fácil de desmoldar",
+        "No se comba a 230–240 °C"
+      ],
+      "pros": [
+        "Desmoldado limpio incluso donde se carameliza la salmuera",
+        "Tostado uniforme de la base sin puntos quemados",
+        "Dura años sin deformarse"
+      ],
+      "cons": [
+        "No usar cuchillos metálicos directamente dentro para no rayar el recubrimiento",
+        "Lavar siempre a mano"
+      ],
+      "analysis": "En una focaccia genovesa la bandeja forma parte de la receta: si usas una bandeja fina de teflón barato se comba a 230 °C y el aceite se acumula en una esquina, friendo un lado y dejando pálido el centro. La USA Pan rectangular de acero aluminizado mantiene una planitud perfecta y transfiere calor directo para lograr ese suelo crujiente inconfundible.",
+      "queryES": "USA Pan bandeja rectangular horno",
+      "queryUS": "USA Pan Rectangular Baking Pan"
+    },
+    {
+      "name": "Caputo Cuoco Saccorosso (Tipo 00) — Harina Italiana de Fuerza",
+      "badge": "🌾 Miga Ligera y Extensible",
+      "bestFor": "Soportar hidrataciones del 72–75% y estirarse hasta las esquinas de la bandeja sin encogerse",
+      "categorySpec": "Harina italiana tipo 00 W 300-320",
+      "capacityOrSize": "1 kg o 5 kg",
+      "powerOrMaterial": "13% proteína · Molienda fina tipo 00",
+      "priceRange": "4 € – 18 €",
+      "keySpecs": [
+        "Molienda fina que aporta textura sedosa y ligera típica italiana",
+        "Buena extensibilidad para cubrir bandejas rectangulares sin desgarros",
+        "Admite fermentaciones rápidas en el día o lentas de 24 h en frío",
+        "Equilibrio ideal con aceite de oliva virgen extra"
+      ],
+      "pros": [
+        "Alveolado uniforme y miga tierna que no resulta pesada",
+        "Absorbe el agua y la emulsión sin volverse pastosa",
+        "Muy fácil de encontrar en Amazon"
+      ],
+      "cons": [
+        "Si la mezclas con 15% de harina floja o semolina queda aún más fiel a Génova si buscas menos elasticidad",
+        "Algo más cara que harinas panaderas locales"
+      ],
+      "analysis": "La Caputo Cuoco aporta la fuerza justa para que la masa atrape el gas y soporte los hoyuelos profundos llenos de salmuera sin colapsar. Si quieres un perfil todavía más tradicional de Liguria, puedes usar 85% Caputo Cuoco y 15% harina de trigo blando común (W 180).",
+      "queryES": "Caputo Cuoco Saccorosso harina",
+      "queryUS": "Caputo Chef flour 00"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La diferencia entre focaccia genovesa y focaccia romana de alta hidratación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque hoy se llama focaccia a casi cualquier masa plana con aceite, la auténtica focaccia alla genovese es relativamente fina (unos 2–2,5 cm de grosor tras hornear), muy tierna por dentro y con una superficie característica llena de cráteres dorados con bordes ligeramente salados.",
+        "A diferencia de la focaccia barese (con patata y tomate) o la romana al 85% de agua, la genovesa parte de una hidratación moderada (70–72%) y confía en la salmuera superficial ('salamoia') y en los tres reposos bien marcados para lograr su textura inconfundible."
+      ]
+    },
+    {
+      "heading": "Fórmula tradicional para bandeja de 33 x 23 cm (o 35 x 25 cm)",
+      "level": 2,
+      "paragraphs": [
+        "Sigue estos pesos exactos para que el grosor final quede en su punto justo, ni demasiado alto como un pan de molde ni fino como una pizza."
+      ],
+      "table": {
+        "caption": "Fórmula de Focaccia Genovesa + Emulsión de Salmuera",
+        "headers": [
+          "Bloque",
+          "Ingrediente",
+          "Cantidad",
+          "Porcentaje / Nota"
+        ],
+        "rows": [
+          [
+            "Masa base",
+            "Harina de fuerza media (W 260–300)",
+            "450 g",
+            "100%"
+          ],
+          [
+            "Masa base",
+            "Agua templada (24 °C)",
+            "325 g",
+            "72%"
+          ],
+          [
+            "Masa base",
+            "Aceite de oliva virgen extra (AOVE)",
+            "25 g",
+            "5,5% dentro de la masa"
+          ],
+          [
+            "Masa base",
+            "Sal marina fina",
+            "9 g",
+            "2%"
+          ],
+          [
+            "Masa base",
+            "Levadura fresca (o instantánea)",
+            "9 g (o 3 g seca)",
+            "2% fresca / 0,65% instantánea"
+          ],
+          [
+            "Masa base",
+            "Malta diastásica o miel (opcional)",
+            "4 g",
+            "0,9% para dorado y aroma"
+          ],
+          [
+            "Emulsión (Salamoia)",
+            "Agua + AOVE + Sal fina",
+            "45 g agua + 45 g AOVE + 4 g sal",
+            "Batir en bote cerrado hasta blanquear"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El proceso de los tres reposos y los hoyuelos perfectos",
+      "level": 2,
+      "paragraphs": [
+        "Amasa la harina, el agua, la levadura y la malta durante 5 minutos. Añade la sal y amasa 3 minutos más; incorpora los 25 g de aceite de oliva al final hasta que la masa quede lisa y elástica. Deja fermentar en bloque en un bol tapado durante 60–75 minutos a 24 °C hasta que casi duplique su tamaño.",
+        "Engrasa la bandeja con 15 g de aceite de oliva, vuelca la masa encima y estírala suavemente con las palmas sin llegar todavía a las esquinas. Tápala 20 minutos para que el gluten se relaje, y termina de estirarla hasta cubrir toda la bandeja. Deja fermentar otros 45 minutos tapada hasta que se vea hinchada y llena de aire."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para marcar los hoyuelos clásicos sin pinchar la base, presiona con las yemas de los cuatro dedos inclinados a 45 grados desde arriba hacia abajo hasta casi tocar el metal de la bandeja, avanzando en filas regulares."
+      }
+    },
+    {
+      "heading": "Cómo aplicar la salmuera y hornear a 230 °C",
+      "level": 2,
+      "paragraphs": [
+        "Justo antes de hornear (o tras marcar los hoyuelos si prefieres que repose 20 minutos más ya con el líquido), agita enérgicamente un tarro con los 45 g de agua, 45 g de aceite y 4 g de sal hasta obtener una crema blanca emulsionada. Viértela despacio sobre toda la masa para que rellene cada cráter sin rebosar.",
+        "Si te gusta con romero fresco, hunde ligeramente las hojitas en los hoyuelos para que no se quemen. Hornea en el tercio inferior del horno precalentado a 230 °C (calor arriba y abajo sin ventilador) durante 22–25 minutos hasta que la superficie brille dorada y la base suene hueca y crujiente al despegarla con una espátula."
+      ]
+    },
+    {
+      "heading": "Cómo servirla y conservarla sin que pierda el crujido",
+      "level": 2,
+      "bullets": [
+        "Pásala a una rejilla metálica nada más sacarla del horno para que el vapor de la base no la reblandezca.",
+        "En Génova se disfruta tibia o del tiempo, sola para mojar en café por la mañana o rellena de mortadela, pesto o quesos frescos.",
+        "Si sobra, envuélvela en papel vegetal y dale un golpe de 3 minutos en horno o sartén seca al día siguiente."
+      ],
+      "paragraphs": [
+        "Evita taparla en caliente con papel aluminio o plástico, ya que destruiría en minutos la textura crujiente lograda por la salmuera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta focaccia genovesa con masa madre natural?",
+      "answer": "Sí. Sustituye la levadura comercial por 90 g de masa madre activa al 100% de hidratación (y resta 45 g de harina y 45 g de agua de la fórmula), alargando el bloque a 3–4 horas a 24–25 °C."
+    },
+    {
+      "question": "¿Por qué la salmuera no se absorbe y queda encharcada?",
+      "answer": "Es normal ver charquitos blancos en los hoyuelos antes de entrar al horno: el agua se evapora durante los primeros 12 minutos de cocción dejando una fina película de aceite y microcristales de sal en el fondo del cráter."
+    },
+    {
+      "question": "¿Puedo fermentarla toda la noche en la nevera?",
+      "answer": "Sí, tras el primer amasado puedes guardarla en bloque en un bol aceitado a 4 °C durante 18–24 horas; al día siguiente la estiras en la bandeja, la dejas atemperar y fermentar 90 minutos y procedes con los hoyuelos y la salmuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

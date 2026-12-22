@@ -1,0 +1,191 @@
+{
+  "id": 45,
+  "slug": "como-alimentar-refrescar-masa-madre-proporciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Cómo Alimentar y Refrescar la Masa Madre: Proporciones 1:1:1, 1:2:2 y 1:5:5",
+  "metaDescription": "Domina los ratios de refresco para controlar cuándo alcanza su pico exacto de actividad y reducir la acidez excesiva antes de amasar.",
+  "primaryKeyword": "como alimentar refrescar masa madre",
+  "secondaryKeywords": [
+    "proporciones 1:1:1 1:2:2 1:5:5 masa madre",
+    "cada cuanto refrescar fermento"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: como alimentar refrescar masa madre",
+  "amazonBrandsModels": [
+    "Kefirko Sourdough Fermenter",
+    "My Weigh KD-8000"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Refresco Masa Madre",
+    "hydrationOrCapacity": "Ratios 1:1:1 a 1:5:5",
+    "flourOrPower": "100 % hidratación",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Pico en 4 – 12 horas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ratios de refresco de la masa madre indican la proporción en peso entre fermento inicial, harina y agua (por ejemplo, 1:2:2 son 20 g de masa madre, 40 g de harina y 40 g de agua). Cuanto mayor es el ratio (1:5:5 o 1:10:10), más horas tarda en alcanzar su pico de actividad (8–12 h) y menos acidez acumula.",
+  "products": [
+    {
+      "name": "Kefirko Sourdough Fermenter (900 ml / 1,4 L) — Tarro medidor para masa madre",
+      "badge": "🫙 Control exacto del pico",
+      "bestFor": "Seguir visualmente cuándo la masa madre duplica o triplica su volumen sin que se desborde ni se forme costra.",
+      "categorySpec": "Frasco fermentador de vidrio con banda marcadora",
+      "capacityOrSize": "900 ml (ideal para uso semanal)",
+      "powerOrMaterial": "Vidrio borosilicato · Tapa ventilada",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Paredes rectas graduadas en ml con banda elástica móvil para marcar la altura inicial",
+        "Tapa especial que permite la salida de CO2 evitando la entrada de polvo o insectos",
+        "Incluye espátula mezcladora estrecha"
+      ],
+      "pros": [
+        "Saber si tu masa madre ha alcanzado el pico (cúpula plana) es facilísimo con la banda",
+        "Boca ancha para limpiar el borde y evitar moho en restos secos"
+      ],
+      "cons": [
+        "El vidrio es más pesado que un bote de plástico"
+      ],
+      "analysis": "Un bote reciclado estrecho o con cuello curvado engaña a la vista sobre cuánto ha subido realmente tu fermento. El Kefirko Sourdough Fermenter tiene paredes cilíndricas rectas y una goma marcadora integrada que colocas al nivel exacto tras refrescar; así sabes sin dudar si en 4 horas ha doblado o triplicado su volumen.",
+      "queryES": "Kefirko Sourdough Fermenter tarro",
+      "queryUS": "Kefirko Sourdough Starter Jar"
+    },
+    {
+      "name": "My Weigh KD-8000 — Báscula digital de alta precisión",
+      "badge": "⚖️ Ratios exactos al gramo",
+      "bestFor": "Pesar refrescos pequeños (como 10 g : 50 g : 50 g) sin desperdiciar harina ni errar la hidratación.",
+      "categorySpec": "Báscula digital de panadería",
+      "capacityOrSize": "Hasta 8 kg · Resolución 1 g",
+      "powerOrMaterial": "Acero inoxidable · Sin autoapagado rápido",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Respuesta rápida para no pasarse al verter 20 g de agua",
+        "Protector de pantalla frente a polvo de harina",
+        "Base estable para apoyar el tarro de vidrio directamente"
+      ],
+      "pros": [
+        "Te permite mantener una masa madre diminuta de solo 60 g diarios y ampliarla solo el día que horneas",
+        "Precisión constante durante años"
+      ],
+      "cons": [
+        "Para refrescos micro de 2 g de semilla conviene pesar en múltiplos de 10 g"
+      ],
+      "analysis": "Alimentar la masa madre a ojo con cucharadas convierte un fermento al 100 % de hidratación en un engrudo líquido o seco en tres días. Con la My Weigh KD-8000 pones el tarro limpio encima, taras a cero y pesas en treinta segundos 15 g de masa madre, 30 g de agua y 30 g de harina, reduciendo el descarte prácticamente a cero.",
+      "queryES": "My Weigh KD-8000 bascula",
+      "queryUS": "My Weigh KD-8000 Scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan exactamente los números 1:1:1, 1:2:2 y 1:5:5",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una receta o guía hablando de refrescar la masa madre en proporción 1:2:2, los tres números siempre se refieren al peso en gramos en este orden fijo: Masa Madre Madre (inóculo) : Harina nueva : Agua nueva.",
+        "Por ejemplo, si tomas 20 g de tu masa madre del tarro y la mezclas con un ratio 1:2:2, añadirás el doble de harina (40 g) y el doble de agua (40 g), obteniendo un total de 100 g de fermento activo. Si usas un ratio 1:5:5 con esos mismos 20 g iniciales, añadirás 100 g de harina y 100 g de agua, logrando 220 g de levain listo para amasar dos hogazas."
+      ]
+    },
+    {
+      "heading": "Cómo usar cada ratio para controlar el horario y la acidez",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar el ratio de alimentación es el volante con el que decides a qué hora exacta estará lista tu masa madre y qué sabor tendrá tu pan. No refresques siempre a 1:1:1 por costumbre: un ratio bajo agota el alimento muy rápido y acumula ácido acético y láctico que pueden debilitar el gluten."
+      ],
+      "table": {
+        "caption": "Guía de ratios de refresco a 24 °C (harina blanca/integral 80/20)",
+        "headers": [
+          "Proporción (MM : Harina : Agua)",
+          "Tiempo hasta el pico (24 °C)",
+          "Perfil de acidez",
+          "Cuándo utilizarlo"
+        ],
+        "rows": [
+          [
+            "1:1:1",
+            "3 – 4 horas",
+            "Alta acidez rápida",
+            "Refresco exprés de día para hornear en la misma tarde"
+          ],
+          [
+            "1:2:2",
+            "4,5 – 6 horas",
+            "Equilibrada y láctica",
+            "Mantenimiento diario o refresco matutino para amasar a mediodía"
+          ],
+          [
+            "1:4:4 o 1:5:5",
+            "8 – 11 horas",
+            "Suave, dulce y muy vigorosa",
+            "Refresco nocturno a las 22:00 para amasar a las 08:00 del día siguiente"
+          ],
+          [
+            "1:10:10",
+            "12 – 15 horas",
+            "Mínima acidez (muy dulce)",
+            "Veranos calurosos (>27 °C) o recuperación de masa madre muy ácida"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo saber que la masa madre ha llegado a su pico exacto",
+      "level": 2,
+      "paragraphs": [
+        "El mejor momento para incorporar la masa madre a tu masa final es justo cuando alcanza su pico máximo de expansión o empieza a detenerse, no horas después cuando ya se ha desplomado.",
+        "Visualmente lo reconocerás al instante: la superficie pasa de estar abombada en cúpula lisa (todavía subiendo) a aplanarse ligeramente mostrando pequeñas burbujas a punto de estallar y una textura esponjosa llena de celdillas contra el vidrio. Si ves manchas oscuras en el cristal por encima del nivel actual, significa que ya subió y volvió a bajar: sigue sirviendo, pero estará más ácida y algo más lenta."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Olvídate de la 'prueba de flotación' en un vaso de agua como dogma absoluto: una masa madre de centeno o recién removida se hunde aunque esté en su punto álgido. Fíate siempre de que haya duplicado o triplicado su volumen en el tarro."
+      }
+    },
+    {
+      "heading": "Cómo mantener la masa madre en nevera sin tirar harina cada semana",
+      "level": 2,
+      "paragraphs": [
+        "Si solo horneas los fines de semana, no tiene sentido alimentar un tarro a diario sobre la encimera gastando kilos de harina en descartes. El método de mínimo mantenimiento funciona así:"
+      ],
+      "bullets": [
+        "Guarda apenas 25-30 g de masa madre en un tarro limpio y cerrado en la nevera (a 4 °C puede aguantar 7 a 10 días sin problemas).",
+        "El viernes por la noche, saca 15 g de esa madre fría, mézclalos con 60 g de harina y 60 g de agua (ratio 1:4:4) y déjalos fuera a temperatura ambiente.",
+        "El sábado por la mañana tendrás 135 g de masa madre en su pico perfecto: usa 110 g para tu hogaza y devuelve los 25 g sobrantes al tarro limpio en la nevera hasta la semana siguiente."
+      ]
+    },
+    {
+      "heading": "Qué harina usar para que sea más fuerte y estable",
+      "level": 2,
+      "paragraphs": [
+        "Una masa madre alimentada solo con harina blanca muy refinada funciona bien, pero suele ser más sensible a cambios de temperatura. Añadir un 20 % o 30 % de harina integral de trigo o de centeno en cada refresco aporta minerales y levaduras salvajes extra que aceleran la actividad y producen panes con mejor aroma láctico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué le sale un líquido gris o marrón arriba a mi masa madre?",
+      "answer": "Ese líquido se llama 'hooch' (alcohol producido por las levaduras cuando se han quedado sin alimento). No es moho ni está estropeada: simplemente tiene hambre. Puedes mezclarlo de nuevo o decantarlo, y hacer dos refrescos seguidos 1:5:5 a temperatura ambiente para devolverle toda su fuerza."
+    },
+    {
+      "question": "¿Puedo usar agua del grifo para refrescarla?",
+      "answer": "Si el agua de tu ciudad tiene mucho cloro, déjala reposar en una jarra abierta durante la noche o pásala por una jarra filtradora antes de usarla. El cloro en exceso frena el crecimiento de las bacterias lácticas."
+    },
+    {
+      "question": "¿Qué hago si mi masa madre huele muy fuerte a acetona o quitaesmalte?",
+      "answer": "El olor a acetona indica sobreacidez por refrescos cortos (1:1:1) o temperaturas muy altas. Haz un lavado con un ratio amplio 1:5:5 o 1:8:8 usando harina blanca tibia y repite cuando alcance el pico; en dos ciclos volverá a oler a yogur fresco y manzana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

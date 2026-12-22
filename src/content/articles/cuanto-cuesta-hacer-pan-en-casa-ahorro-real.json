@@ -1,0 +1,200 @@
+{
+  "id": 35,
+  "slug": "cuanto-cuesta-hacer-pan-en-casa-ahorro-real",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "Cuánto Cuesta Realmente Hacer 1 kg de Pan en Casa (Harina + Luz)",
+  "metaDescription": "Desglose económico real de hornear en casa frente a comprar hogazas de obrador o pan sin gluten: precio por kilo y semanas para amortizar tu equipo.",
+  "primaryKeyword": "cuanto cuesta hacer pan en casa",
+  "secondaryKeywords": [
+    "ahorro hacer pan casero vs panaderia",
+    "costo 1 kg pan casero luz harina"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: cuanto cuesta hacer pan en casa",
+  "amazonBrandsModels": [
+    "Moulinex Pain Doré OW2101",
+    "Cecotec Bread&Co 1000 Delicious"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cálculo de Costes",
+    "hydrationOrCapacity": "Hogaza de 1 kg",
+    "flourOrPower": "0,75 € – 1,35 € / kg",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Amortización 12-20 semanas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1477,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hacer 1 kg de pan blanco de fuerza en casa cuesta entre 0,85 € y 1,25 € sumando harina, agua, sal, levadura y electricidad en panificadora (unos 0,35–0,45 kWh por ciclo), o alrededor de 1,45 € si horneas en horno convencional precalentado. Frente a los 4,50 €–6,50 €/kg de un buen obrador artesanal o los 9 €–12 €/kg del pan sin gluten, el ahorro es inmediato.",
+  "products": [
+    {
+      "name": "Moulinex Pain Doré OW2101 — Panificadora de bajo consumo eléctrico",
+      "badge": "💶 Amortización rápida",
+      "bestFor": "Familias que consumen 2-3 panes a la semana y quieren reducir la factura frente al horno grande.",
+      "categorySpec": "Panificadora doméstica eficiente",
+      "capacityOrSize": "Hasta 1000 g",
+      "powerOrMaterial": "720 W (consumo medio por ciclo ~0,38 kWh)",
+      "priceRange": "89 € – 115 €",
+      "keySpecs": [
+        "La resistencia solo trabaja a plena potencia en los últimos 45-50 minutos de cocción",
+        "Permite hacer panes de 500 g, 750 g y 1000 g sin desperdicio",
+        "Programa económico sin precalentamiento de cámara grande"
+      ],
+      "pros": [
+        "Consume menos de una tercera parte de la electricidad de un horno doméstico de 65 litros",
+        "Se amortiza en unos 4 meses frente a pan de obrador o en 6 semanas frente a pan sin gluten"
+      ],
+      "cons": [
+        "La forma es siempre de molde rectangular"
+      ],
+      "analysis": "Desde el punto de vista puramente financiero, la Moulinex Pain Doré OW2101 es una de las máquinas más rentables de la cocina. Al calentar únicamente una cubeta cerrada de aluminio antiadherente en lugar de toda la cavidad del horno de casa, su consumo real por hogaza de 1 kg ronda los 0,38 kWh (apenas 0,06 € – 0,08 € de luz en tarifa estándar). Si compras harina de fuerza en sacos de 5 kg, cada kilo de pan te sale por menos de un euro.",
+      "queryES": "Moulinex Pain Dore OW2101",
+      "queryUS": "Moulinex Bread Maker"
+    },
+    {
+      "name": "Cecotec Bread&Co 1000 Delicious — Panificadora económica con 19 programas",
+      "badge": "🏷️ Máximo ahorro inicial",
+      "bestFor": "Presupuestos ajustados que buscan amortizar la compra de la máquina en el menor número posible de hornadas.",
+      "categorySpec": "Panificadora multifunción económica",
+      "capacityOrSize": "500 g / 750 g / 1000 g",
+      "powerOrMaterial": "550 W · Cubeta apta para lavavajillas",
+      "priceRange": "65 € – 85 €",
+      "keySpecs": [
+        "Motor y resistencia contenidos de 550 W",
+        "19 programas incluyendo masa madre, sin gluten y bizcochos",
+        "Temporizador programable de hasta 15 horas"
+      ],
+      "pros": [
+        "Precio de entrada muy bajo que acelera el retorno de la inversión",
+        "Incluye programa específico para masas sin gluten de alto ahorro"
+      ],
+      "cons": [
+        "Materiales plásticos más ligeros que los de gama media-alta"
+      ],
+      "analysis": "Para quien come pan sin gluten o pan integral ecológico, la Cecotec Bread&Co 1000 Delicious se paga sola en tiempo récord. Un pan de molde sin gluten decente en supermercado rara vez baja de los 3,50 € por apenas 350 gramos (10 €/kg). Preparándolo en casa con mezcla panificable sin gluten de paquete grande, el coste por kilo cae por debajo de los 3,20 €, recuperando los 75 € de la máquina en apenas 11 hogazas.",
+      "queryES": "Cecotec Bread Co 1000 Delicious",
+      "queryUS": "Bread Maker 19 Programs 550W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Desglose céntimo a céntimo de 1 kg de pan casero",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el coste real de una hogaza de 1 kg (formada por unos 600 g de harina, 380 g de agua, 12 g de sal y 5 g de levadura seca), conviene separar los ingredientes de la energía eléctrica. Muchos usuarios temen que encender el horno o la panificadora durante horas dispare el recibo de la luz, pero los números reales dicen lo contrario.",
+        "Durante el amasado y la fermentación, el consumo eléctrico es casi simbólico: un motor de panificadora gasta entre 50 W y 80 W durante unos 20 minutos efectivos. El gasto real ocurre únicamente durante la fase de cocción. En un horno eléctrico convencional de 2.400 W que necesita 25 minutos de precalentamiento más 40 minutos de horneado, el consumo sube a unos 1,5 – 1,8 kWh si la resistencia cicla al 70 %."
+      ],
+      "table": {
+        "caption": "Coste real de 1 kg de pan casero según harina y equipo (precios medios España / equivalentes)",
+        "headers": [
+          "Concepto",
+          "Pan blanco en panificadora",
+          "Pan masa madre en horno + olla",
+          "Pan sin gluten en panificadora"
+        ],
+        "rows": [
+          [
+            "Harina (600 g)",
+            "0,75 € (harina fuerza supermercado)",
+            "1,35 € (harina molida a la piedra)",
+            "2,40 € – 3,00 € (mix sin gluten)"
+          ],
+          [
+            "Levadura y sal",
+            "0,10 €",
+            "0,04 € (solo sal + refresco MM)",
+            "0,12 €"
+          ],
+          [
+            "Agua (380 ml)",
+            "< 0,01 €",
+            "< 0,01 €",
+            "< 0,01 €"
+          ],
+          [
+            "Electricidad (0,18 €/kWh)",
+            "0,07 € (0,38 kWh)",
+            "0,29 € (1,60 kWh)",
+            "0,07 € (0,38 kWh)"
+          ],
+          [
+            "Coste total por 1 kg",
+            "0,93 €",
+            "1,69 €",
+            "2,60 € – 3,20 €"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Panificadora frente a horno convencional: cuánto pesa la luz",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia eléctrica entre una panificadora y un horno doméstico grande ronda los 0,20 € – 0,25 € por hogaza. Puede parecer poco en un solo día, pero si horneas tres panes a la semana durante un año (156 hogazas), usar la panificadora supone unos 35 € menos al año en electricidad respecto al horno eléctrico tradicional.",
+        "Además, en el horno convencional puedes optimizar el gasto energético horneando dos hogazas seguidas o en paralelo aprovechando el precalentamiento de la piedra o la olla de hierro fundido. Una vez que el horno y la piedra están a 250 °C, el coste eléctrico de meter una segunda hogaza apenas añade 0,08 € extra."
+      ]
+    },
+    {
+      "heading": "Dónde se esconde el verdadero ahorro (y dónde no)",
+      "level": 2,
+      "paragraphs": [
+        "Si comparas tu pan casero con una barra industrial precocida de 0,55 € de supermercado, el pan casero no compite por precio mínimo sino por salud y densidad nutricional: una barra industrial pesa unos 220-250 g (más de 2,20 €/kg reales) y lleva mejorantes, emulsionantes y aire. Donde el pan hecho en casa destroza cualquier precio del mercado es frente al pan de calidad real:"
+      ],
+      "bullets": [
+        "Hogaza artesanal de obrador: suele costar entre 4,50 € y 6,50 € el kilo. Haciéndola en casa con harina molida a la piedra ahorras entre 2,80 € y 4,80 € por kilo.",
+        "Pan integral 100 % real: en tienda especializada ronda los 5,00 € – 7,00 €/kg. En casa con harina integral ecológica sale por unos 1,55 €/kg.",
+        "Pan sin gluten de calidad: es el campeón absoluto del ahorro. Frente a 9,00 € – 12,00 €/kg en tienda, en casa baja a unos 2,80 € – 3,20 €/kg.",
+        "Pan de molde tipo brioche o semillas: frente a 4,00 € – 5,50 €/kg de marca comercial, en casa ronda 1,40 € – 1,80 €/kg sin conservantes."
+      ]
+    },
+    {
+      "heading": "En cuántas semanas amortizas tu equipamiento",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el punto de equilibrio basta con dividir el precio de la máquina entre el ahorro neto de cada kilo horneado. Una familia media de tres o cuatro personas consume alrededor de 2 kilos de pan a la semana.",
+        "Si compras una panificadora de 95 € y sustituyes el pan de obrador de 4,50 €/kg por tu pan casero de 1,00 €/kg, ahorras 3,50 € por kilo, es decir, 7,00 € semanales. En apenas 14 semanas (poco más de tres meses) habrás recuperado íntegramente el coste de la panificadora. Si horneas en olla de hierro fundido Lodge de 80 €, el plazo es prácticamente idéntico."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Comprar harina de fuerza en sacos de 5 kg o 10 kg en lugar de paquetes de 1 kg reduce el coste del ingrediente principal entre un 25 % y un 35 %, dejando el kilo de pan blanco por debajo de los 0,75 €."
+      }
+    },
+    {
+      "heading": "Trucos extra para abaratar cada hornada sin bajar calidad",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de comprar harina en formatos mayores, hay tres hábitos sencillos que reducen el coste mensual de tu obrador doméstico sin sacrificar ni un gramo de sabor:",
+        "Primero, compra la levadura seca en paquetes profesionales de 500 g al vacío (cuestan unos 9 € y duran más de 80 hornadas guardados en el congelador) en lugar de cajitas de 4 sobres pequeños que salen diez veces más caras por gramo. Segundo, aprovecha las horas valle de tu tarifa eléctrica si programas la panificadora de madrugada. Tercero, congela el pan sobrante ya rebanado para no tirar ni un solo mendrugo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta de luz una panificadora al mes si hago pan cada dos días?",
+      "answer": "Haciendo 15 panes al mes con un consumo medio de 0,38 kWh por ciclo, el gasto mensual total es de unos 5,7 kWh. Con un precio medio de la electricidad de 0,18 €/kWh, eso supone apenas 1,03 € al mes en tu factura de la luz."
+    },
+    {
+      "question": "¿Sale más barato hacer pan con levadura seca o con masa madre?",
+      "answer": "Con masa madre ahorras el coste de la levadura comercial (unos 0,08 € por kilo), aunque si horneas en horno convencional el consumo eléctrico es algo mayor que en panificadora. A largo plazo, el factor que más influye en el precio no es el fermento sino el precio por kilo de la harina que elijas."
+    },
+    {
+      "question": "¿Compensa comprar una amasadora de 300 € solo para ahorrar en pan?",
+      "answer": "Si solo buscas amortizar dinero con pan básico diario, una panificadora de 80-100 € o una olla de hierro de 75 € se amortizan mucho antes. Una amasadora planetaria de 300 € se amortiza en 1-2 años si además haces pizzas, brioches, repostería y hogazas semanales para toda la familia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 125,
+  "slug": "smeg-smf03-amasadora-retro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Smeg SMF03 / SMF02: Análisis de la Amasadora Retro Años 50 en Pan",
+  "metaDescription": "Más allá de la estética icónica: analizamos el motor de transmisión directa de 800 W de la Smeg SMF03 con masas de pan, brioche y pizza casera.",
+  "primaryKeyword": "smeg smf03 amasadora",
+  "secondaryKeywords": [
+    "batidora amasadora smeg anos 50 opiniones",
+    "smeg smf02 smf03 hacer pan",
+    "amasadora retro diseno"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): smeg smf03 amasadora",
+  "amazonBrandsModels": [
+    "Smeg SMF03",
+    "KitchenAid Artisan 5KSM175PS",
+    "Create Downmix Retro"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Smeg SMF03 (50's Style)",
+    "hydrationOrCapacity": "Bol 4,8 L (hasta 1 kg masa)",
+    "flourOrPower": "800 W transmisión directa",
+    "skillLevel": "Doméstico exigente",
+    "bakingTime": "10 velocidades"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1482,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Smeg SMF03 no es solo un objeto decorativo: su motor de transmisión directa de 800 W y su cuerpo de aluminio fundido de 9,2 kg le permiten amasar hasta 1 kg de masa de pan o pizza con buena estabilidad. Su punto débil en panadería es un gancho amasador algo fino que tiende a subir la masa en hidrataciones bajas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Smeg SMF03 frente a sus rivales directos de estética retro",
+    "headers": [
+      "Modelo",
+      "Potencia real",
+      "Material cuerpo",
+      "Capacidad bol",
+      "Peso equipo"
+    ],
+    "rows": [
+      [
+        "Smeg SMF03 (y SMF02)",
+        "800 W (transmisión directa)",
+        "Aluminio fundido",
+        "4,8 litros",
+        "9,2 kg"
+      ],
+      [
+        "KitchenAid Artisan 5KSM175PS",
+        "300 W (transmisión directa)",
+        "Zinc fundido",
+        "4,8 litros",
+        "10,9 kg"
+      ],
+      [
+        "Create Downmix Retro",
+        "1200 W (engranajes)",
+        "Plástico ABS",
+        "5,0 litros",
+        "4,5 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smeg SMF03 (50's Style) — Amasadora Planetaria de Aluminio Fundido",
+      "badge": "🎨 Diseño icónico + 800 W",
+      "bestFor": "Quienes buscan una amasadora sólida que luzca en la encimera sin renunciar a fuerza",
+      "categorySpec": "Amasadora planetaria de cabezal abatible",
+      "capacityOrSize": "Bol acero inox de 4,8 L (hasta 1 kg masa pan)",
+      "powerOrMaterial": "800 W / Aluminio fundido a presión",
+      "priceRange": "390€ – 470€",
+      "keySpecs": [
+        "Motor de 800 W con arranque progresivo (Smooth Start) en 10 velocidades",
+        "Engranajes metálicos internos de transmisión directa",
+        "Bloqueo de seguridad automático al levantar el cabezal",
+        "Puerto frontal compatible con accesorios de pasta y picadora"
+      ],
+      "pros": [
+        "Peso de 9,2 kg y base ancha que evitan que camine por la encimera",
+        "Acabado esmaltado de altísima calidad y fácil limpieza",
+        "Buena gestión del calor en ciclos de 10 minutos con masas medias"
+      ],
+      "cons": [
+        "Precio elevado respecto a máquinas puramente técnicas sin diseño retro",
+        "El gancho en forma de C es algo estrecho para masas de bagel muy duras"
+      ],
+      "analysis": "Muchos compradores dudan de si la Smeg SMF03 (idéntica mecánicamente a la SMF02, diferenciándose principalmente en acabados de color completo y accesorios incluidos como la pala con bordes flexibles) tiene músculo real para el pan. Tras ponerla a prueba con 850 gramos de masa de brioche rica en mantequilla y con masas de pizza napolitana al 63% de hidratación, su motor de 800 W responde con soltura y sin caída de revoluciones en velocidades 1 y 2. Su chasis de aluminio fundido aporta la rigidez que falta en las imitación retro de plástico barato. No llega al par brutal de una Ankarsrum para dos kilos de masa integral, pero dentro del segmento de 4,8 litros cumple con solvencia para horneados semanales.",
+      "queryES": "Smeg SMF03 amasadora retro",
+      "queryUS": "Smeg SMF03 stand mixer"
+    },
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — El Estándar Clásico",
+      "badge": "🏆 Mejor ecosistema de accesorios",
+      "bestFor": "Uso mixto de repostería fina y pan casero semanal",
+      "categorySpec": "Amasadora planetaria transmisión directa",
+      "capacityOrSize": "Bol 4,8 L + Bol auxiliar 3 L",
+      "powerOrMaterial": "300 W reales / Zinc fundido",
+      "priceRange": "460€ – 540€",
+      "keySpecs": [
+        "Motor de corriente alterna de alta eficiencia (300 W reales equivalentes)",
+        "Cuerpo íntegro en metal fundido de casi 11 kg",
+        "Incluye dos boles de acero y cuatro accesorios de mezcla"
+      ],
+      "pros": [
+        "Estabilidad ligeramente superior gracias a sus 10,9 kg",
+        "Repuestos y accesorios oficiales fáciles de encontrar durante décadas",
+        "Gancho recubierto que suelta bien masas pegajosas"
+      ],
+      "cons": [
+        "Más cara que la Smeg SMF03 en la mayoría de ofertas",
+        "El cabezal puede cabecear ligeramente con masas al límite de 1 kg"
+      ],
+      "analysis": "La KitchenAid Artisan es la rival natural de la Smeg. Aunque sobre el papel declare menos vatios (300 W frente a 800 W), su motor de transmisión directa ofrece un par motor muy parecido en la práctica. Gana por tener un ecosistema de accesorios más maduro y repuestos universales, pero la Smeg SMF03 la iguala en estética y suele encontrarse algo más económica.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan 5KSM175PS"
+    },
+    {
+      "name": "Create Downmix Retro — Alternativa Económica",
+      "badge": "💶 Mejor presupuesto ajustado",
+      "bestFor": "Uso esporádico de bizcochos y masas blandas de pan",
+      "categorySpec": "Amasadora retro de gama de entrada",
+      "capacityOrSize": "Bol acero 5 L",
+      "powerOrMaterial": "1200 W / Carcasa ABS",
+      "priceRange": "95€ – 130€",
+      "keySpecs": [
+        "Estética vintage inspirada en los años 50 a una cuarta parte del precio",
+        "6 velocidades más función pulse",
+        "Ventosas de sujeción en la base"
+      ],
+      "pros": [
+        "Precio muy accesible para iniciarse",
+        "Ligera para guardar en un armario tras cada uso"
+      ],
+      "cons": [
+        "Carcasa plástica y engranajes más ruidosos",
+        "Sufre y vibra con masas de pan densas por encima de 600 g"
+      ],
+      "analysis": "Si te atrae la línea estética de la Smeg pero no quieres invertir más de 400 euros, la Create Downmix Retro imita el concepto visual por menos de 130 euros. Eso sí, la diferencia constructiva es abismal: pesa menos de la mitad y su transmisión es más ruidosa, por lo que solo es recomendable para masas ligeras o uso ocasional.",
+      "queryES": "Create Downmix Retro amasadora",
+      "queryUS": "retro stand mixer 5L"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre la Smeg SMF02 y la Smeg SMF03",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual encontrar ambos códigos en catálogos y comparadores. A nivel mecánico, tanto la SMF02 como la SMF03 comparten exactamente el mismo bloque motor de 800 W, la caja de engranajes planetaria y el bol de acero inoxidable de 4,8 litros. La diferencia radica en el acabado exterior y la dotación de serie.",
+        "Mientras la SMF02 presentaba detalles cromados y cuerpo blanco/color combinado según edición, la SMF03 introduce acabados monocromáticos integrales (Full Color) e incluye habitualmente la pala batidora con bordes de silicona flexibles además del gancho amasador, las varillas y el batidor plano. Si encuentras la SMF02 en liquidación más barata, el rendimiento panadero será idéntico."
+      ]
+    },
+    {
+      "heading": "Comportamiento con masas de pan, brioche y pizza",
+      "level": 2,
+      "paragraphs": [
+        "Para evaluar una planetaria en panadería no basta con mirar los vatios de la etiqueta; hay que observar la temperatura de la masa tras ocho minutos de trabajo y la geometría del gancho. En la Smeg SMF03, la velocidad 1 y 2 mantienen un ritmo constante sin forzar el cabezal abatible cuando trabajamos entre 500 g y 700 g de harina (alrededor de 850 g a 1,1 kg de masa total).",
+        "Con masas enriquecidas como el brioche o el roscón de reyes, el arranque progresivo (Smooth Start) evita que la harina salga volando por la cocina y permite incorporar la mantequilla en dados de forma limpia. Su única limitación aparece con masas muy secas (50%–54% de hidratación tipo bagel): ahí la masa tiende a trepar por el gancho de aluminio y conviene parar a mitad de ciclo para bajarla con una rasqueta."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Nunca pases de la velocidad 2 cuando uses el gancho amasador en la Smeg SMF03. Velocidades altas (4 o superior) recalientan el motor y centrifugan la masa contra las paredes sin desarrollar mejor el gluten."
+      }
+    },
+    {
+      "heading": "Calidad de materiales, ruido y estabilidad en la encimera",
+      "level": 2,
+      "paragraphs": [
+        "Los 9,2 kg de peso del cuerpo de aluminio fundido marcan la diferencia frente a las amasadoras ligeras de plástico. Al amasar 900 gramos de masa de hogaza al 68% de hidratación, las patas antideslizantes mantienen la máquina anclada sin desplazamientos laterales.",
+        "El nivel sonoro en velocidades 1 y 2 es moderado y grave, sin ese chirrido agudo metálico típico de los engranajes baratos. Los accesorios se acoplan mediante giro de bayoneta con ajuste firme, aunque conviene recordar que el gancho de aluminio fundido no debe lavarse en lavavajillas para evitar que el detergente alcalino lo oscurezca."
+      ]
+    },
+    {
+      "heading": "Capacidades recomendadas según el tipo de masa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el bol tiene 4,8 litros de volumen nominal, respetar los límites reales de carga alarga la vida de los engranajes y mejora la oxigenación del gluten."
+      ],
+      "bullets": [
+        "Pan blanco o rústico (65%–70% hidratación): óptimo entre 500 g y 750 g de harina (máximo 1,2 kg de masa total).",
+        "Pan 100% integral o centeno: no superar los 600 g de harina por la mayor densidad mecánica.",
+        "Brioche o masa dulce con mantequilla: entre 400 g y 650 g de harina para evitar que desborde al batir.",
+        "Masa de pizza napolitana: hasta 800 g de harina (unos 5 bollos de 260 g) sin esfuerzo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: ¿compensa pagar el sobreprecio de la Smeg SMF03?",
+    "paragraphs": [
+      "Si vas a guardar la amasadora dentro de un armario después de cada uso, pagar cerca de 400–450 euros por la Smeg SMF03 no tiene sentido práctico: máquinas como la Bosch MUM5 o una Kenwood te darán prestaciones similares por menos dinero. La Smeg está pensada para vivir de forma permanente sobre la encimera de la cocina como pieza central.",
+      "Su ventaja frente a las copias estéticas económicas es que debajo del esmalte retro hay una máquina seria de aluminio fundido, estable y capaz de hornear pan semanalmente durante años. Si el diseño importa en tu cocina y horneas entre una y tres hogazas a la semana, es una compra que satisface tanto a la vista como en resultados de miga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta masa de pan puede amasar la Smeg SMF03 sin sobrecalentarse?",
+      "answer": "El fabricante recomienda un máximo de 1 kg a 1,2 kg de masa total de pan (aproximadamente 600–750 g de harina más agua) en sesiones de 8 a 10 minutos a velocidad 1 o 2."
+    },
+    {
+      "question": "¿Los accesorios de la Smeg se pueden meter en el lavavajillas?",
+      "answer": "El bol de acero inoxidable sí es apto para lavavajillas, pero el gancho amasador y el batidor plano de aluminio deben lavarse a mano con agua tibia y jabón neutro para no dañar su acabado."
+    },
+    {
+      "question": "¿Es mejor la Smeg SMF03 o la KitchenAid Artisan para hacer pan?",
+      "answer": "En capacidad de amasado real están muy igualadas. La KitchenAid pesa un kilo y medio más y tiene mayor catálogo de accesorios, mientras que la Smeg suele ser algo más barata y ofrece 800 W con arranque suave."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

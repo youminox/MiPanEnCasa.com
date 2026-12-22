@@ -1,0 +1,207 @@
+{
+  "id": 254,
+  "slug": "receta-pan-candeal-sobao-espanol-miga-prieta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Pan Candeal o Sobao Español: Baja Hidratación y Técnica de Refinado",
+  "metaDescription": "Cómo trabajar una masa dura al 50%–52% de agua, refinarla con rodillo o máquina de pasta y hacer cortes en rombo para su característica miga blanca.",
+  "primaryKeyword": "receta pan candeal sobao casero",
+  "secondaryKeywords": [
+    "pan baja hidratacion 50 por ciento",
+    "refinado masa con rodillo pan candeal"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan candeal sobao casero",
+  "amazonBrandsModels": [
+    "Ankarsrum Assistent Original AKM 6230",
+    "Weber Piedra Cordierita"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan candeal de masa dura",
+    "hydrationOrCapacity": "50% – 52% hidratación",
+    "flourOrPower": "Harina media fuerza W 180–210",
+    "skillLevel": "Intermedio a avanzado",
+    "bakingTime": "35 – 40 min a 210 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan candeal o sobao español invierte la lógica de la panadería moderna: parte de una masa dura al 50–52 % de hidratación que se refina pasándola repetidamente por cilindros o rodillo hasta quedar sedosa y pálida. Con una única fermentación tras el formado y cortes profundos en rombo, produce una miga blanca, prieta y corteza fina quebradiza.",
+  "products": [
+    {
+      "name": "Ankarsrum Assistent Original AKM 6230 — Amasadora apta para masas duras al 50 %",
+      "badge": "🏆 Sin miedo a masas duras de 50 % agua",
+      "bestFor": "Amasar pan candeal, bagels, masa de pasta o roscón sin quemar engranajes",
+      "categorySpec": "Amasadora sueca de bol giratorio de 7 litros",
+      "capacityOrSize": "Bol 7 L | Hasta 5 kg de masa",
+      "powerOrMaterial": "Motor 1500 W en base metálica",
+      "priceRange": "650 € – 760 €",
+      "keySpecs": [
+        "Su rodillo presiona y refina la masa dura contra la pared del bol",
+        "No sufre torsión en cabezal superior como las batidoras planetarias",
+        "Incluye gancho sueco robusto específico para masas pesadas",
+        "Motor refrigerado preparado para esfuerzos continuos de 10 min"
+      ],
+      "pros": [
+        "Única amasadora doméstica que trabaja masas al 50 % de agua con soltura",
+        "Adelanta gran parte del trabajo físico del refinado inicial",
+        "Durabilidad mecánica excepcional"
+      ],
+      "cons": [
+        "Inversión alta si solo haces pan ocasionalmente",
+        "Con menos de 500 g de harina dura cuesta enganchar la masa"
+      ],
+      "analysis": "Una masa al 50 % de hidratación es el terror de las batidoras planetarias económicas: en cuanto la harina absorbe el agua, se forma un bloque duro como plastilina fría que hace cabecear el brazo y recalienta el motor en tres minutos. En cambio, la Ankarsrum Assistent Original presiona la masa con su rodillo giratorio contra la pared de acero inox del bol, imitando exactamente el trabajo de una bregadora de rodillos de obrador. Aunque el refinado final con rodillo manual o máquina de pasta sigue siendo el broche tradicional, te ahorra el agotador amasado inicial.",
+      "queryES": "Ankarsrum Assistent Original AKM 6230",
+      "queryUS": "Ankarsrum Original Stand Mixer"
+    },
+    {
+      "name": "Weber Piedra Cordierita — Suelo firme para corteza fina crujiente",
+      "badge": "🔥 Base uniforme sin vapor excesivo",
+      "bestFor": "Hornear hogazas de pan candeal, hogazas rústicas y pizzas en horno doméstico",
+      "categorySpec": "Piedra refractaria de cordierita para horno",
+      "capacityOrSize": "36 cm redonda o rectangular equivalente",
+      "powerOrMaterial": "Cordierita resistente a choques térmicos hasta 400 °C",
+      "priceRange": "35 € – 50 €",
+      "keySpecs": [
+        "Espesor óptimo para retener calor constante en la base",
+        "Absorbe la humedad justa de la suela del pan candeal",
+        "Soporta precalentamientos de 45 minutos sin agrietarse",
+        "Apta también para barbacoa o piedra de pizza"
+      ],
+      "pros": [
+        "Expansión limpia y base seca y tostada en su punto",
+        "Mucho más resistente a cambios de temperatura que piedras cerámicas baratas",
+        "No requiere engrase ni mantenimiento especial"
+      ],
+      "cons": [
+        "Necesita 35-45 minutos de precalentamiento para cargarse de calor",
+        "No debe lavarse con jabón ni sumergirse en agua"
+      ],
+      "analysis": "A diferencia de una hogaza de masa madre al 78 % que agradece el vapor encerrado de una olla de hierro fundido, el pan candeal tradicional necesita un calor seco y radiante que abra sus cortes en rombo y forme una corteza fina, mate y quebradiza como cáscara de huevo. Hornear sobre una piedra de cordierita precalentada a 210 °C transfiere el calor directo a la base desde el segundo cero, ayudando a que la miga prieta crezca de forma simétrica sin quedar cruda en el centro.",
+      "queryES": "Weber piedra cordierita horno pan",
+      "queryUS": "Weber cordierite baking stone"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula tradicional del pan candeal castellano y andaluz",
+      "level": 2,
+      "paragraphs": [
+        "En tiempos en los que casi toda la panadería casera gira en torno a las altas hidrataciones y los grandes alveolos, el pan candeal (llamado también sobao, bregado o pan de miga dura según la región española) recuerda que el oficio panadero tiene caminos opuestos igual de fascinantes. Su objetivo no es el agujero grande, sino una miga blanquísima, aterciopelada, de poro minúsculo y uniforme, envuelta en una corteza fina que cruje sin esfuerzo.",
+        "Para conseguirla necesitas una harina panificable de media fuerza (W 180–210) sin exceso de tenacidad, muy poca agua y el uso clásico de masa madre dura o un pequeño prefermento que aporte aroma láctico."
+      ],
+      "table": {
+        "caption": "Fórmula para 1 hogaza candeal de ~780 g en crudo (50 % hidratación)",
+        "headers": [
+          "Ingrediente",
+          "Porcentaje panadero",
+          "Peso exacto",
+          "Observaciones técnicas"
+        ],
+        "rows": [
+          [
+            "Harina panificable (W 180-200)",
+            "100 %",
+            "500 g",
+            "Evitar harinas gran fuerza > W 300"
+          ],
+          [
+            "Agua fría (14-16 °C)",
+            "50 % – 52 %",
+            "250 – 260 g",
+            "Ajustar 10 g extra si la harina absorbe mucho"
+          ],
+          [
+            "Sal fina",
+            "2 %",
+            "10 g",
+            "Disuelta o integrada tras hidratar"
+          ],
+          [
+            "Levadura fresca (o seca)",
+            "1,2 % (0,4 % seca)",
+            "6 g fresca / 2 g seca",
+            "Dosis moderada para fermentación única"
+          ],
+          [
+            "Masa vieja o prefermento (opcional)",
+            "15 %",
+            "75 g",
+            "Aporta aroma tradicional y mejor conservación"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué es el refinado (bregado) y cómo hacerlo en casa con rodillo",
+      "level": 2,
+      "paragraphs": [
+        "El alma del pan candeal no es la fermentación en bloque, sino el refinado mecánico. En los obradores antiguos se pasaba la masa veinte o treinta veces entre dos rodillos de acero muy juntos (la refinadora) hasta dejar la lámina tan lisa y blanca como la porcelana. Ese prensado expulsa el aire macroscópico, alinea las fibras de gluten en capas finas y blanquea la masa por oxidación controlada.",
+        "En casa, una vez unidos los ingredientes en una bola firme y tras 15 minutos de reposo tapada, divide la masa en dos si prefieres trabajar más cómodo o estírala entera con un rodillo pesado sobre la encimera sin harina. Pliega la lámina en tres como un tríptico, gira 90 grados y vuelve a estirar con firmeza. Repite este ciclo de estirar y plegar entre 10 y 15 veces (o pásala por una máquina de pasta manual en los grosores más anchos) hasta que la masa suene al presionarla y muestre una superficie completamente satinada."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si notas que la masa se resiste demasiado y se encoge durante el refinado con rodillo, tápala con un bol boca abajo durante 5 minutos. El gluten se relajará al instante y volverá a estirarse sin esfuerzo."
+      }
+    },
+    {
+      "heading": "Formado sin fermentación en bloque, greñado en rombos y único levado",
+      "level": 2,
+      "paragraphs": [
+        "Otra gran particularidad del candeal es que no hace primera fermentación en bloque: pasa directamente del refinado al formado. Forma una hogaza redonda bien apretada remetiéndola hacia la base hasta que quede tensa y completamente lisa por arriba.",
+        "Antes de dejarla fermentar —y no al revés—, realiza los cortes geométricos tradicionales. Pincha suavemente con un tenedor o palillo algunos puntos para evitar burbujas irregulares y traza con cuchilla bien afilada cortes en cuadrícula o rombos de unos 5 mm de profundidad sobre la cúpula."
+      ],
+      "bullets": [
+        "Coloca la hogaza formada sobre tela de lino o papel de horno enharinado con los cortes ya hechos.",
+        "Cubre bien con un paño o campana de plástico para que la superficie dura no forme costra.",
+        "Fermenta una sola vez entre 60 y 90 minutos a 24 °C hasta que crezca alrededor de un 60-70 % (sin sobrefermentar).",
+        "Pulveriza una nube ligera de agua sobre la superficie justo antes de entrar al horno."
+      ]
+    },
+    {
+      "heading": "Horneado a temperatura media-alta y sin exceso de vapor",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno con la piedra de cordierita o bandeja metálica gruesa a 210 °C calor arriba y abajo sin ventilador. Desliza el pan candeal sobre la piedra y hornea durante 35 a 40 minutos.",
+        "A diferencia de otros panes rústicos, no necesitas generar vapor intenso durante los primeros 15 minutos; basta un ligero pulverizado inicial para permitir que los rombos se abran limpios y la corteza conserve su acabado fino, dorado pálido y mate."
+      ]
+    },
+    {
+      "heading": "Por qué se conserva tierno varios días a pesar de tener poca agua",
+      "level": 2,
+      "paragraphs": [
+        "Podría pensarse que un pan con apenas un 50 % de agua se seca en cuestión de horas, pero ocurre justo lo contrario: un buen pan candeal aguanta tierno y sabroso entre 3 y 4 días guardado en bolsa de tela.",
+        "Al tener una miga tan compacta y de alvéolo diminuto, la superficie interna expuesta al aire es mucho menor que en una chapata hueca, reduciendo drásticamente la velocidad a la que escapa la humedad hacia el exterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer pan candeal si no tengo amasadora potente?",
+      "answer": "Sí, aunque el mezclado inicial cuesta un poco más. Integra la harina y el agua en un bol hasta que no quede polvo suelto, deja reposar 20 minutos tapado para que la harina se hidrate sola y luego haz el trabajo principal estirando y plegando con el rodillo sobre la mesa."
+    },
+    {
+      "question": "¿Por qué mis rombos no se abrieron y quedaron pegados en el horno?",
+      "answer": "Suele ocurrir por cortar demasiado superficial (menos de 3 mm) o por dejar que la superficie se secara durante el levado formando piel. Corta justo después de formar y mantén la pieza bien tapada mientras fermenta."
+    },
+    {
+      "question": "¿Se puede usar masa madre natural en el pan candeal?",
+      "answer": "Sí, tradicionalmente se empleaba masa madre dura (al 50 % de hidratación) o un trozo de masa vieja del día anterior en un 15-20 % del peso de la harina, lo que aporta acidez muy suave y aroma profundo sin ablandar la masa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

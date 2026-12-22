@@ -1,0 +1,215 @@
+{
+  "id": 126,
+  "slug": "recetas-base-panificadora-pan-blanco-integral-frances",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "3 Recetas Base para Panificadora (Blanco, Integral y Francés) en Gramos",
+  "metaDescription": "Fórmulas infalibles en gramos calibradas para cubetas de 750 g y 1 kg: orden de carga, nivel de tostado y programa exacto para que salgan a la primera.",
+  "primaryKeyword": "recetas base panificadora automatica",
+  "secondaryKeywords": [
+    "pan blanco diario panificadora gramos",
+    "pan integral esponjoso maquina pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: recetas base panificadora automatica",
+  "amazonBrandsModels": [
+    "Panasonic SD-YR2550SXE",
+    "Moulinex Pain Doré OW2101"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Recetas Panificadora",
+    "hydrationOrCapacity": "Cubetas 750 g y 1 kg",
+    "flourOrPower": "Medición en gramos",
+    "skillLevel": "Principiante",
+    "bakingTime": "3h – 4h 30min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para obtener panes altos y esponjosos en cualquier panificadora, olvida los vasos medidores y pesa todos los ingredientes en gramos. Una fórmula equilibrada de 750 g parte de 420 g de harina panificable, 270 g de agua, 8 g de sal y 4 g de levadura seca, respetando siempre el orden de carga de cada fabricante.",
+  "products": [
+    {
+      "name": "Panasonic SD-YR2550SXE — Panificadora con Doble Sensor",
+      "badge": "🏆 Referencia en regularidad",
+      "bestFor": "Conseguir migas constantes todo el año sin ajustar líquidos",
+      "categorySpec": "Panificadora automática avanzada",
+      "capacityOrSize": "Hasta 1100 g de pan",
+      "powerOrMaterial": "550 W / Acero inoxidable",
+      "priceRange": "220€ – 260€",
+      "keySpecs": [
+        "Dispensador automático de levadura seca en el momento óptimo",
+        "Sensores térmicos internos y ambientales",
+        "31 programas calibrados para pan francés, integral y brioche"
+      ],
+      "pros": [
+        "Evita que la levadura toque el agua antes de tiempo en modo diferido",
+        "Corteza homogénea sin zonas pálidas",
+        "Muy silenciosa durante el amasado"
+      ],
+      "cons": [
+        "Precio superior a la media del mercado",
+        "No tiene ventana superior para ver la masa"
+      ],
+      "analysis": "Estas tres recetas base brillan especialmente en máquinas con control térmico estable como la Panasonic SD-YR2550SXE. Gracias a su dispensador independiente de levadura, puedes programar cualquiera de las fórmulas por la noche con total seguridad de que la fermentación arrancará a la hora exacta sin sobrefermentar.",
+      "queryES": "Panasonic SD-YR2550SXE panificadora",
+      "queryUS": "Panasonic bread maker SD-YR2550"
+    },
+    {
+      "name": "Moulinex Pain Doré OW2101 — Mejor Relación Calidad-Precio",
+      "badge": "💶 Mejor opción económica",
+      "bestFor": "Iniciarse con recetas diarias de 500 g a 1000 g",
+      "categorySpec": "Panificadora compacta de 12 programas",
+      "capacityOrSize": "500 g / 750 g / 1000 g",
+      "powerOrMaterial": "720 W / Cuerpo blanco compacto",
+      "priceRange": "85€ – 115€",
+      "keySpecs": [
+        "12 programas esenciales: básico, francés, integral, dulce y rápido",
+        "Tres niveles de tostado y temporizador de 15 horas",
+        "Cubeta antiadherente ligera de limpieza sencilla"
+      ],
+      "pros": [
+        "Muy fácil de usar y económica",
+        "Buena potencia de 720 W para masas cotidianas",
+        "Tamaño contenido para guardar en cualquier armario"
+      ],
+      "cons": [
+        "Sin dispensador automático de levadura ni semillas",
+        "Hace algo más de ruido que la gama alta de Panasonic"
+      ],
+      "analysis": "La Moulinex Pain Doré OW2101 demuestra que no hace falta gastar mucho para hornear pan diario de calidad si pesas bien los ingredientes. Sus programas Básico (1), Francés (2) e Integral (3) encajan a la perfección con las proporciones en gramos de esta guía.",
+      "queryES": "Moulinex Pain Dore OW2101",
+      "queryUS": "Moulinex OW2101 bread maker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué debes pesar el agua y la harina en gramos (nunca por tazas)",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los fracasos con una panificadora nueva provienen de usar el vaso medidor de plástico incluido en la caja. Una taza de harina sin tamizar puede pesar 115 gramos o 145 gramos según cuánto se haya compactado en el paquete, una variación del 25% que convierte una masa perfecta en un bloque seco o en un charco hundido.",
+        "Al usar una báscula digital de cocina y medir tanto la harina como el agua en gramos (1 gramo de agua equivale exactamente a 1 mililitro), eliminas el factor azar. Una vez que encuentras tu hidratación ideal —normalmente entre el 62% y el 66% para pan blanco— el resultado será idéntico cada semana."
+      ]
+    },
+    {
+      "heading": "Tabla maestra de las 3 recetas base (750 g y 1 kg)",
+      "level": 2,
+      "paragraphs": [
+        "A continuación tienes las tres fórmulas calibradas en gramos para cubetas estándar. El Pan Blanco Diario ofrece miga tierna para tostadas; el Pan Integral Esponjoso combina harina integral con un toque de aceite para evitar que quede denso; y el Pan Francés elimina la grasa y alarga la fermentación para lograr corteza crujiente."
+      ],
+      "table": {
+        "caption": "Fórmulas exactas en gramos para cubetas de 750 g / 1 kg",
+        "headers": [
+          "Ingrediente",
+          "Pan Blanco (750g / 1kg)",
+          "Pan Integral (750g / 1kg)",
+          "Pan Francés (750g / 1kg)"
+        ],
+        "rows": [
+          [
+            "Agua templada (20–24 °C)",
+            "270 g / 350 g",
+            "295 g / 380 g",
+            "280 g / 365 g"
+          ],
+          [
+            "Harina de fuerza blanca",
+            "420 g / 550 g",
+            "150 g / 200 g",
+            "420 g / 550 g"
+          ],
+          [
+            "Harina integral de trigo",
+            "0 g / 0 g",
+            "270 g / 350 g",
+            "0 g / 0 g"
+          ],
+          [
+            "Sal fina",
+            "8 g / 10 g",
+            "8 g / 10 g",
+            "8,5 g / 11 g"
+          ],
+          [
+            "Aceite de oliva o mantequilla",
+            "15 g / 20 g",
+            "18 g / 25 g",
+            "0 g / 0 g"
+          ],
+          [
+            "Azúcar o miel (opcional)",
+            "10 g / 15 g",
+            "12 g / 15 g",
+            "0 g / 0 g"
+          ],
+          [
+            "Levadura seca de panadero",
+            "4 g / 5 g",
+            "4,5 g / 5,5 g",
+            "3 g / 4 g"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El orden de carga correcto según tu modelo de máquina",
+      "level": 2,
+      "paragraphs": [
+        "Existe una regla de oro en panificadoras sin dispensador de levadura (como Moulinex, Cecotec, Lidl o Princess): los líquidos van siempre en el fondo de la cubeta, seguidos de la sal y la grasa en las esquinas, después la harina formando una montaña que cubra todo el líquido y, por último, un pequeño hueco en la cima de la harina donde depositas la levadura seca.",
+        "De este modo, si programas el temporizador diferido para que empiece dentro de ocho horas, la levadura permanece seca y aislada tanto del agua como de la sal, que la inhibiría por ósmosis. La excepción es Panasonic, que recomienda poner primero la levadura en el fondo (salvo los modelos con dispensador en la tapa), luego la harina y al final el agua por encima."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Asómate a la cubeta a los 5 minutos de empezar el amasado. La masa debe formar una bola lisa que despega las paredes. Si ves harina seca en las esquinas, añade 1 cucharada de agua; si está pegajosa como papilla, añade 1 cucharada de harina."
+      }
+    },
+    {
+      "heading": "Ajustes de programa, peso y nivel de tostado",
+      "level": 2,
+      "paragraphs": [
+        "Seleccionar correctamente los botones del panel es tan importante como la receta misma para que la curva térmica coincida con la harina empleada."
+      ],
+      "bullets": [
+        "Pan Blanco Diario: selecciona Programa 1 (Básico/Normal), peso correspondiente (750 g o 1000 g) y tostado Medio.",
+        "Pan Integral Esponjoso: selecciona Programa 3 (Integral/Whole Wheat), que incluye 30 minutos iniciales de precalentamiento para hidratar el salvado, y tostado Medio.",
+        "Pan Francés Crujiente: selecciona Programa 2 (Francés), que dura alrededor de 3h 40min – 4h con fermentación más larga, y elige tostado Oscuro (Dark).",
+        "En verano (más de 26 °C en casa), usa agua fría de nevera y reduce la levadura en 0,5 g para evitar que el pan suba demasiado y se hunda en el centro."
+      ]
+    },
+    {
+      "heading": "Enfriado correcto tras el pitido final",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes el pan dentro de la cubeta en modo mantenimiento de calor durante la hora automática si buscas una corteza firme: la condensación ablandará las paredes en diez minutos. En cuanto termine el horneado, ponte manoplas, saca la cubeta, espera tres minutos a que la estructura se asiente y vuelca el pan sobre una rejilla metálica.",
+        "Deja que pierda todo el vapor interno durante al menos 45 a 60 minutos antes de rebanar con un cuchillo de sierra. Cortar un pan de panificadora recién salido apelmaza la miga caliente y la vuelve gomosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar levadura fresca prensada en lugar de levadura seca?",
+      "answer": "Sí. Multiplica por 3 la cantidad de levadura seca indicada en la tabla (por ejemplo, 4 g de seca equivalen a 12 g de levadura fresca desmenuzada). En ese caso, no uses el temporizador diferido de varias horas."
+    },
+    {
+      "question": "¿Por qué mi pan integral en panificadora sale más bajito que el blanco?",
+      "answer": "Es normal porque el salvado corta parcialmente las cadenas de gluten. Para ganar altura sin usar aditivos químicos, asegúrate de usar al menos un 30% de harina blanca de fuerza en la mezcla como indica nuestra tabla."
+    },
+    {
+      "question": "¿Qué hago si el pan se hunde por el centro justo al empezar a hornear?",
+      "answer": "Es señal inequívoca de sobrefermentación o exceso de agua. Reduce el agua en 15 g o baja la levadura en 1 g en la siguiente horneada, y usa agua más fresca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

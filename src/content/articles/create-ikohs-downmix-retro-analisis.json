@@ -1,0 +1,221 @@
+{
+  "id": 135,
+  "slug": "create-ikohs-downmix-retro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Create Downmix Retro: Análisis de la Amasadora Vintage Económica",
+  "metaDescription": "Probamos la estética retro de Create Downmix: capacidad del bol, gancho amasador, nivel sonoro y para qué frecuencia de horneado sí compensa.",
+  "primaryKeyword": "create downmix retro amasadora",
+  "secondaryKeywords": [
+    "amasadora create ikohs opiniones",
+    "batidora retro economica amazon",
+    "create downmix pan"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): create downmix retro amasadora",
+  "amazonBrandsModels": [
+    "Create Downmix Retro",
+    "Cecotec Cecomixer Merengue 5L",
+    "Smeg SMF03"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Create Downmix Retro",
+    "hydrationOrCapacity": "Bol 5 L (hasta 700 g masa)",
+    "flourOrPower": "1200 W (engranajes)",
+    "skillLevel": "Principiante / Ocasional",
+    "bakingTime": "6 velocidades + Pulse"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Create Downmix Retro ofrece una estética años 50 muy lograda y un bol de acero inoxidable de 5 litros por alrededor de 100–130 €. Funciona bien para bizcochos, merengues y masas blandas de pan ocasionales de hasta 500 g de harina, pero su chasis ligero de plástico ABS y engranajes ruidosos no están pensados para amasados intensivos frecuentes.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Create Downmix Retro frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Potencia declarada",
+      "Material chasis",
+      "Capacidad bol",
+      "Nivel de uso panadero"
+    ],
+    "rows": [
+      [
+        "Create Downmix Retro",
+        "1200 W",
+        "Plástico ABS",
+        "5,0 litros",
+        "Ocasional (masas hasta 500 g harina)"
+      ],
+      [
+        "Cecotec Cecomixer Merengue 5L",
+        "1200 W",
+        "Plástico ABS / Metal",
+        "5,0 litros",
+        "Ocasional / Repostería"
+      ],
+      [
+        "Smeg SMF03",
+        "800 W (transmisión directa)",
+        "Aluminio fundido (9,2 kg)",
+        "4,8 litros",
+        "Frecuente (hasta 750 g harina)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Create Downmix Retro — Amasadora Vintage de 5 Litros",
+      "badge": "🎨 Estética retro económica",
+      "bestFor": "Cocinas con presupuesto ajustado que priorizan diseño vintage y repostería ligera",
+      "categorySpec": "Amasadora planetaria de gama de entrada",
+      "capacityOrSize": "Bol acero inoxidable de 5 L con asa",
+      "powerOrMaterial": "1200 W / Carcasa ABS / 6 velocidades",
+      "priceRange": "95€ – 130€",
+      "keySpecs": [
+        "6 velocidades + función Pulse con mando giratorio lateral",
+        "Bol de acero inoxidable de 5 litros con tapa antisalpicaduras",
+        "Incluye gancho amasador, varilla batidora y pala mezcladora",
+        "Base con ventosas de goma para sujetarse a la encimera"
+      ],
+      "pros": [
+        "Diseño vintage muy atractivo en varios colores pastel a un precio contenido",
+        "Bol amplio de 5 litros con asa cómoda para volcar",
+        "Ligera (unos 4,5 kg) para guardarla y sacarla del armario sin esfuerzo"
+      ],
+      "cons": [
+        "Ruido elevado en velocidades medias y altas por su caja de plástico",
+        "El cabezal vibra y se mueve con masas de pan densas o por encima de 550 g de harina"
+      ],
+      "analysis": "La Create Downmix Retro (antes comercializada bajo la marca Ikohs) entra por los ojos: líneas redondeadas estilo años 50, colores pastel muy cuidados y un precio cuatro veces inferior al de la Smeg SMF03. En repostería —montar claras, hacer masa de bizcocho, crema pastelera o galletas— cumple con nota. Cuando la llevamos al terreno exigente de la panadería, hay que ser honestos con sus límites físicos: aunque la caja anuncia 1200 W, al ser una máquina ligera de 4,5 kg con transmisión por engranajes convencional, el cabezal cabecea cuando amasas más de 500–550 gramos de harina. Si la tratas con cariño (masas hidratadas al 65%–70% en tandas de una sola hogaza y velocidad 1–2), te ahorrará el trabajo sucio inicial sin problemas.",
+      "queryES": "Create Downmix Retro amasadora",
+      "queryUS": "retro stand mixer 5L 1200W"
+    },
+    {
+      "name": "Cecotec Cecomixer Merengue 5L — Alternativa Económica Funcional",
+      "badge": "💶 Mejor relación precio-prestaciones",
+      "bestFor": "Uso mixto económico sin buscar estética retro específica",
+      "categorySpec": "Amasadora planetaria de entrada",
+      "capacityOrSize": "Bol acero inox de 5 L",
+      "powerOrMaterial": "1200 W / 6 velocidades",
+      "priceRange": "75€ – 105€",
+      "keySpecs": [
+        "Motor de 1200 W con 6 niveles de potencia",
+        "Movimiento planetario con 3 accesorios estándar",
+        "Sistema de seguridad contra sobrecalentamiento"
+      ],
+      "pros": [
+        "Suele encontrarse por debajo de los 90 euros en ofertas",
+        "Repuestos fáciles de localizar en España"
+      ],
+      "cons": [
+        "Misma limitación estructural y sonora que la Create",
+        "Acabado estético más sencillo"
+      ],
+      "analysis": "A nivel mecánico y de rendimiento con masas, la Cecotec Cecomixer Merengue 5L juega en la misma liga que la Create Downmix Retro. Si no te importa renunciar a la estética vintage de colores pastel, suele costar entre 15 y 25 euros menos.",
+      "queryES": "Cecotec Cecomixer Merengue 5L",
+      "queryUS": "Cecotec stand mixer 5L"
+    },
+    {
+      "name": "Smeg SMF03 — La Referencia Retro Profesional",
+      "badge": "🏆 Salto real en durabilidad",
+      "bestFor": "Quienes aman el diseño años 50 pero hornean pan todas las semanas",
+      "categorySpec": "Amasadora planetaria de aluminio fundido",
+      "capacityOrSize": "Bol 4,8 L",
+      "powerOrMaterial": "800 W transmisión directa / 9,2 kg",
+      "priceRange": "390€ – 470€",
+      "keySpecs": [
+        "Chasis macizo de aluminio fundido de más de 9 kg",
+        "Motor de transmisión directa mucho más silencioso y estable",
+        "10 velocidades con arranque progresivo"
+      ],
+      "pros": [
+        "Cero vibraciones graves con masas de 1 kg de pan o brioche",
+        "Construcción metálica diseñada para durar muchos años"
+      ],
+      "cons": [
+        "Multiplica por cuatro el precio de la Create Downmix"
+      ],
+      "analysis": "Si quieres la estética retro pero sabes que vas a amasar pan o pizza cada semana sin descanso, la Smeg SMF03 justifica su precio en peso metálico, estabilidad y silencio frente a las opciones económicas de plástico ABS.",
+      "queryES": "Smeg SMF03 amasadora",
+      "queryUS": "Smeg SMF03 stand mixer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vatios de etiqueta (1200 W) frente a par motor real",
+      "level": 2,
+      "paragraphs": [
+        "Es uno de los puntos que más confunde al comprador primerizo: ¿cómo es posible que una Create Downmix de 110 € anuncie 1200 W y una KitchenAid de 500 € anuncie 300 W? La respuesta está en cómo se mide la potencia y en el tipo de motor.",
+        "Los motores universales de escobillas con caja reductora (como el de la Create) declaran el pico eléctrico máximo antes de bloquearse, pero pierden mucha energía en fricción, calor y ruido dentro de los engranajes. En la práctica, su fuerza útil para empujar una masa dura de pan es inferior a la de un motor de transmisión directa metálico, y por eso no conviene forzarla con tandas grandes."
+      ]
+    },
+    {
+      "heading": "Cómo sacar el máximo partido a la Create Downmix en panadería",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no es una máquina de obrador, puedes hacer panes caseros excelentes con la Create Downmix Retro si adaptas tu técnica a la física de la máquina y evitas castigar sus engranajes."
+      ],
+      "bullets": [
+        "Limita la carga a un máximo de 500 gramos de harina por tanda (aproximadamente una hogaza de 850 g).",
+        "Aplica una autólisis previa de 30 minutos (mezclar solo harina y agua a mano y dejar reposar) antes de encender el gancho: el gluten ya estará parcialmente hidratado y la máquina hará la mitad de esfuerzo.",
+        "Trabaja siempre en velocidad 1 o 2; subir a velocidad 4–6 con el gancho solo calienta el motor y hace vibrar el cabezal.",
+        "Usa amasado por intervalos: amasa 4 minutos, deja reposar 5 minutos para que el motor descanse y el gluten se relaje, y amasa otros 3 minutos."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si el gancho de la Create deja algo de harina en el fondo del bol de 5 litros con recetas pequeñas, para la máquina a los 30 segundos, rasca el fondo con una lengua de silicona y reanuda; evitarás forzar los primeros giros."
+      }
+    },
+    {
+      "heading": "Ruido, ventosas y materiales del bol y accesorios",
+      "level": 2,
+      "paragraphs": [
+        "Al contar con una carcasa ligera de plástico ABS, el sonido del motor no queda amortiguado como en las amasadoras de hierro o aluminio fundido. En velocidad 1–2 el ruido es tolerable para una conversación en la cocina, pero a partir de la velocidad 4 resulta bastante ruidosa (en torno a 75–80 dB), algo habitual en toda esta gama de precios.",
+        "Las ventosas inferiores sujetan bien la máquina sobre encimeras lisas de granito, silestone o madera barnizada, evitando que se desplace. Eso sí, recuerda lavar el gancho amasador y la pala mezcladora a mano con agua tibia y jabón suave, ya que su aleación metálica se mancha y oscurece si entra en el lavavajillas."
+      ]
+    },
+    {
+      "heading": "Para qué tipo de horneado sí compensa (y para cuál no)",
+      "level": 2,
+      "paragraphs": [
+        "La Create Downmix Retro brilla como ayudante versátil de repostería: bizcochos, magdalenas, masa de crepes, nata montada, merengues y masas de pizza o focaccia hidratadas hechas una o dos veces al mes. También es una gran aliada si estás probando si te gusta hacer pan en casa antes de invertir 400 o 700 euros en una máquina pesada.",
+        "En cambio, si haces dos kilos de pan integral cada domingo o amasas bagels secos al 52% de hidratación, la holgura de la bisagra del cabezal acabará pasándote factura en pocos meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica: ¿deberías comprar la Create Downmix Retro?",
+    "paragraphs": [
+      "Compra la Create Downmix Retro si buscas una amasadora bonita que no desentone en tu cocina, tienes un presupuesto máximo de 120–130 euros y tu uso principal será repostería de fin de semana junto con alguna hogaza o masa de pizza ocasional de medio kilo de harina.",
+      "Si tu prioridad absoluta es el pan frecuente y no te importa renunciar al look retro, por un poco más de presupuesto tienes máquinas más sólidas mecánicamente como la Bosch MUM5, y si quieres diseño retro sin límites de potencia para pan, tendrás que dar el salto a la Smeg SMF03."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta masa de pan soporta la Create Downmix Retro sin sufrir?",
+      "answer": "Lo recomendable para cuidar sus engranajes es no superar los 500 g de harina (unos 800–850 g de masa total) con hidrataciones mínimas del 62%."
+    },
+    {
+      "question": "¿Los accesorios de la Create Downmix se pueden meter en el lavavajillas?",
+      "answer": "El bol de acero inoxidable y la tapa antisalpicaduras sí, pero el gancho amasador y la pala plana de aleación deben lavarse a mano para que no pierdan su recubrimiento ni suelten óxido gris."
+    },
+    {
+      "question": "¿Tiene puerto frontal para picadora de carne o rodillos de pasta?",
+      "answer": "No. A diferencia de KitchenAid o Smeg, la Create Downmix Retro es una batidora-amasadora cerrada sin toma de fuerza externa para accesorios adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

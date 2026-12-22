@@ -1,0 +1,223 @@
+{
+  "id": 234,
+  "slug": "pan-ajo-romero-aceitunas-masa-madre-inclusiones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Pan de Aceitunas Negras, Ajo Asado y Romero: Reglas para Inclusiones",
+  "metaDescription": "Cuándo laminar aceitunas escurridas, queso curado o hierbas frescas sin romper el gluten ni desequilibrar el porcentaje de sal de tu hogaza.",
+  "primaryKeyword": "receta pan aceitunas romero masa madre",
+  "secondaryKeywords": [
+    "como integrar inclusiones laminado",
+    "porcentaje aceitunas queso pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan aceitunas romero masa madre",
+  "amazonBrandsModels": [
+    "Lodge Combo Cooker LCC3",
+    "Bulka Banneton Pulpa Madera Ovalado"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Panes con inclusiones",
+    "hydrationOrCapacity": "75% hidratación base",
+    "flourOrPower": "Hasta 25% inclusiones totales",
+    "skillLevel": "Intermedio",
+    "bakingTime": "45 min en olla a 240 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para integrar aceitunas negras, ajo asado y romero en un pan de masa madre sin rasgar el gluten ni quedar con miga húmeda, debes secar las aceitunas sobre papel absorbente, limitar las inclusiones húmedas al 20–25% del peso de la harina e incorporarlas mediante laminado en mesa tras el primer tercio de la fermentación en bloque.",
+  "products": [
+    {
+      "name": "Lodge Combo Cooker LCC3 — Olla de Hierro Fundido 3,2 Quart",
+      "badge": "🏆 Cocción Limpia para Inclusiones",
+      "bestFor": "Hornear hogazas aromáticas sin que el ajo asado o las aceitunas se quemen por fuera",
+      "categorySpec": "Olla baja + tapa-sartén de hierro fundido",
+      "capacityOrSize": "26 cm de diámetro | 3 litros útiles",
+      "powerOrMaterial": "Hierro fundido precurado",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Base plana fácil de cargar con el pan boca abajo desde la tapa",
+        "Retención térmica ideal para vapor inicial de 20 minutos",
+        "Evita que las hierbas expuestas en la corteza se carbonicen rápido",
+        "Limpieza sencilla en seco si cae aceite o jugo de aceituna"
+      ],
+      "pros": [
+        "La tapa cubierta protege el ajo y el romero en la primera mitad del horneado",
+        "Altura muy cómoda para no quemarse al bajar la masa",
+        "Corteza crujiente que contrasta con los tropezones jugosos"
+      ],
+      "cons": [
+        "Si un trozo de ajo asado toca el hierro desnudo puede pegarse un poco (usa bread sling)",
+        "Peso elevado"
+      ],
+      "analysis": "Los panes con inclusiones ricas en azúcares o aceites (como el ajo asado o las aceitunas negras) tienden a dorarse y quemarse mucho más rápido en horno abierto. Hornear dentro de la Lodge Combo Cooker LCC3 mantiene una atmósfera saturada de vapor durante los primeros 20 minutos para que la hogaza crezca sin tostar las inclusiones antes de tiempo, logrando una miga muy aromática y una corteza equilibrada.",
+      "queryES": "Lodge Combo Cooker LCC3",
+      "queryUS": "Lodge Combo Cooker LCC3"
+    },
+    {
+      "name": "Bulka Banneton Pulpa Madera Ovalado — Cesto de Celulosa Prensada",
+      "badge": "🌲 Despegado Seguro con Tropezones",
+      "bestFor": "Fermentar masas con inclusiones húmedas sin que las aceitunas se peguen al cesto",
+      "categorySpec": "Banneton alemán de pulpa de madera",
+      "capacityOrSize": "26 x 14 cm (para masas de 750–1.000 g)",
+      "powerOrMaterial": "Pulpa de madera prensada biodegradable",
+      "priceRange": "20 € – 27 €",
+      "keySpecs": [
+        "Absorbe la humedad superficial que sueltan las aceitunas",
+        "Superficie continua sin rendijas donde se enganchen los trozos",
+        "Mantiene la temperatura estable en fermentación fría",
+        "No requiere funda de tela"
+      ],
+      "pros": [
+        "Evita que los trozos de ajo o aceituna se queden atrapados en surcos de ratán",
+        "Desmolde limpio tras 14 horas de nevera",
+        "Secado rápido en el horno apagado"
+      ],
+      "cons": [
+        "No se puede lavar con agua ni jabón",
+        "Más rígido y delicado ante caídas fuertes"
+      ],
+      "analysis": "Cuando añades aceitunas o queso en una hogaza, siempre aparece algún tropezón cerca de la piel exterior que suelta humedad durante la noche en nevera. En un ratán sin funda, esa humedad suele pegar la masa a las cañas; en el Bulka de pulpa de madera prensada, el material absorbe el exceso líquido de manera uniforme y libera el batard entero de un solo golpe.",
+      "queryES": "Bulka banneton pulpa madera ovalado",
+      "queryUS": "Bulka wood pulp banneton oval"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula equilibrada y porcentajes seguros para inclusiones",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al preparar un pan relleno es pasarse de cantidad o echar aceitunas directamente del bote cargadas de salmuera. Tanto la sal de las aceitunas como el agua residual alteran el equilibrio osmótico de la masa madre y debilitan la malla de gluten.",
+        "Como regla general de obrador, mantén las inclusiones totales entre un 15% y un 25% respecto al peso de la harina, y reduce ligeramente la sal añadida si incorporas aceitunas curadas o quesos salados."
+      ],
+      "table": {
+        "caption": "Fórmula en gramos para 1 hogaza aromática de ~980 g",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "% panadero",
+          "Preparación previa obligatoria"
+        ],
+        "rows": [
+          [
+            "Harina panificable / T65",
+            "400 g",
+            "80%",
+            "Base elástica"
+          ],
+          [
+            "Harina integral o T80",
+            "100 g",
+            "20%",
+            "Aporte rústico que combina con romero"
+          ],
+          [
+            "Agua",
+            "375 g",
+            "75%",
+            "Reservar 25 g para ajustar"
+          ],
+          [
+            "Masa madre activa (100%)",
+            "100 g",
+            "20%",
+            "Refrescada 4–5 h antes"
+          ],
+          [
+            "Sal fina",
+            "9 g",
+            "1,8%",
+            "Reducida del 2% por la sal de la aceituna"
+          ],
+          [
+            "Aceitunas negras sin hueso",
+            "75 g",
+            "15%",
+            "Cortadas en mitades y secadas en papel"
+          ],
+          [
+            "Ajo asado (dientes confitados)",
+            "35 g",
+            "7%",
+            "Asado 35 min a 190 °C en papel aluminio"
+          ],
+          [
+            "Romero fresco picado",
+            "6 g",
+            "1,2%",
+            "Solo hojas tiernas picadas finas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué nunca debes añadir las aceitunas durante el amasado inicial",
+      "level": 2,
+      "paragraphs": [
+        "Si mezclas las aceitunas negras y el ajo asado desde el minuto cero con el amasado, los trozos sólidos rompen las hebras de gluten antes de que puedan enlazarse y, además, el batido mecánico tiñe toda la miga de un color grisáceo poco atractivo mientras deshace el ajo en una pasta.",
+        "En su lugar, realiza el amasado y la primera hora de fermentación en bloque con la masa limpia. Una vez que el gluten ya está desarrollado y ha ganado elasticidad, es el momento técnico perfecto para introducir las inclusiones mediante laminado."
+      ]
+    },
+    {
+      "heading": "La técnica del laminado paso a paso para distribuir sin romper",
+      "level": 2,
+      "paragraphs": [
+        "A los 60 minutos de iniciar la fermentación en bloque, pulveriza ligeramente la encimera con agua (no uses harina, porque crearía capas secas dentro de la miga) y vuelca la masa con suavidad. Con las manos húmedas, estira la masa desde el centro hacia los bordes formando un rectángulo fino y casi translúcido de unos 45 x 35 cm, levantando un poco los bordes para que no se peguen."
+      ],
+      "bullets": [
+        "Reparte dos tercios de las aceitunas secas, los dientes de ajo asado enteros o partidos y el romero picado sobre toda la superficie estirada.",
+        "Dobla un tercio lateral hacia el centro, coloca el tercio restante de inclusiones encima de ese pliegue y cubre con el otro tercio como un tríptico.",
+        "Enrolla el rectángulo estrecho resultante sobre sí mismo con suavidad y colócalo de vuelta en el bol de fermentación."
+      ],
+      "callout": {
+        "label": "Truco de Obrador",
+        "text": "Si usas ajo asado al horno (en lugar de ajo crudo), su sabor se vuelve dulce y mantecoso sin liberar compuestos azufrados (alicina) que frenan a las levaduras de la masa madre."
+      }
+    },
+    {
+      "heading": "Formado cuidadoso y horneado para evitar quemar los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Tras el laminado, realiza un par de pliegues tipo coil fold muy suaves separados por 35 minutos y deja terminar la fermentación en bloque hasta que la masa haya crecido un 60%. Al formar el batard o la boule, intenta que los dientes de ajo asado no queden asomando justo por la piel exterior; empújalos hacia dentro con el dedo y cierra el hueco pellizcando la masa.",
+        "Después de 12–14 horas de fermentación en frío a 4 °C, vuelca la pieza, greña con decisión evitando cortar justo encima de una aceituna dura y hornea en olla tapada 20 minutos a 245 °C y otros 23–25 minutos destapada a 215 °C."
+      ]
+    },
+    {
+      "heading": "Variaciones rápidas con otros ingredientes (queso, nueces, tomate seco)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez dominada la regla del 20–25% en el laminado, puedes aplicar exactamente la misma estructura a otras combinaciones clásicas: queso curado en dados de 8 mm (nunca rallado fino, que se funde y apelmaza la miga) con nueces tostadas, o tomate seco rehidratado y bien escurrido con orégano y piñones.",
+        "Ten siempre en cuenta el aporte de humedad y sal de cada ingrediente: si usas tomates secos en aceite, escúrrelos sobre papel absorbente una hora antes; si añades queso azul o feta salado, baja la sal de la fórmula base del 2% al 1,5%."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar ajo crudo picado en lugar de ajo asado?",
+      "answer": "No es recomendable en cantidades altas: el ajo crudo contiene alicina, un compuesto antimicrobiano natural que ralentiza la fermentación y deja un sabor picante agresivo tras hornearse. Asar una cabeza entera envuelta en aluminio 35 minutos a 190 °C lo vuelve dulce y seguro para la masa."
+    },
+    {
+      "question": "¿Por qué quedan huecos grandes alrededor de las aceitunas al cortar el pan?",
+      "answer": "Ocurre cuando las aceitunas están húmedas por fuera: la salmuera impide que la masa se adhiera a la fruta y el vapor genera una cavidad alrededor. Sécalas bien con papel de cocina antes de laminar."
+    },
+    {
+      "question": "¿El romero seco sirve igual que el romero fresco?",
+      "answer": "Sirve, pero usa la mitad de cantidad (unos 3 g) e hidrátalo 10 minutos en una cucharadita de aceite de oliva o agua tibia antes de incorporarlo, para que las agujas secas no pinchen la malla de gluten ni se quemen en la corteza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

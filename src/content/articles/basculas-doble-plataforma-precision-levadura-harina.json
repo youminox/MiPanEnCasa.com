@@ -1,0 +1,249 @@
+{
+  "id": 201,
+  "slug": "basculas-doble-plataforma-precision-levadura-harina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Básculas de Doble Plataforma (0.01 g + 5 kg) para Levadura y Harina",
+  "metaDescription": "Ventajas de usar una báscula dual o combinar una de 5 kg con una micro-báscula de 0.01 g para dosificar levadura instantánea, malta y sal al miligramo.",
+  "primaryKeyword": "bascula doble plataforma panaderia",
+  "secondaryKeywords": [
+    "balanza 0.01g levadura y 5kg harina",
+    "bascula precision micro gramos pan"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): bascula doble plataforma panaderia",
+  "amazonBrandsModels": [
+    "Salter Dual Platform Scale",
+    "My Weigh KD-8000",
+    "Micro-Báscula Digital 0.01 g Bolsillo"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Básculas duales y micro-gramo",
+    "hydrationOrCapacity": "5 kg–8 kg + 0,01 g–0,1 g",
+    "flourOrPower": "Acero inox / Pilas AAA o USB",
+    "skillLevel": "Intermedio a Avanzado",
+    "bakingTime": "Dosificación al miligramo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas de cocina normales de 5 kg suelen ignorar los primeros 2 o 3 gramos de levadura seca o malta diastásica. Una báscula de doble plataforma como la Salter Dual combina un plato grande de 5 kg con un microplato de precisión, aunque combinar una báscula robusta como la My Weigh KD-8000 con una micro-báscula de bolsillo de 0,01 g ofrece mayor durabilidad y precisión real.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones de pesaje dual para harina y microingredientes",
+    "headers": [
+      "Equipo / Combinación",
+      "Capacidad máx.",
+      "Resolución mínima",
+      "Alimentación",
+      "Recomendación de uso"
+    ],
+    "rows": [
+      [
+        "Salter Dual Platform Scale",
+        "5 kg (grande) / 500 g (pequeña)",
+        "1 g / 0,1 g",
+        "Pilas AAA",
+        "Todo en un solo cuerpo compacto"
+      ],
+      [
+        "My Weigh KD-8000 + Micro-báscula 0,01 g",
+        "8 kg + 500 g",
+        "1 g + 0,01 g",
+        "Adaptador AC + AAA",
+        "Combo más preciso y duradero en obrador"
+      ],
+      [
+        "Micro-Báscula Digital 0,01 g Bolsillo",
+        "200 g – 500 g",
+        "0,01 g",
+        "Pilas AAA / USB",
+        "Levadura, malta diastásica, ácido ascórbico"
+      ],
+      [
+        "Báscula Dual Genérica 10 kg + 0,01 g",
+        "10 kg / 500 g",
+        "1 g / 0,01 g",
+        "USB recargable / AAA",
+        "Opción económica dual para presupuestos bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Salter Dual Platform Scale — Dos básculas en una sola base compacta",
+      "badge": "⚖️ Mejor Todo en Uno",
+      "bestFor": "Panaderos con poco espacio que quieren pesar harina (5 kg) y levadura (0,1 g) en un aparato",
+      "categorySpec": "Báscula digital de cocina con doble plataforma independiente",
+      "capacityOrSize": "Plataforma grande 5 kg (1 g) + Plataforma pequeña 500 g (0,1 g)",
+      "powerOrMaterial": "Acero inoxidable cepillado con doble pantalla LCD",
+      "priceRange": "42 € – 58 € / $45 – $65",
+      "keySpecs": [
+        "Dos sensores de carga independientes en el mismo chasis",
+        "Permite pesar agua y harina a la izquierda y sal/levadura a la derecha",
+        "Función tara independiente en ambas plataformas",
+        "Superficie lisa de acero fácil de limpiar tras enharinar"
+      ],
+      "pros": [
+        "Ahorra sacar dos básculas distintas en cada receta",
+        "Lectura simultánea muy cómoda al preparar prefermentos",
+        "Marca británica con buena reputación en calibración"
+      ],
+      "cons": [
+        "Resolución de 0,1 g (no 0,01 g) en la plataforma pequeña",
+        "Si se estropea una pantalla o cae agua dentro, pierdes ambas funciones"
+      ],
+      "analysis": "La Salter Dual Platform resuelve de un plumazo el mayor punto ciego de las básculas domésticas convencionales: cuando haces un poolish o una biga con apenas 0,3 g de levadura seca instantánea, una báscula estándar de 1 g simplemente marca cero hasta que ya te has pasado. Su segunda plataforma de 500 g con saltos de 0,1 g lee con soltura desde 0,2 g, mientras la plataforma principal de 5 kg soporta boles grandes de amasado. Es la solución más limpia si no quieres tener varios cacharros en el cajón.",
+      "queryES": "Salter Dual Platform Scale bascula",
+      "queryUS": "Salter Dual Platform Kitchen Scale"
+    },
+    {
+      "name": "My Weigh KD-8000 — El tanque de 8 kg para harina y agua sin autoapagado molesto",
+      "badge": "🏆 Mejor Báscula Principal",
+      "bestFor": "Pesar lotes grandes de harina, agua y masa madre con porcentaje panadero integrado",
+      "categorySpec": "Báscula panadera profesional de sobremesa",
+      "capacityOrSize": "Capacidad 8.000 g (resolución 1 g) / Plato amplio inox",
+      "powerOrMaterial": "Adaptador de corriente incluido o pilas AA",
+      "priceRange": "55 € – 75 € / $49 – $68",
+      "keySpecs": [
+        "Capacidad hasta 8 kg ideal para tandas dobles o boles pesados",
+        "Modo porcentaje panadero integrado",
+        "Escudo protector abatible contra salpicaduras de harina",
+        "Opción de desactivar el autoapagado rápido"
+      ],
+      "pros": [
+        "Respuesta instantánea sin retardo al verter agua",
+        "Aguanta años de polvo de harina gracias a la cubierta protectora",
+        "No se apaga en medio de una autólisis si usas adaptador de red"
+      ],
+      "cons": [
+        "Resolución de 1 g: necesita micro-báscula aparte para <2 g",
+        "Ocupa más espacio que una báscula plana fina"
+      ],
+      "analysis": "Aunque no es una báscula dual por sí sola, la My Weigh KD-8000 es la pareja perfecta para cualquier micro-báscula de 0,01 g. Su capacidad de 8 kilos permite poner encima un bol pesado de cerámica o el vaso de la amasadora lleno de masa sin acercarse al límite, y su función para desactivar el autoapagado evita la frustración de perder la tara mientras buscas un ingrediente.",
+      "queryES": "My Weigh KD-8000 bascula",
+      "queryUS": "My Weigh KD-8000 baker scale"
+    },
+    {
+      "name": "Micro-Báscula Digital 0,01 g de Bolsillo — Precisión al miligramo por menos de 15 €",
+      "badge": "🔬 Imprescindible para Levadura y Malta",
+      "bestFor": "Pesar 0,2 g de levadura para poolish, 2,5 g de malta diastásica o 0,5 g de ácido ascórbico",
+      "categorySpec": "Balanza de precisión portátil con tapa protectora",
+      "capacityOrSize": "500 g máximo / Resolución 0,01 g",
+      "powerOrMaterial": "Plataforma de acero inoxidable / Pilas AAA o USB",
+      "priceRange": "11 € – 18 € / $10 – $16",
+      "keySpecs": [
+        "Resolución real de 0,01 gramos (centésima de gramo)",
+        "Tapa rígida abatible que sirve también como platillo de pesaje",
+        "Pantalla LCD retroiluminada de lectura clara",
+        "Tamaño bolsillo para guardar en cualquier cajón"
+      ],
+      "pros": [
+        "Detecta al instante una pizca de 0,15 g de levadura seca",
+        "Cuesta menos de 18 euros y multiplica la precisión de tus recetas",
+        "Fácil de calibrar con pesa patrón si hace falta"
+      ],
+      "cons": [
+        "Sensible a corrientes de aire (cerrar ventana o extractor al usarla)",
+        "Solo admite cargas ligeras hasta 500 g"
+      ],
+      "analysis": "En panadería moderna con prefermentos largos (poolish, biga o masa directa retardada 48 h en nevera), la dosis de levadura seca instantánea suele situarse entre 0,2 g y 0,8 g. Ninguna báscula doméstica de 5 kg puede medir esa cifra con fiabilidad. Añadir una micro-báscula de bolsillo de 0,01 g a tu equipo cuesta apenas 14 euros y elimina por completo los fallos por sobrefermentación en prefermentos nocturnos.",
+      "queryES": "bascula digital precision 0.01g bolsillo",
+      "queryUS": "digital pocket scale 0.01g"
+    },
+    {
+      "name": "Báscula Dual Genérica 10 kg + 0,01 g — Alternativa económica de doble plato",
+      "badge": "💶 Opción Dual Económica",
+      "bestFor": "Quienes buscan 0,01 g y 10 kg en un solo cuerpo con presupuesto ajustado",
+      "categorySpec": "Báscula digital dual de cocina con carga USB",
+      "capacityOrSize": "10 kg (1 g) + 500 g (0,01 g)",
+      "powerOrMaterial": "Acero inox y ABS / Batería recargable USB",
+      "priceRange": "24 € – 36 € / $25 – $38",
+      "keySpecs": [
+        "Plataforma principal hasta 10 kg y microplato de 0,01 g",
+        "Doble pantalla o pantalla combinada simultánea",
+        "Batería recargable por cable USB-C",
+        "Función de suma total para pesar ingredientes en ambas zonas"
+      ],
+      "pros": [
+        "Precio muy competitivo para tener 0,01 g reales en formato dual",
+        "Sin dependencia de pilas desechables",
+        "Formato plano fácil de guardar vertical"
+      ],
+      "cons": [
+        "Control de calidad más irregular que Salter o My Weigh",
+        "Platos algo más pequeños cuando usas boles anchos"
+      ],
+      "analysis": "En Amazon proliferan básculas duales recargables por USB que integran un sensor de 10 kg y otro de 0,01 g por alrededor de 30 euros. Aunque su construcción plástica y su respuesta al goteo de agua no alcanzan la robustez de una My Weigh KD-8000, cumplen muy bien si buscas probar el flujo de trabajo dual con poca inversión inicial.",
+      "queryES": "bascula cocina doble plataforma 0.01g",
+      "queryUS": "dual platform kitchen scale 0.01g"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las básculas de 5 kg mienten en los primeros 3 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Toda celda de carga tiene un umbral de histéresis o 'zona muerta' en el inicio de su escala para evitar que las vibraciones de la mesa hagan bailar los números. En una báscula diseñada para soportar 5.000 gramos con saltos de 1 gramo, es completamente normal que los primeros 2 o 3 gramos que caen lentamente no muevan el cero de la pantalla.",
+        "Cuando estás pesando 500 g de harina, un error de 2 gramos no importa (apenas un 0,4%). Pero cuando estás pesando 0,5 g de levadura instantánea para un poolish o 2,5 g de malta diastásica, ese margen de error oculto puede triplicar la dosis real y provocar que tu prefermento colapse antes de amanecer."
+      ],
+      "callout": {
+        "label": "Truco Sin Micro-báscula",
+        "text": "Si aún no tienes báscula de 0,1 g o 0,01 g, pon un vaso con 50 g de harina sobre tu báscula normal antes de tarar a cero; al sacar la celda de carga de su zona muerta inicial, leerá con algo más de sensibilidad los gramos pequeños."
+      }
+    },
+    {
+      "heading": "Báscula dual integrada vs combo de dos básculas separadas",
+      "level": 2,
+      "paragraphs": [
+        "Decidir entre una báscula doble plataforma (como la Salter Dual) y comprar por separado una báscula principal robusta más una micro-báscula de bolsillo depende de cómo trabajes en la cocina."
+      ],
+      "bullets": [
+        "Ventaja de la báscula dual integrada: ocupa un único hueco en el cajón, siempre tienes las dos escalas a la vista y no buscas pilas en dos aparatos distintos.",
+        "Ventaja del combo separado (KD-8000 + bolsillo 0,01 g): mayor capacidad en el plato grande (8 kg vs 5 kg), precisión real de 0,01 g (no solo 0,1 g) y si se moja o golpea una, la otra sigue funcionando.",
+        "En costes totales, una báscula principal fiable + una micro-báscula de 0,01 g suele salir prácticamente al mismo precio que una dual de marca reconocida."
+      ]
+    },
+    {
+      "heading": "Qué ingredientes de panadería exigen precisión de 0,01 g o 0,1 g",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta usar la micro-báscula para todo; resérvala exclusivamente para los aditivos y fermentos donde una variación de medio gramo cambia el comportamiento de la masa: levadura seca instantánea en prefermentos largos (0,2–0,8 g), malta diastásica (2–5 g), ácido ascórbico o vitamina C (0,1–0,3 g) y sal en micro-lotes de masa madre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sistema de pesaje panadero en Amazon",
+    "paragraphs": [
+      "Si prefieres minimalismo en la encimera y quieres resolver todo en un único aparato bien calibrado, la Salter Dual Platform Scale es la opción dual integrada más fiable para pesar harina hasta 5 kg y sal o levadura al 0,1 g.",
+      "Sin embargo, si horneas con frecuencia prefermentos largos (biga, poolish, pizza napolitana de 48 horas) donde necesitas medir 0,25 g exactos de levadura, la combinación más inteligente y duradera es invertir en una My Weigh KD-8000 para la masa principal y sumar una micro-báscula digital de bolsillo de 0,01 g por menos de 15 euros. Tendrás precisión de laboratorio y un equipo preparado para durar años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es necesaria una precisión de 0,01 g o basta con 0,1 g para hacer pan?",
+      "answer": "Para la mayoría de recetas caseras, 0,1 g ya es suficiente para dosificar levadura seca y malta con seguridad. La escala de 0,01 g resulta especialmente útil para pizza napolitana de 48–72 h o bigas donde se usan dosis de 0,15 g a 0,4 g."
+    },
+    {
+      "question": "¿Por qué bailan los números en una báscula de 0,01 g?",
+      "answer": "Porque es tan sensible que detecta corrientes de aire del extractor, el ventilador o vibraciones de la encimera. Apóyala sobre una superficie firme y baja la tapa transparente tras pesar."
+    },
+    {
+      "question": "¿Puedo usar un bol pesado de vidrio o cerámica en la plataforma de 0,01 g?",
+      "answer": "No. Su límite suele ser 200 g o 500 g totales. Pesa los microingredientes en un vasito ligero de plástico, papel de hornear o la propia tapa de la micro-báscula."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

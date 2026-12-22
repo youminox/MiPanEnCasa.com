@@ -1,0 +1,222 @@
+{
+  "id": 300,
+  "slug": "caputo-fioreglut-vs-schar-mix-pan-b",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Caputo Fioreglut vs Schär Mix Pan (Mix B): Comparativa Sin Gluten",
+  "metaDescription": "Enfrentamos las dos harinas panificables sin gluten más buscadas en Amazon: ingredientes, almidón de trigo deglutinado, hidratación y miga final.",
+  "primaryKeyword": "caputo fioreglut vs schar mix b",
+  "secondaryKeywords": [
+    "mejor harina pan sin gluten fioreglut o schar",
+    "almidon trigo sin gluten fioreglut"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): caputo fioreglut vs schar mix b",
+  "amazonBrandsModels": [
+    "Caputo Fioreglut Sin Gluten",
+    "Schär Mix Pan Mix B"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Preparados Sin Gluten",
+    "hydrationOrCapacity": "80-85 % vs 75-80 %",
+    "flourOrPower": "Trigo Deglutinado vs Maíz/Arroz",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Horneado 40-50 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Caputo Fioreglut logra una miga mucho más elástica, húmeda y cercana al pan artesanal de trigo gracias al almidón de trigo deglutinado, siendo superior para hogazas rústicas, baguettes y pizzas (apta para celíacos <20 ppm, pero no para alérgicos al trigo). Schär Mix Pan (Mix B) es 100 % libre de trigo, más económica y muy fiable en panificadora automática y pan de molde tierno.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Caputo Fioreglut vs Schär Mix Pan (Mix B)",
+    "headers": [
+      "Criterio",
+      "Caputo Fioreglut Sin Gluten",
+      "Schär Mix Pan (Mix B)"
+    ],
+    "rows": [
+      [
+        "Ingrediente base principal",
+        "Almidón de trigo deglutinado, patata, arroz",
+        "Almidón de maíz, harina de arroz, lentejas"
+      ],
+      [
+        "Apta para enfermedad celíaca (<20 ppm)",
+        "Sí (certificada)",
+        "Sí (certificada)"
+      ],
+      [
+        "Apta para alergia al trigo",
+        "No (contiene trigo deglutinado)",
+        "Sí (100 % libre de trigo)"
+      ],
+      [
+        "Hidratación recomendada",
+        "80 % - 85 % (400-425 g agua / 500 g)",
+        "75 % - 80 % (375-400 g agua / 500 g)"
+      ],
+      [
+        "Textura y sabor de la miga",
+        "Elástica, alveolada y sabor neutro de pan",
+        "Tierna, algo más compacta y ligeramente dulce"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "6,50 € - 8,50 € / kg",
+        "4,50 € - 6,00 € / kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Caputo Fioreglut Sin Gluten — El Referente Italiano de Obrador",
+      "badge": "🏆 Mejor textura y sabor artesanal",
+      "bestFor": "Hogazas en olla de hierro, focaccias, chapatas y pizzas sin gluten de corteza crujiente",
+      "categorySpec": "Preparado panificable italiano sin gluten",
+      "capacityOrSize": "Bolsa de 1 kg (disponible en packs)",
+      "powerOrMaterial": "Almidón de trigo deglutinado, almidón de patata, harina de arroz, psyllium, guar",
+      "priceRange": "6,50 € - 8,50 € / kg",
+      "keySpecs": [
+        "Certificada sin gluten (<20 ppm) bajo normativa europea",
+        "Contiene fibra de psyllium y goma guar integradas para alta elasticidad",
+        "Sube con fuerza en horno de piedra u olla de hierro logrando buena greña",
+        "Miga flexible al día siguiente sin desmoronarse al doblar la rebanada"
+      ],
+      "pros": [
+        "Sabor y aroma prácticamente indistinguibles de un buen pan blanco tradicional",
+        "Corteza dorada, fina y crujiente sin aspecto polvoriento",
+        "Permite trabajar masas de pizza que se estiran a mano sin romperse"
+      ],
+      "cons": [
+        "Contiene almidón de trigo deglutinado (prohibida si tienes alergia al trigo)",
+        "Cuesta alrededor de un 35-40 % más por kilo que la Schär Mix B"
+      ],
+      "analysis": "Caputo Fioreglut es el producto que reconcilia a muchas personas celíacas con el placer de comer una buena hogaza o una pizza napolitana de borde aireado. Su ventaja reside en la química del almidón de trigo deglutinado: conserva las propiedades de gelatinización y retrogradación del trigo real sin la proteína tóxica del gluten. Al hidratarla al 82 %, forma una masa dócil que mantiene la tensión al hornearse sobre piedra o en cocotte, regalando una miga sedosa y elástica.",
+      "queryES": "Caputo Fioreglut 1 kg",
+      "queryUS": "Caputo Fioreglut Gluten Free Flour"
+    },
+    {
+      "name": "Schär Mix Pan (Mix B) — El Estándar Seguro y Económico",
+      "badge": "🛡️ 100 % libre de trigo y muy estable",
+      "bestFor": "Pan de molde diario, panecillos tiernos y programas sin gluten en panificadora",
+      "categorySpec": "Preparado panificable sin gluten ni trigo",
+      "capacityOrSize": "Paquete de 1 kg",
+      "powerOrMaterial": "Almidón de maíz, harina de arroz, harina de lentejas, HPMC, psyllium",
+      "priceRange": "4,50 € - 6,00 € / kg",
+      "keySpecs": [
+        "Libre de gluten, trigo, lactosa, leche y huevo",
+        "Incluye harina de lentejas y fibra vegetal para aportar color y proteína",
+        "Muy estable en los ciclos automáticos de panificadoras (Panasonic, Moulinex, Cecotec)",
+        "Fácil de conseguir en multipacks económicos"
+      ],
+      "pros": [
+        "Seguridad total también para alérgicos a las proteínas del trigo",
+        "Más económica por kilo para consumo familiar diario",
+        "Requiere poca técnica: mezclar, volcar al molde, fermentar y hornear"
+      ],
+      "cons": [
+        "Miga más cercana al pan de molde industrial que a una hogaza rústica",
+        "Al segundo día pierde elasticidad y pide tostador para recuperar ternura"
+      ],
+      "analysis": "Schär Mix B (Mix Pan) es la apuesta segura cuando prima la practicidad diaria, el presupuesto y la ausencia total de trazas o proteínas de trigo. Su fórmula a base de almidón de maíz y arroz enriquecida con harina de lentejas funciona como un reloj en moldes rectangulares y en el programa sin gluten de cualquier panificadora automática. Aunque no alcanza el alveolado ni la corteza rústica de Fioreglut, hace unos panes de molde tiernos y regulares estupendos para los desayunos de toda la semana.",
+      "queryES": "Schar Mix Pan B 1kg",
+      "queryUS": "Schar Mix B Bread Mix"
+    },
+    {
+      "name": "Panificadora Panasonic SD-YR2550SXE — El Complemento Ideal para Pan Sin Gluten",
+      "badge": "🍞 Horneado sin esfuerzo",
+      "bestFor": "Familias celíacas que hornean 2-3 panes semanales con Mix B o Fioreglut",
+      "categorySpec": "Panificadora con programa específico Sin Gluten",
+      "capacityOrSize": "Hasta 1 kg de pan",
+      "powerOrMaterial": "550 W con sensores térmicos",
+      "priceRange": "200 € - 245 €",
+      "keySpecs": [
+        "Programa calibrado específicamente para masas sin gluten de una sola fermentación",
+        "Evita tener que encender el horno grande para el pan diario",
+        "Cubeta antiadherente dedicada fácil de limpiar para evitar contaminación cruzada"
+      ],
+      "pros": [
+        "Saca panes altos y esponjosos tanto con Schär Mix B como con Fioreglut",
+        "Ahorra tiempo y electricidad en hogares con varios celíacos"
+      ],
+      "cons": [
+        "Inversión inicial de unos 220 euros"
+      ],
+      "analysis": "En hogares donde hay que hornear pan sin gluten varias veces por semana, dedicar una panificadora exclusiva evita cualquier riesgo de contaminación cruzada con las bandejas del horno familiar y optimiza la fermentación única que exigen ambos preparados.",
+      "queryES": "Panasonic SD-YR2550SXE",
+      "queryUS": "Panasonic bread maker SD-YR2550"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El ingrediente que lo cambia todo: almidón de trigo deglutinado vs maíz",
+      "level": 2,
+      "paragraphs": [
+        "Si miras la lista de ingredientes de ambos paquetes entenderás por qué saben y se sienten tan distintos. Caputo Fioreglut utiliza como base principal almidón de trigo deglutinado (al que se le ha eliminado la fracción proteica del gluten hasta quedar por debajo de 20 ppm, el límite médico seguro para celíacos). Ese almidón conserva la estructura granular del trigo y gelatiniza en el horno creando paredes de alvéolos flexibles.",
+        "Schär Mix B apuesta por almidón de maíz y harina de arroz, reforzados con un poco de harina de lentejas e hidroxipropilmetilcelulosa (HPMC). Es una fórmula 100 % libre de trigo —imprescindible si además de celiaquía existe alergia al trigo—, pero el almidón de maíz tiende a dar un sabor ligeramente más dulce y a endurecerse más rápido al enfriarse."
+      ]
+    },
+    {
+      "heading": "Diferencias en hidratación, amasado y comportamiento en el horno",
+      "level": 2,
+      "paragraphs": [
+        "Con Caputo Fioreglut puedes trabajar hidrataciones algo más altas (80-85 %) y obtener una masa con cierta cohesión que permite formar hogazas redondas o barras sobre papel de horno, especialmente si la dejas reposar 10 minutos tras mezclar para que el psyllium hidrate bien. Si la horneas dentro de una olla de hierro fundido precalentada, el resultado engaña a cualquier comensal no celíaco.",
+        "Con Schär Mix B la masa tiene un comportamiento más fluido, parecido a un batido espeso. Intentar formar una barra abierta sobre bandeja suele hacer que se ensanche; su terreno ideal es el molde rectangular o la cubeta de la panificadora, donde las paredes sostienen el crecimiento vertical."
+      ],
+      "callout": {
+        "label": "Truco para Mejorar Ambas Mezclas",
+        "text": "Tanto en Fioreglut como en Mix B, añadir un 3 % de aceite de oliva virgen extra (15 g por cada 500 g de harina) y una cucharadita de vinagre de manzana mejora notablemente la ternura de la miga al segundo día y potencia la fermentación."
+      }
+    },
+    {
+      "heading": "Sabor, conservación y tostado al día siguiente",
+      "level": 2,
+      "paragraphs": [
+        "En cata recién enfriada, Fioreglut gana por claridad: tiene sabor limpio a pan blanco de obrador sin regustos harinosos. Además, al día siguiente sigue permitiendo doblar una rebanada sin que se parta por la mitad. Mix B ofrece un sabor suave y agradable, pero su miga se seca con más rapidez tras las primeras 24 horas.",
+        "En ambos casos, el mejor método de conservación si no vas a consumir todo el pan en el día es rebanarlo entero cuando esté completamente frío y congelar las rebanadas en bolsa hermética para pasarlas directamente al tostador."
+      ]
+    },
+    {
+      "heading": "Relación calidad-precio según el uso semanal",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de coste ronda los 2 euros por kilo a favor de Schär Mix B (y aún más si compras packs ahorro en Amazon). Si en casa se consume un pan de molde cada dos días para desayunos y meriendas escolares, ese ahorro mensual se nota y Mix B cumple de sobra. Muchos panaderos celíacos combinan ambas: Mix B para el pan de molde diario en panificadora, y Caputo Fioreglut para las pizzas del viernes y la hogaza rústica del domingo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tus necesidades dietéticas y culinarias",
+    "paragraphs": [
+      "Elige Caputo Fioreglut si eres celíaco (sin alergia al trigo) y buscas la mejor experiencia posible de panadería artesanal sin gluten: hogazas con corteza crujiente, focaccias esponjosas y pizzas elásticas que saben a pan de verdad.",
+      "Elige Schär Mix Pan (Mix B) si necesitas una mezcla 100 % libre de trigo, horneas pan de molde en molde o panificadora automática todas las semanas y valoras un precio más contenido y constante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es realmente segura Caputo Fioreglut para personas celíacas?",
+      "answer": "Sí. Aunque contiene almidón de trigo deglutinado, está analizada lote a lote y certificada oficialmente por debajo de 20 ppm de gluten, cumpliendo los estándares médicos y legales para celíacos. Solo deben evitarla quienes tengan alergia al trigo (no celiaquía)."
+    },
+    {
+      "question": "¿Puedo mezclar mitad Caputo Fioreglut y mitad Schär Mix B?",
+      "answer": "Sí, muchos panaderos mezclan un 60 % de Fioreglut con un 40 % de Mix B o harina de trigo sarraceno para equilibrar el coste por kilo manteniendo una miga muy elástica."
+    },
+    {
+      "question": "¿Qué cantidad de levadura seca necesitan estos preparados?",
+      "answer": "Para 500 g de cualquiera de las dos harinas, la dosis estándar es de 5 a 7 g de levadura seca instantánea (o 15-20 g de levadura fresca), fermentando una sola vez durante 45 a 60 minutos en lugar cálido."
+    }
+  ],
+  "relatedSlugs": [
+    "guia-tipos-harina-pan-fuerza-w-proteina",
+    "equivalencias-harinas-espana-latam-italia-francia-usa",
+    "levadura-fresca-vs-seca-activa-vs-instantanea-conversion",
+    "mezcla-maestra-harinas-sin-gluten-psyllium-xantana"
+  ]
+}

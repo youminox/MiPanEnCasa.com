@@ -1,0 +1,261 @@
+{
+  "id": 89,
+  "slug": "breville-sage-smart-oven-air-fryer-pro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Breville / Sage Smart Oven Air Fryer Pro: Análisis con Modo Fermentación",
+  "metaDescription": "Análisis técnico del horno sobremesa Breville / Sage Smart Oven Pro: resistencias Element IQ, función Proof para levar masas y capacidad para cocotte.",
+  "primaryKeyword": "breville smart oven air fryer pro pan",
+  "secondaryKeywords": [
+    "sage smart oven pro opiniones",
+    "horno sobremesa modo fermentar proof",
+    "breville bov900bss"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): breville smart oven air fryer pro pan",
+  "amazonBrandsModels": [
+    "Breville Smart Oven Air Fryer Pro BOV900",
+    "Cuisinart CSO-300N1",
+    "Moulinex Optimo OX4848 39L"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Horno Sobremesa 2400 W",
+    "hydrationOrCapacity": "28 L (cocotte 24-26 cm)",
+    "flourOrPower": "2400 W · Element IQ + Proof",
+    "skillLevel": "Intermedio a Avanzado",
+    "bakingTime": "Precalentado 12 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1883,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Breville / Sage Smart Oven Air Fryer Pro (BOV900BSS / SOV860) es un horno de sobremesa de 28 litros y 2400 W con cinco resistencias de cuarzo controladas por algoritmo PID (Element IQ). Para panadería casera sobresale por su función dedicada Proof (fermentación estable entre 27 y 38 °C) y su capacidad para alojar una olla de hierro fundido de hasta 26 cm sin encender el horno grande.",
+  "comparisonTable": {
+    "caption": "Comparativa del Breville / Sage Smart Oven Air Fryer Pro frente a otros hornos de sobremesa",
+    "headers": [
+      "Modelo",
+      "Potencia",
+      "Capacidad",
+      "Temp. máx.",
+      "Modo fermentación (Proof)",
+      "Control térmico"
+    ],
+    "rows": [
+      [
+        "Breville / Sage Smart Oven Air Fryer Pro",
+        "2400 W",
+        "28 litros",
+        "230 °C - 245 °C (Super Convection)",
+        "Sí (27 °C - 38 °C estable)",
+        "PID digital (Element IQ)"
+      ],
+      [
+        "Cuisinart CSO-300N1",
+        "1800 W",
+        "17 litros",
+        "230 °C",
+        "Sí (con vapor integrado)",
+        "Digital con generador de vapor"
+      ],
+      [
+        "Moulinex Optimo OX4848 39L",
+        "2000 W",
+        "39 litros",
+        "240 °C",
+        "No (mínimo 100 °C)",
+        "Termostato mecánico clásico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Breville / Sage Smart Oven Air Fryer Pro (BOV900) — Precisión PID y Modo Proof",
+      "badge": "🏆 Analizado",
+      "bestFor": "Panaderos sin horno convencional fiable o que quieren fermentar y hornear en un solo equipo compacto",
+      "categorySpec": "Horno eléctrico de sobremesa con convección dual",
+      "capacityOrSize": "28 L (cabida para pizza de 33 cm o cocotte de 4-5 L)",
+      "powerOrMaterial": "2400 W · Acero inoxidable cepillado · 5 resistencias de cuarzo",
+      "priceRange": "360 € - 450 €",
+      "keySpecs": [
+        "13 funciones preprogramadas incluyendo Proof (fermentar) y Slow Cook",
+        "Sistema Element IQ que reparte la potencia entre techo y base según el modo",
+        "Doble velocidad de convección (Convection y Super Convection)",
+        "Luz interior automática y pantalla LCD de lectura precisa"
+      ],
+      "pros": [
+        "Modo Proof preciso para levados en bloque y en molde incluso en cocinas frías",
+        "Precalienta en la mitad de tiempo que un horno empotrado de 70 litros",
+        "Admite una Lodge Combo Cooker o una cocotte ovalada mediana"
+      ],
+      "cons": [
+        "Precio elevado frente a hornos mecánicos de sobremesa",
+        "La temperatura máxima real (~230-240 °C) es algo inferior a los 250-260 °C de un horno grande"
+      ],
+      "analysis": "El Breville Smart Oven Air Fryer Pro (comercializado en España y Europa bajo la marca Sage Appliances) juega en una liga aparte frente a los típicos hornos tostadores baratos. Su gran ventaja para quien hace pan es el control electrónico PID mediante cinco resistencias de cuarzo: en lugar de oscilar en dientes de sierra de ±25 °C como un termostato bimetálico, mantiene la cámara sorprendentemente estable. En modo Proof puedes fijar la cámara a 27-28 °C para refrescar masa madre o fermentar un brioche de mantequilla sin miedo a derretir la grasa. Al pasar a hornear en modo Bake o Roast, sus 2400 W recuperan rápido el calor perdido al abrir la puerta. Eso sí, al tener una altura útil interior de unos 17-18 cm desde la rejilla más baja hasta las resistencias superiores, conviene medir tu olla de hierro antes de comprarla para evitar que la tapa roce el cuarzo.",
+      "queryES": "Sage Smart Oven Air Fryer Pro",
+      "queryUS": "Breville Smart Oven Air Fryer Pro BOV900BSS"
+    },
+    {
+      "name": "Cuisinart CSO-300N1 — Alternativa con vapor directo integrado",
+      "badge": "💨 Vapor integrado",
+      "bestFor": "Panecillos, baguettes cortas y panes de molde que agradecen inyección de vapor sin olla",
+      "categorySpec": "Horno de sobremesa combinado con vapor",
+      "capacityOrSize": "17 litros",
+      "powerOrMaterial": "1800 W · Acero inoxidable",
+      "priceRange": "280 € - 350 €",
+      "keySpecs": [
+        "Depósito de agua lateral de 1,4 L para funciones Bake Steam y Proof",
+        "Modo Super Steam para cortezas finas y brillantes",
+        "Modo Proof con humedad controlada para evitar costra al fermentar"
+      ],
+      "pros": [
+        "El único compacto de esta gama con vapor real en cámara sin bandejas improvisadas",
+        "Fermentación húmeda excelente para bollos y masas enriquecidas"
+      ],
+      "cons": [
+        "Cámara de solo 17 litros: no cabe una cocotte estándar de hierro",
+        "Más pensado para formatos pequeños que para hogazas de 1 kg"
+      ],
+      "analysis": "El Cuisinart CSO-300N1 ataca un problema distinto al de Breville/Sage: su cámara de 17 litros es más estrecha y baja, por lo que olvídate de meter una olla de hierro fundido pesada, pero a cambio incorpora un generador de vapor conectado a un depósito de agua lateral. Para barras cortas, panecillos de viena, bagels o panes de molde Pullman pequeños, el aporte de vapor combinado con su modo Proof húmedo ofrece resultados muy difíciles de igualar en un horno seco.",
+      "queryES": "Cuisinart CSO-300N1 horno vapor",
+      "queryUS": "Cuisinart CSO-300N1 steam oven"
+    },
+    {
+      "name": "Moulinex Optimo OX4848 39L — Alternativa de gran volumen económica",
+      "badge": "📦 Mayor capacidad",
+      "bestFor": "Hornear dos moldes Pullman a la vez o cocottes altas con presupuesto ajustado",
+      "categorySpec": "Horno de sobremesa con convección mecánica",
+      "capacityOrSize": "39 litros",
+      "powerOrMaterial": "2000 W · Acero y negro mate",
+      "priceRange": "130 € - 170 €",
+      "keySpecs": [
+        "39 litros con mucha altura útil para ollas grandes",
+        "Termostato hasta 240 °C y temporizador de 120 minutos",
+        "Incluye modo convección, tradicional, grill y baño María"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad y ofrece 11 litros más que el Breville/Sage",
+        "Caben moldes altos y ollas de hierro sin rozar resistencias"
+      ],
+      "cons": [
+        "Sin modo fermentación (arranca en 100 °C)",
+        "Mayor histéresis térmica al usar termostato mecánico analógico"
+      ],
+      "analysis": "Si tu prioridad es el volumen puro y el presupuesto manda, el Moulinex Optimo de 39 litros te da mucha más altura interior para hornear hogazas grandes en olla o dos moldes de pan de sándwich en paralelo. A cambio pierdes la precisión digital del Element IQ y la función Proof a 28 °C del Breville/Sage.",
+      "queryES": "Moulinex Optimo OX4848 39L",
+      "queryUS": "Moulinex Optimo 39L oven"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tecnología Element IQ: qué aporta realmente al horneado de pan",
+      "level": 2,
+      "paragraphs": [
+        "El principal problema de los hornos de sobremesa convencionales al hornear pan no es la falta de potencia absoluta, sino la cercanía física entre las resistencias y la corteza de la hogaza. Cuando una resistencia superior se enciende al 100 % durante dos minutos seguidos a apenas cinco centímetros del pan, quema la oreja antes de que la miga alcance los 95 °C internos.",
+        "El sistema Element IQ del Breville / Sage Smart Oven Pro reparte los 2400 W de forma inteligente entre tres resistencias superiores de cuarzo y dos inferiores, modulando la intensidad según el programa seleccionado. En modo Bake (horneado tradicional sin ventilador o con convección suave), prioriza la radiación inferior y suaviza el techo, logrando una cocción mucho más parecida a la de un horno empotrado grande."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para hornear hogazas abiertas sobre piedra o acero dentro del Smart Oven Pro, desactiva el ventilador (convección) durante los primeros 15 minutos con vapor para no secar la piel, y actívalo solo al final si quieres una corteza más crujiente."
+      }
+    },
+    {
+      "heading": "Modo Proof (Fermentación): temperaturas reales y uso con masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Quien vive en una casa fría en invierno sabe lo impredecible que se vuelve una fermentación cuando la cocina está a 17 °C. El modo Proof del Smart Oven Air Fryer Pro permite seleccionar temperaturas bajas precisas (desde unos 27 °C hasta 38 °C en los modelos Pro), manteniendo el calor suave con oscilaciones mínimas.",
+        "Para panes de masa madre, fijar el modo Proof a 27-28 °C convierte la cámara en una mini fermentadora perfecta para el bloque o para acelerar el punto del levain en tres horas exactas. Si preparas masas con mucha mantequilla como brioche o panettone, evita pasar de 28 °C para no fundir la grasa entre las capas de gluten."
+      ],
+      "table": {
+        "caption": "Configuración recomendada del Breville / Sage Smart Oven Pro según tipo de pan",
+        "headers": [
+          "Elaboración",
+          "Modo / Posición rejilla",
+          "Temperatura y tiempo",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Fermentación en bloque / Levain",
+            "Proof · Posición baja",
+            "27-28 °C · 2 a 4 h",
+            "Colocar vaso con agua tibia para mantener humedad"
+          ],
+          [
+            "Hogaza en olla de hierro (4-5 L)",
+            "Bake (sin convección) · Base",
+            "230 °C · 20 min tapada + 18 min destapada",
+            "Precalentar olla vacía 30 min antes"
+          ],
+          [
+            "Pan de molde Pullman (450-500 g)",
+            "Bake · Posición media-baja",
+            "190-200 °C · 32-38 min",
+            "Vigilar últimos 5 min si va sin tapa"
+          ],
+          [
+            "Focaccia en bandeja",
+            "Roast / Convection · Baja",
+            "220 °C · 20-24 min",
+            "El calor inferior deja base crujiente sin quemar aceite"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Capacidad real para ollas de hierro, piedras y moldes",
+      "level": 2,
+      "paragraphs": [
+        "Con 28 litros interiores (aproximadamente 37 x 33 x 19 cm útiles según guías), el Breville / Sage Pro acepta sin problemas una pizza de 33 cm, un molde Pullman grande de 30 cm o una cocotte redonda de 24 a 26 cm de diámetro (4 a 4,8 litros). Incluso una Lodge Combo Cooker de 3,2 cuartos entra justa si la colocas en la guía más baja.",
+        "Lo que no debes esperar es hornear dos hogazas de kilo a la vez ni usar ollas altas tipo Challenger Bread Pan, cuya altura supera el espacio libre bajo las resistencias de cuarzo. Para hogares de 1 a 3 personas que hornean una hogaza por tanda o pan de molde semanal, el tamaño resulta ideal y ahorra bastante electricidad frente a calentar un horno estándar de 70 litros."
+      ],
+      "bullets": [
+        "Utiliza guantes largos al sacar una olla de hierro caliente porque las paredes laterales están muy cerca de la mano.",
+        "No apoyes piedras de hornear directamente sobre las resistencias inferiores: usa siempre la rejilla en el carril inferior.",
+        "Si generas vapor con bandeja metálica y hielo, evita salpicar agua fría sobre los tubos de cuarzo calientes porque podrían fracturarse por choque térmico."
+      ]
+    },
+    {
+      "heading": "Limitaciones frente a un horno convencional y durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "El único punto donde un horno doméstico tradicional empotrado sigue teniendo ventaja es en el techo térmico máximo y la inercia de masa. Muchos hornos grandes alcanzan 250-275 °C reales para pizzas napolitanas o baguettes rápidas, mientras que el Breville / Sage Pro se mueve en un techo de 230-245 °C según la versión regional (120 V US vs 230 V EU).",
+        "En cuanto a construcción, el chasis de acero inoxidable cepillado, la bandeja recogemigas frontal extraíble y el sistema magnético que saca media rejilla al abrir la puerta transmiten una sensación de producto duradero. Eso sí, el ventilador de convección y las resistencias de cuarzo requieren limpiar las salpicaduras de grasa si también lo usas en modo Air Fryer para no generar humo al hornear pan a 230 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿te compensa invertir en el Breville / Sage Smart Oven Pro?",
+    "paragraphs": [
+      "El Breville / Sage Smart Oven Air Fryer Pro es una inversión alta para un horno de sobremesa, por lo que tiene sentido claro en tres perfiles concretos: primero, si vives en un piso de alquiler sin horno empotrado o con un horno de gas antiguo muy impreciso; segundo, si buscas tener en un mismo aparato una cámara de fermentación estable (Proof) y un horno rápido para cocotte; y tercero, si quieres reducir el consumo eléctrico horneando piezas individuales sin calentar 70 litros de aire.",
+      "Si ya dispones de un buen horno empotrado eléctrico que llega a 250 °C y solo necesitas capacidad extra ocasional, un modelo más económico como el Moulinex Optimo de 39 L o invertir ese presupuesto en una fermentadora plegable Brod & Taylor y una buena olla de hierro fundido te dará mayor retorno directo en la calidad de tus hogazas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una olla Lodge Combo Cooker dentro del Breville / Sage Smart Oven Pro?",
+      "answer": "Sí, la Lodge Combo Cooker LCC3 de 3,2 cuartos (26 cm de diámetro y unos 12 cm de altura cerrada) cabe en la posición más baja de rejilla, aunque queda cerca de las resistencias superiores y conviene usar guantes térmicos largos para manipularla."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Breville BOV900BSS y Sage Smart Oven Air Fryer Pro?",
+      "answer": "Son prácticamente el mismo horno fabricado por el grupo Breville: en Norteamérica se comercializa bajo la marca Breville (120 V) y en España, Reino Unido y Europa bajo la marca Sage Appliances (220-240 V) con el código SOV860."
+    },
+    {
+      "question": "¿Se puede usar la función Proof para hacer yogur o refrescar masa madre?",
+      "answer": "Sí. Al poder ajustar temperaturas bajas estables alrededor de 27-38 °C, funciona muy bien tanto para activar masa madre en invierno como para fermentar masas de pan en bloque sin corrientes de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

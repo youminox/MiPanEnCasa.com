@@ -1,0 +1,208 @@
+{
+  "id": 264,
+  "slug": "receta-masa-pizza-napolitana-romana-48-72-horas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Masa de Pizza Napolitana y Romana in Teglia (48–72 h en Frío)",
+  "metaDescription": "Dos fórmulas con harina Caputo para adaptar la hidratación (65% vs 80%) a un horno doméstico de 250 °C sobre piedra o acero Baking Steel.",
+  "primaryKeyword": "receta masa pizza 48 72 horas frio",
+  "secondaryKeywords": [
+    "pizza napolitana vs in teglia romana",
+    "hidratacion masa pizza en horno casero"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta masa pizza 48 72 horas frio",
+  "amazonBrandsModels": [
+    "Caputo Cuoco Saccorosso",
+    "Baking Steel Original 6 mm"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Fermentación Larga en Frío (4 °C)",
+    "hydrationOrCapacity": "65% (Napolitana) / 80% (Romana)",
+    "flourOrPower": "Harina W 300–320 (Caputo Cuoco)",
+    "skillLevel": "Intermedio",
+    "bakingTime": "4 – 12 min según estilo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fermentar masa de pizza entre 48 y 72 horas a 4 °C necesitas una harina de gran fuerza (W 300–320) y muy poca levadura instantánea (0,2–0,3%). En horno doméstico a 250–275 °C, la pizza napolitana rinde mejor al 63–65% de hidratación sobre acero de hornear, mientras que la romana in teglia alcanza el 80% en bandeja metálica aceitada.",
+  "products": [
+    {
+      "name": "Caputo Cuoco Saccorosso (Tipo 00) — Harina de Fuerza W 300-320",
+      "badge": "🌾 Estándar Fermentación Larga",
+      "bestFor": "Masas de pizza de 48 a 72 horas en nevera sin perder tenacidad ni elasticidad",
+      "categorySpec": "Harina italiana tipo 00 de fuerza",
+      "capacityOrSize": "1 kg o pack de 5 kg",
+      "powerOrMaterial": "Proteína 13% · Fuerza W 300–320 · P/L 0,50–0,60",
+      "priceRange": "4 € – 18 € según formato",
+      "keySpecs": [
+        "Red de gluten resistente a la proteólisis de 72 horas en frío",
+        "Molienda fina tipo 00 que facilita el estirado sin desgarros",
+        "Admite hidrataciones del 62% al 80% sin volverse inmanejable",
+        "Equilibrio ideal entre extensibilidad y empuje en horno"
+      ],
+      "pros": [
+        "Soporta perfectamente tres días en frigorífico sin colapsar al estirar",
+        "Produce cornicione aireado y base crujiente incluso en hornos de 250 °C",
+        "Muy fácil de conseguir en Amazon España y tiendas especializadas"
+      ],
+      "cons": [
+        "Más cara que una harina de fuerza de supermercado",
+        "Si se intenta hornear con menos de 12 horas de fermentación puede resultar algo tenaz al estirar"
+      ],
+      "analysis": "La Caputo Cuoco (saco rojo) está formulada específicamente para maduraciones prolongadas en frío de 48 a 72 horas. A diferencia de la Caputo Pizzeria (pensada para hornos de leña a 450 °C y fermentaciones de 8–24 horas), la Cuoco conserva mejor la estructura cuando el gluten pasa dos o tres días bajo acción enzimática y funciona de maravilla en hornos eléctricos domésticos de 250–280 °C.",
+      "queryES": "Caputo Cuoco Saccorosso harina",
+      "queryUS": "Caputo Chef flour 00"
+    },
+    {
+      "name": "Baking Steel Original 6 mm — Acero Conductivo para Pizza Casera",
+      "badge": "🔥 Máxima Transferencia Térmica",
+      "bestFor": "Hornear pizza estilo napolitano en 4–5 minutos dentro de un horno doméstico de 250–275 °C",
+      "categorySpec": "Plancha de acero al carbono para horno",
+      "capacityOrSize": "35 x 40 cm · Espesor 6 mm",
+      "powerOrMaterial": "Acero conductivo de alta densidad",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Conduce el calor hasta 18 veces más rápido que una piedra cerámica",
+        "Indestructible: no se agrieta por choque térmico",
+        "Precalentamiento estable en 45 minutos a máxima potencia",
+        "Apto también para hogazas, pitas y chapatas"
+      ],
+      "pros": [
+        "Logra base tostada con motas en 4–5 minutos sin resecar la mozzarella",
+        "Recupera temperatura entre pizza y pizza más rápido que la piedra",
+        "Dura toda la vida con un curado básico de aceite"
+      ],
+      "cons": [
+        "Pesa entre 6 y 7 kg, por lo que hay que manipularlo con cuidado",
+        "Inversión superior a una piedra refractaria económica"
+      ],
+      "analysis": "En un horno de casa limitado a 250–275 °C, una piedra cerámica tarda demasiado en ceder calor a la masa y termina secando el borde antes de que dore. El Baking Steel de 6 mm colocado en la balda superior bajo el gratinador (grill) resuelve ese cuello de botella transfiriendo energía de forma instantánea a la base.",
+      "queryES": "Baking Steel acero hornear pizza",
+      "queryUS": "Baking Steel Original"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué 48 a 72 horas en frío cambian el sabor y la digestibilidad",
+      "level": 2,
+      "paragraphs": [
+        "Al reducir drásticamente la dosis de levadura y llevar la masa a 4 °C durante dos o tres días, las levaduras ralentizan casi por completo su producción de gas mientras las enzimas amilasas y proteasas siguen trabajando. Las amilasas rompen el almidón complejo en azúcares simples, lo que permite que la masa caramelice mejor en un horno doméstico de solo 250 °C.",
+        "Al mismo tiempo, las proteasas relajan parcialmente la red de gluten, haciendo que las bolas se estiren sin encogerse y resulten mucho más ligeras tras la cocción. Para que este proceso no degrade la estructura antes de tiempo, es imprescindible partir de harina de fuerza W 300–320 y mantener la temperatura de la nevera estable entre 3 °C y 5 °C."
+      ]
+    },
+    {
+      "heading": "Comparativa de fórmulas: Napolitana adaptada (65%) vs Romana in teglia (80%)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las masas responden igual al calor de un horno doméstico. La pizza napolitana original lleva alrededor de un 60–62% de agua porque se cuece en 75 segundos a 450 °C; si metes esa misma masa a 250 °C durante 6 minutos, queda dura como una galleta. Subir la hidratación al 65% compensa la evaporación extra del horno casero. Por su parte, la pizza romana in teglia (en bandeja rectangular) busca una base muy crujiente y un interior etéreo de grandes alveolos gracias a su 80% de agua."
+      ],
+      "table": {
+        "caption": "Fórmulas para 1 kg de harina Caputo Cuoco (48–72 h en frío)",
+        "headers": [
+          "Ingrediente / Parámetro",
+          "Napolitana Horno Casero (65%)",
+          "Romana in Teglia (80%)"
+        ],
+        "rows": [
+          [
+            "Harina fuerza W 300–320",
+            "1000 g (100%)",
+            "1000 g (100%)"
+          ],
+          [
+            "Agua fría (10–14 °C)",
+            "650 g (65%)",
+            "800 g (80%)"
+          ],
+          [
+            "Sal marina fina",
+            "26 g (2,6%)",
+            "25 g (2,5%)"
+          ],
+          [
+            "Levadura seca instantánea",
+            "2,5 g (0,25%)",
+            "3,5 g (0,35%)"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "20 g (opcional en horno casero)",
+            "30 g (3%)"
+          ],
+          [
+            "División aproximada",
+            "6 bolas de ~280 g",
+            "2 bandejas de 40 x 30 cm (~920 g c/u)"
+          ],
+          [
+            "Horneado a 250–275 °C",
+            "4–5 min sobre acero/piedra + grill",
+            "10–12 min en bandeja azul/aluminio"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Paso a paso de amasado, bloque en frío y boleado (staglio)",
+      "level": 2,
+      "paragraphs": [
+        "Para la napolitana al 65%, mezcla harina, levadura y el agua fría en amasadora o a mano durante 4 minutos hasta hidratar. Añade la sal y sigue amasando hasta obtener una masa lisa (y el aceite al final si lo usas). Deja reposar 30 minutos a temperatura ambiente, forma una bola tensa y guárdala en un recipiente hermético ligeramente aceitado en la nevera durante 48 horas.",
+        "Al cumplirse las 48 horas (o 64 h si vas a 72 h), saca la masa, divide en porciones de 270–280 g y bolea con tensión en la superficie. Coloca las bolas en cajas de fermentación o tápers individuales y déjalas atemperar entre 3 y 4 horas a 22 °C antes de estirar, o bien bólealas a las 24 h, déjalas otras 24–48 h en frío ya boleadas y atempéralas 2 horas antes de hornear."
+      ]
+    },
+    {
+      "heading": "Cómo manejar el 80% de hidratación de la romana sin frustrarse",
+      "level": 2,
+      "paragraphs": [
+        "En la romana in teglia no viertas los 800 g de agua de golpe. Empieza amasando el 100% de la harina con 650 g de agua y la levadura hasta formar una malla inicial consistente; solo entonces añade la sal y el resto del agua (150 g) poco a poco en hilo fino mientras la máquina trabaja, o mediante tres series de pliegues cada 20 minutos si amasas a mano.",
+        "Incorpora los 30 g de aceite de oliva al final, cuando la masa ya se despegue de las paredes del bol. Tras 48–72 horas de bloque en nevera, vuelca la masa fría sobre sémola gruesa de trigo duro, da la vuelta para enharinar suavemente ambos lados y estira con las yemas de los dedos desde el centro hacia afuera antes de pasarla a la bandeja bien aceitada."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "En la romana in teglia, coloca la bandeja directamente sobre la base del horno (o sobre el acero caliente) durante los primeros 6 minutos para sellar y tostar el fondo, y súbela después al estante medio-alto para fundir la mozzarella."
+      }
+    },
+    {
+      "heading": "Errores comunes al hornear pizza en un horno doméstico",
+      "level": 2,
+      "bullets": [
+        "Usar el ventilador (convección) todo el tiempo: reseca la salsa y endurece el borde; usa calor estático arriba y abajo o solo arriba con grill.",
+        "Poner demasiada salsa de tomate cruda y mozzarella húmeda sin escurrir: encharca el centro de la pizza.",
+        "Estirar la masa recién salida de la nevera a 4 °C: el gluten frío se encoge y no abre alveolos; espera siempre a que alcance 18–20 °C."
+      ],
+      "paragraphs": [
+        "Corregir estos tres detalles junto con un buen precalentamiento de 45 minutos marca la diferencia entre una pizza pálida y correosa y una masa ligera con borde crujiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar levadura fresca en lugar de instantánea para 48–72 horas?",
+      "answer": "Sí. Multiplica por 3 la cantidad de levadura seca instantánea: para 1 kg de harina usarás unos 7,5 g de levadura fresca en la napolitana y 10 g en la romana, disolviéndola previamente en una parte del agua fría."
+    },
+    {
+      "question": "¿Qué pasa si dejo la masa 96 horas en la nevera?",
+      "answer": "A partir del cuarto día incluso una harina W 320 empieza a perder fuerza elástica; la masa se vuelve muy blanda, se pega al estirar y pierde capacidad de subir en el horno aunque siga siendo comestible."
+    },
+    {
+      "question": "¿Es obligatorio tener un Baking Steel o piedra para hacer pizza romana?",
+      "answer": "No. Para la pizza romana in teglia basta una buena bandeja rectangular de hierro azulado o aluminio anodizado bien aceitada, apoyada directamente en la solera inferior del horno precalentado al máximo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

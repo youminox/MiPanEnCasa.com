@@ -1,0 +1,210 @@
+{
+  "id": 266,
+  "slug": "receta-pan-pita-arabe-bolsillo-perfecto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Pan de Pita Árabe con Bolsillo Perfecto en Piedra, Acero o Sartén de Hierro",
+  "metaDescription": "El secreto térmico de los 250 °C y el estirado uniforme de 4 mm para que todos los panes pita se inflen como un globo en menos de 3 minutos.",
+  "primaryKeyword": "receta pan pita arabe con bolsillo",
+  "secondaryKeywords": [
+    "como hacer que infle pan pita",
+    "pan pita en piedra o sarten hierro"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan pita arabe con bolsillo",
+  "amazonBrandsModels": [
+    "Baking Steel Original 6 mm",
+    "Lodge Combo Cooker LCC3"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan Plano con Bolsillo de Vapor",
+    "hydrationOrCapacity": "60% hidratación · Discos de 80 g",
+    "flourOrPower": "250 °C – 260 °C base conductiva",
+    "skillLevel": "Básico / Intermedio",
+    "bakingTime": "2 – 3 minutos por tanda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bolsillo del pan de pita se forma cuando la superficie caliente (acero, piedra o sartén de hierro a 250 °C) sella las caras superior e inferior en segundos, convirtiendo la humedad interna en vapor a presión. Para que todos inflen, estira los discos a un grosor uniforme de 3–4 mm sin rasgar la masa y hornéalos de inmediato tras un breve reposo.",
+  "products": [
+    {
+      "name": "Baking Steel Original 6 mm — Superficie Conductiva para Pitas en Horno",
+      "badge": "⚡ Máximo Inflado en Horno",
+      "bestFor": "Hornear tandas de 3 o 4 panes pita a la vez con inflado rápido y uniforme",
+      "categorySpec": "Acero conductivo de hornear 6 mm",
+      "capacityOrSize": "35 x 40 cm",
+      "powerOrMaterial": "Acero al carbono de 6 mm",
+      "priceRange": "75 € – 105 €",
+      "keySpecs": [
+        "Transfiere calor de forma instantánea al apoyar el disco de masa",
+        "Permite hornear varias pitas simultáneamente sin perder temperatura",
+        "Precalentamiento de 40 minutos a 250 °C",
+        "Superficie lisa fácil de limpiar con rasqueta"
+      ],
+      "pros": [
+        "Logra que la pita empiece a hincharse en apenas 35–45 segundos",
+        "Evita que el pan se reseque antes de formar el bolsillo",
+        "Sirve igual para pizza napolitana, focaccia o hogazas"
+      ],
+      "cons": [
+        "Peso elevado (cerca de 7 kg)",
+        "Requiere precalentamiento previo del horno"
+      ],
+      "analysis": "En el pan de pita el tiempo es el enemigo: si el calor tarda en penetrar, la masa pierde humedad por los poros y se cuece plana como una tortita. Sobre un Baking Steel de 6 mm precalentado a 250 °C, la cara inferior se sella al instante y genera una burbuja única que separa el pan en dos capas simétricas en menos de tres minutos.",
+      "queryES": "Baking Steel acero hornear",
+      "queryUS": "Baking Steel Original"
+    },
+    {
+      "name": "Lodge Combo Cooker LCC3 — Sartén Honda de Hierro Fundido",
+      "badge": "🍳 Mejor Opción en Cocina / Vitro",
+      "bestFor": "Hacer panes pita uno a uno sobre fuego de gas, inducción o vitrocerámica sin encender el horno",
+      "categorySpec": "Sartén y olla de hierro fundido 26 cm",
+      "capacityOrSize": "26 cm diámetro · 3 L",
+      "powerOrMaterial": "Hierro fundido precurado en EE. UU.",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "La sartén poco profunda actúa como plancha gruesa de hierro",
+        "Retiene temperatura constante en fuegos de gas, inducción o vitro",
+        "Se puede tapar unos segundos si buscas mayor humedad ambiental",
+        "Doble uso como horno holandés para hogazas de masa madre"
+      ],
+      "pros": [
+        "No necesitas precalentar el horno grande para hacer 6 u 8 pitas",
+        "Control visual directo del inflado y del tostado por cada cara",
+        "Indestructible y polivalente para cualquier pan plano"
+      ],
+      "cons": [
+        "Solo cabe una pita mediana cada vez",
+        "Si el fuego está demasiado alto puede quemar la base antes de cocer el borde"
+      ],
+      "analysis": "Si no quieres encender el horno durante 45 minutos para una cena rápida, la sartén plana del Lodge Combo Cooker LCC3 es la herramienta perfecta. Su masa térmica de hierro fundido mantiene los 240–250 °C sin caídas bruscas cuando depositas la masa fría, logrando un bolsillo limpio en unos 90 segundos por lado.",
+      "queryES": "Lodge Combo Cooker LCC3",
+      "queryUS": "Lodge Combo Cooker 3.2 quart"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La física del bolsillo: por qué unas pitas inflan y otras quedan planas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una hogaza, donde buscamos que el pan expanda durante varios minutos, el pan de pita depende de un choque térmico agresivo en los primeros 40 segundos. Cuando la masa entra en contacto con una superficie a 250 °C, el agua atrapada en el centro hierve y se transforma en vapor; si la piel superior e inferior ya se han sellado y la red de gluten es elástica y continua, ese vapor separa el disco en dos mitades formando un globo hueco.",
+        "Cuando una pita no se infla, casi siempre ocurre por uno de estos motivos: la superficie de cocción estaba por debajo de 220 °C, la masa se estiró demasiado fina en algún punto (dejando escapar el vapor), o el disco se resecó mientras esperaba su turno en la encimera."
+      ]
+    },
+    {
+      "heading": "Fórmula equilibrada para 8 panes pita flexibles (60% hidratación)",
+      "level": 2,
+      "paragraphs": [
+        "Esta proporción utiliza harina panadera de media fuerza (11–12% de proteína) y un toque de aceite de oliva para mantener el pan tierno y flexible al enrollarlo o rellenarlo sin que se agriete."
+      ],
+      "table": {
+        "caption": "Fórmula en porcentaje panadero para 8 pitas de ~80 g",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "Porcentaje panadero",
+          "Función en la masa"
+        ],
+        "rows": [
+          [
+            "Harina panadera (11–12% prot.)",
+            "400 g",
+            "100%",
+            "Estructura elástica sin exceso de tenacidad"
+          ],
+          [
+            "Agua templada (25 °C)",
+            "240 g",
+            "60%",
+            "Vapor interno suficiente sin pegarse al rodillo"
+          ],
+          [
+            "Sal fina",
+            "8 g",
+            "2%",
+            "Sabor y refuerzo del gluten"
+          ],
+          [
+            "Levadura seca instantánea",
+            "4 g",
+            "1%",
+            "Fermentación rápida y uniforme (o 12 g fresca)"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "15 g",
+            "3,75%",
+            "Flexibilidad de la miga tras enfriar"
+          ],
+          [
+            "Azúcar o miel (opcional)",
+            "5 g",
+            "1,25%",
+            "Dorado ligero y alimento rápido de levadura"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Amasado, fermentación y el truco del estirado a 4 milímetros",
+      "level": 2,
+      "paragraphs": [
+        "Amasa todos los ingredientes durante 8–10 minutos hasta obtener una bola lisa y nada pegajosa. Deja fermentar en un bol tapado durante 60–90 minutos hasta que duplique su volumen. Divide en 8 porciones de unos 80 g cada una, boléalas con suavidad y déjalas reposar 15 minutos cubiertas con un paño para que el gluten se relaje.",
+        "Estira cada bola con rodillo sobre la mesa muy ligeramente enharinada hasta formar un disco de unos 15–16 cm de diámetro y 3,5–4 mm de grosor. Evita apretar en exceso en el centro o pasar el rodillo con demasiada harina, ya que la harina suelta en la superficie impide el sellado rápido. Deja reposar los discos estirados 10 minutos tapados con un paño húmedo antes de hornear."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si ves una pequeña grieta o doblez al estirar un disco, no lo des la vuelta con las uñas: esa microfisura será la válvula por donde escape el vapor y ese pan no formará bolsillo."
+      }
+    },
+    {
+      "heading": "Cómo hornear en piedra/acero de horno o en sartén de hierro",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges el horno, coloca la piedra o el acero Baking Steel en la balda inferior-media y precalienta a 250 °C (calor arriba y abajo sin ventilador) durante 40 minutos. Desliza 2 o 3 discos a la vez sobre la superficie ardiente: en 60–90 segundos verás cómo se hinchan como un balón. Déjalos 60 segundos más para fijar la estructura y retíralos antes de que tuesten demasiado y se vuelvan rígidos.",
+        "Si prefieres hacerlos en cocina sobre una sartén de hierro fundido como la Lodge, caliéntala a fuego medio-alto durante 5 minutos hasta que esté bien caliente (unos 240 °C). Apoya el disco con la cara que estaba hacia arriba tocando el hierro primero; tras 30 segundos dale la vuelta, espera otros 60 segundos y verás surgir la burbuja completa. Envuelve las pitas recién hechas en un paño de algodón limpio para que el vapor residual las mantenga blandas."
+      ]
+    },
+    {
+      "heading": "Diagnóstico rápido si un disco no sube o queda duro",
+      "level": 2,
+      "bullets": [
+        "No infla en absoluto: faltó temperatura en la base o la masa se estiró a menos de 2 mm.",
+        "Se infla solo por un lado: el rodillo dejó un lado más grueso que el otro o la sartén tiene un punto frío.",
+        "Sale crujiente como una galleta: estuvo demasiado tiempo dentro del horno (más de 3 minutos y medio) o le faltó reposo envuelto en paño al salir."
+      ],
+      "paragraphs": [
+        "Incluso si una unidad queda parcialmente plana por un descuido al estirarla, sigue estando deliciosa como pan plano para mojar en hummus o salsa de yogur."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer pan de pita con harina integral o mitad integral?",
+      "answer": "Sí, sustituyendo hasta un 40% de la harina blanca por harina integral fina y subiendo el agua al 63–65%. El salvado de un 100% integral tiende a pinchar las burbujas de vapor, por lo que el bolsillo será menos uniforme."
+    },
+    {
+      "question": "¿Cómo se conservan y recalientan las pitas sin que se rompan?",
+      "answer": "Guárdalas en bolsa hermética a temperatura ambiente hasta 3 días o congélalas separadas por papel vegetal. Para recalentarlas, pulveriza apenas dos gotas de agua y pásalas 20 segundos por una sartén caliente o tostadora."
+    },
+    {
+      "question": "¿Puedo usar masa madre en lugar de levadura comercial?",
+      "answer": "Sí, añadiendo unos 80 g de masa madre activa al 100% de hidratación (y restando 40 g de harina y 40 g de agua de la fórmula), con un levado en bloque de 3–4 horas a 24 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

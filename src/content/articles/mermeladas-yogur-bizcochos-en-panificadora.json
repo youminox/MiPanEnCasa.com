@@ -1,0 +1,212 @@
+{
+  "id": 262,
+  "slug": "mermeladas-yogur-bizcochos-en-panificadora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "panificadoras-automaticas",
+  "title": "Más Allá del Pan: Yogur, Mermelada y Masas Dulces en tu Panificadora",
+  "metaDescription": "Saca el máximo rendimiento a los programas secundarios de tu panificadora (yogur natural, mermelada casera y masa de pasta o bollos) paso a paso.",
+  "primaryKeyword": "que mas hacer en panificadora yogur mermelada",
+  "secondaryKeywords": [
+    "programas extra panificadora utiles",
+    "hacer yogur en moulinex pain delices"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: que mas hacer en panificadora yogur mermelada",
+  "amazonBrandsModels": [
+    "Moulinex Pain & Délices OW240E",
+    "Tefal Pain & Délices PF240E"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Programas Extra de Panificadora",
+    "hydrationOrCapacity": "0.5 L – 1 L por tanda",
+    "flourOrPower": "40 °C – 110 °C control térmico",
+    "skillLevel": "Básico",
+    "bakingTime": "1 h 20 min – 8 h según programa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una panificadora automática funciona como fermentadora térmica de baja temperatura (40–42 °C), olla de cocción lenta con agitación continua para mermeladas y amasadora cerrada para masas de pasta fresca, pizza o bollos brioche. Aprovechar estos ciclos secundarios multiplica la amortización del aparato sin ensuciar cazuelas ni encimeras.",
+  "products": [
+    {
+      "name": "Moulinex Pain & Délices OW240E — Panificadora 20 Programas con Cubeta de Yogur",
+      "badge": "🥛 Especial Lácteos y Pan",
+      "bestFor": "Quienes buscan hacer yogur natural, requesón y mermelada además de hogazas de hasta 1 kg",
+      "categorySpec": "Panificadora multifunción 20 programas",
+      "capacityOrSize": "500 g – 1000 g (incluye recipiente de 1 L para yogur y filtro de requesón)",
+      "powerOrMaterial": "720 W · Cubeta antiadherente extraíble",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "3 programas lácteos específicos (yogur, yogur líquido, queso fresco)",
+        "Programa de mermelada con agitación automática constante",
+        "Ciclos dedicados de masa de pasta fresca, pizza y bizcocho",
+        "Inicio diferido hasta 15 horas para panificados"
+      ],
+      "pros": [
+        "Incluye el recipiente plástico con tapa para fermentar 1 litro de yogur sin rayar la cubeta principal",
+        "Mantiene 42 °C estables durante 8 horas con consumo eléctrico muy reducido",
+        "Agitación lenta en el ciclo de mermelada que evita que la fruta se pegue al fondo"
+      ],
+      "cons": [
+        "La resistencia solo calienta desde la base, por lo que los bizcochos doran poco por arriba",
+        "El recipiente de yogur ocupa casi toda la cubeta si quieres hacer tandas pequeñas en tarros"
+      ],
+      "analysis": "La Moulinex Pain & Délices OW240E destaca frente a modelos básicos porque incorpora de fábrica el vaso de 1 litro con rejilla escurridora para queso fresco y tres ciclos térmicos calibrados para fermentación láctea. En pruebas reales con leche entera UHT y dos cucharadas de yogur natural como iniciador, el resultado a las 8 horas es firme y sin exceso de suero. Su ciclo de mermelada trabaja alrededor de 105 °C mientras la pala gira de forma intermitente, ahorrando tener que remover a mano durante una hora frente al fuego.",
+      "queryES": "Moulinex Pain Delices OW240E",
+      "queryUS": "Moulinex bread maker yogurt"
+    },
+    {
+      "name": "Tefal Pain & Délices PF240E — Gemela Técnica con 20 Programas",
+      "badge": "🍓 Ideal Mermeladas y Masas",
+      "bestFor": "Usuarios que buscan disponibilidad alternativa al mismo chasis y accesorios lácteos de Groupe SEB",
+      "categorySpec": "Panificadora multifunción 20 programas",
+      "capacityOrSize": "500 g – 1000 g + recipiente lácteo 1 L",
+      "powerOrMaterial": "720 W · Acabado acero inoxidable y negro",
+      "priceRange": "120 € – 150 €",
+      "keySpecs": [
+        "20 programas automáticos incluyendo mermelada, gachas y compotas",
+        "Temporizador de yogur regulable entre 6 y 12 horas",
+        "Programa solo amasado para pasta fresca al huevo y masas enriquecidas",
+        "3 niveles de tostado y 3 tamaños de pan"
+      ],
+      "pros": [
+        "Repuestos de cubeta y pala totalmente compatibles con la serie OW240E",
+        "Control de temperatura preciso para fermentar yogur griego espeso",
+        "Excelente relación prestaciones-precio cuando baja de 130 €"
+      ],
+      "cons": [
+        "El recubrimiento antiadherente sufre si se usan frutas muy ácidas o azúcar grueso sin disolver",
+        "No permite programar temperaturas personalizadas fuera de los ciclos preestablecidos"
+      ],
+      "analysis": "Tefal Pain & Délices PF240E comparte plataforma mecánica y electrónica con la Moulinex OW240E bajo el paraguas de Groupe SEB, por lo que ofrece idéntica estabilidad térmica en fermentaciones largas y el mismo juego de programas de cocina. Resulta muy práctica cuando aparece en oferta en Amazon o en mercados latinoamericanos donde Tefal tiene mayor distribución oficial que Moulinex.",
+      "queryES": "Tefal Pain Delices PF240E",
+      "queryUS": "Tefal Pain Delices bread maker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona térmicamente tu panificadora fuera del ciclo de pan",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de compradores solo pulsa el programa básico o integral, la cámara de una panificadora es en realidad un recinto aislado con una resistencia tubular inferior, un termistor de control y un motor de alto par. Esa combinación permite mantener temperaturas bajas y estables que un horno convencional no logra sostener con precisión, o bien aplicar calor medio con mezclado mecánico continuo.",
+        "Comprender qué ocurre dentro de cada ciclo secundario evita decepciones. El programa de yogur bloquea el motor de la pala y regula la resistencia en torno a 40–43 °C para que las bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus) multipliquen su actividad sin coagular la proteína por exceso de calor. En cambio, el programa de mermelada combina pulsos de calor cercanos a 105–110 °C con giros periódicos de la pala para evaporar agua y activar la pectina natural de la fruta."
+      ]
+    },
+    {
+      "heading": "Yogur natural firme y queso fresco sin yogurtera aparte",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un yogur denso y sin grumos, la higiene del recipiente y la temperatura inicial de la leche marcan la diferencia. Si tu máquina incluye el vaso específico de 1 litro (como la serie Pain & Délices), úsalo siempre; si usas una panificadora sin accesorio lácteo que tenga modo yogur, introduce tarros de cristal destapados dentro de la cubeta con un par de centímetros de agua templada en el fondo para repartir el calor.",
+        "Si empleas leche fresca pasteurizada, conviene hervirla primero en un cazo hasta 85 °C durante 5 minutos y dejarla enfriar a 42 °C antes de añadir el fermento: este paso desnaturaliza las proteínas del suero y produce una cuajada mucho más cremosa. Con leche entera UHT puedes mezclar directamente a temperatura ambiente, añadiendo 2 cucharadas soperas de yogur natural comercial sin azúcar por cada litro de leche, más 20 gramos de leche en polvo si buscas textura estilo griego."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Nunca dejes el yogur en la cubeta más de 10 horas si prefieres acidez suave; a partir de las 8 horas pasa directamente el recipiente a la nevera (heladera) durante al menos 4 horas para que la estructura proteica termine de asentarse."
+      }
+    },
+    {
+      "heading": "Mermelada casera y compotas: proporciones para no dañar el teflón",
+      "level": 2,
+      "paragraphs": [
+        "El programa de mermelada dura entre 60 y 80 minutos según el fabricante. Su mayor ventaja es que no salpica la cocina ni exige vigilar el fondo de la olla, pero requiere respetar dos normas para proteger el recubrimiento antiadherente de la cubeta: no superar los 750 g de fruta troceada y macerar primero la fruta con el azúcar y el zumo de limón durante 30 minutos antes de volcarla dentro.",
+        "Al macerar previamente, la fruta suelta su propio jugo y el azúcar se disuelve casi por completo. Si viertes azúcar seco directamente sobre la resistencia caliente con poca fruta, los cristales pueden rayar el antiadherente al girar la pala. Para frutas bajas en pectina (fresas, melocotones o frutos rojos), añade media manzana rallada con piel o 15 ml de zumo de limón por cada 500 g de fruta."
+      ],
+      "table": {
+        "caption": "Guía rápida de programas secundarios: proporciones, tiempos y precauciones",
+        "headers": [
+          "Preparación",
+          "Programa recomendado",
+          "Proporción base",
+          "Tiempo aproximado",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Yogur natural",
+            "Yogur / Fermentación",
+            "1 L leche entera + 2 cdas yogur natural",
+            "8 h + 4 h frío",
+            "Retirar la pala antes de iniciar"
+          ],
+          [
+            "Mermelada de fresa",
+            "Mermelada / Jam",
+            "500 g fruta + 250 g azúcar + 15 ml limón",
+            "1 h 05 min – 1 h 20 min",
+            "Macerar 30 min para disolver azúcar"
+          ],
+          [
+            "Masa de pasta fresca",
+            "Masa pasta / Solo amasado",
+            "400 g sémola/harina + 4 huevos (200 g)",
+            "14 – 20 min",
+            "Reposar 30 min envuelta antes de estirar"
+          ],
+          [
+            "Masa de bollos o pizza",
+            "Masa / Dough",
+            "500 g harina fuerza + 300 ml líquido + levadura",
+            "1 h 30 min",
+            "No superar 600 g de harina seca"
+          ],
+          [
+            "Bizcocho esponjoso",
+            "Bizcocho / Cake",
+            "250 g harina floja + 3 huevos + 150 g azúcar + impulsor",
+            "1 h 10 min – 1 h 30 min",
+            "Engrasar cubeta y quitar pala tras mezclar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Masas de pasta fresca, pizza y bollos enriquecidos",
+      "level": 2,
+      "paragraphs": [
+        "El ciclo de solo amasado (14 a 20 minutos) convierte a la panificadora en una excelente amasadora cerrada para masas duras de pasta al huevo o empanadas. Al trabajar con tapa cerrada, la harina no vuela por la encimera y la masa alcanza una hidratación homogénea en pocos minutos. Basta retirar la bola de masa al terminar el ciclo y dejarla reposar 30 minutos tapada antes de pasarla por el rodillo o la máquina laminadora.",
+        "Para bollos de leche, rollos de canela o masa de pizza de fermentación rápida, el programa completo de 'Masa' (Dough) amasa durante unos 20 minutos y luego mantiene la cubeta templada alrededor de 30–32 °C durante una hora para completar el primer levado. Ten en cuenta que si la masa lleva mucha mantequilla (estilo brioche), conviene añadir la grasa blanda en dados a mitad del amasado para no impermeabilizar la harina al principio."
+      ]
+    },
+    {
+      "heading": "Bizcochos y panes rápidos con impulsor químico: errores frecuentes",
+      "level": 2,
+      "paragraphs": [
+        "El programa de bizcocho (Cake) no realiza fermentación con levadura de panadería; mezcla los ingredientes brevemente y pasa directo a hornear a unos 150–160 °C. Por eso debes usar levadura química (polvo de hornear) y respetar un orden específico al cargar la cubeta: primero los líquidos y huevos batidos ligeramente, después las harinas tamizadas con el impulsor en la parte superior.",
+        "Existen tres trucos que mejoran de inmediato cualquier bizcocho hecho en panificadora:"
+      ],
+      "bullets": [
+        "Despega la harina de las esquinas con una espátula de silicona a los 3 minutos de empezar el mezclado para evitar grumos secos en el fondo.",
+        "Retira la pala amasadora justo cuando termine la fase de batido (antes de que empiece el horneado) si no quieres un agujero grande en la base del bizcocho.",
+        "Espera 10 minutos tras finalizar el ciclo antes de desmoldar para que la miga pierda vapor sin romperse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer yogur en una panificadora que no tiene programa específico de yogur?",
+      "answer": "Solo si cuenta con un modo manual o de fermentación que permita fijar la temperatura entre 40 °C y 42 °C sin activar la pala ni superar los 45 °C. Los programas de masa estándar suelen rondar los 30–34 °C (demasiado fríos para las bacterias lácticas) o incluyen giros de pala que cortan la cuajada."
+    },
+    {
+      "question": "¿Por qué la mermelada sale demasiado líquida al terminar el programa?",
+      "answer": "Es normal verla fluida mientras está hirviendo a más de 100 °C. Al enfriarse, la pectina y el azúcar gelifican. Si tras enfriar sigue líquida, le faltó pectina o acidez: puedes repetir el ciclo 15 minutos más añadiendo una cucharada de zumo de limón o media manzana rallada."
+    },
+    {
+      "question": "¿Se puede hornear un bizcocho con masa madre en el programa Cake?",
+      "answer": "No es recomendable, porque el programa Cake hornea casi de inmediato tras mezclar y no da tiempo a que la masa madre fermente. Si quieres aprovechar descarte de masa madre en un bizcocho rápido, úsalo como ingrediente líquido dentro de una receta que siga llevando levadura química (impulsor)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-panificadoras-automaticas-amazon",
+    "panasonic-sd-yr2550sxe-analisis",
+    "moulinex-pain-dore-ow2101-analisis",
+    "cecotec-bread-co-1500-perfectcook-analisis"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 186,
+  "slug": "receta-baguette-tradicional-francesa-poolish",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Baguette Tradicional Francesa con Poolish Paso a Paso en Horno Doméstico",
+  "metaDescription": "Logra una corteza fina que canta al enfriarse y miga cremosa irregular combinando poolish de 12 horas, formado con tensión y vapor intenso.",
+  "primaryKeyword": "receta baguette francesa tradicional poolish",
+  "secondaryKeywords": [
+    "barras pan crujientes alveoladas casa",
+    "baguette con poolish noche anterior"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta baguette francesa tradicional poolish",
+  "amazonBrandsModels": [
+    "Emile Henry Baguette Baker",
+    "De Buyer Bandeja Perforada Baguettes"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Baguette francesa con poolish",
+    "hydrationOrCapacity": "70% hidratación (3 barras de 300 g)",
+    "flourOrPower": "Harina T65 / Fuerza media W200",
+    "skillLevel": "Intermedio",
+    "bakingTime": "20–22 min a 245 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer baguettes francesas tradicionales en casa, prepara la noche anterior un poolish al 100% de hidratación con un 0,1% de levadura seca y déjalo madurar 12 horas. Al día siguiente mezcla el resto de harina de media fuerza (T65), aplica 3 pliegues suaves, forma barras de 300 g con tensión y hornea a 245 °C con vapor intenso durante 20 minutos.",
+  "products": [
+    {
+      "name": "Emile Henry Baguette Baker — Horno cerámico con tapa para barras",
+      "badge": "🥖 Mejor Vapor Sin Complicaciones",
+      "bestFor": "Conseguir corteza fina y crujiente en hornos domésticos que pierden vapor",
+      "categorySpec": "Molde refractario de cerámica vitrificada con tapa",
+      "capacityOrSize": "39 x 23 cm (capacidad para 3 mini-baguettes de 250 g)",
+      "powerOrMaterial": "Cerámica refractaria HR (High Resistance) hasta 270 °C",
+      "priceRange": "110 € – 140 € / $120 – $150",
+      "keySpecs": [
+        "Tapa abovedada con orificios que atrapa la humedad inicial",
+        "Tres canales acanalados que mantienen la forma cilíndrica",
+        "Superficie cerámica acanalada antiadherente",
+        "Apto para horno tradicional y lavavajillas"
+      ],
+      "pros": [
+        "Replica el efecto de una olla de hierro pero en formato barra",
+        "No requiere bandejas con piedras volcánicas ni agua hirviendo",
+        "Base con ranuras que evita que las barras se peguen"
+      ],
+      "cons": [
+        "La longitud máxima de barra queda limitada a 35 cm",
+        "Precio superior al de una bandeja metálica perforada"
+      ],
+      "analysis": "El mayor obstáculo para hornear baguettes en casa es que la masa fina se seca en los primeros cuatro minutos si la cámara del horno no está saturada de vapor. El molde Emile Henry Baguette Baker funciona como una pequeña cámara de panadería cerrada: la propia humedad que suelta la masa queda atrapada bajo la tapa cerámica durante los primeros 14 minutos de cocción, permitiendo que los cortes se abran en greñas limpias. Al retirar la tapa los últimos 6 minutos, el calor seco tuesta la corteza hasta dejarla fina y sonora al enfriarse.",
+      "queryES": "Emile Henry Baguette Baker",
+      "queryUS": "Emile Henry Baguette Baker"
+    },
+    {
+      "name": "De Buyer Bandeja Perforada Baguettes — Formato largo de obrador",
+      "badge": "🥐 Barras Largas Tradicionales",
+      "bestFor": "Hornear baguettes de 38–40 cm con máxima circulación de aire",
+      "categorySpec": "Bandeja acanalada perforada de aluminio revestido",
+      "capacityOrSize": "39 x 28 cm (3 o 4 canales según modelo)",
+      "powerOrMaterial": "Aluminio perforado antiadherente",
+      "priceRange": "28 € – 42 € / $32 – $46",
+      "keySpecs": [
+        "Microperforaciones que dejan pasar calor y vapor directo",
+        "Bordes ondulados que sostienen barras muy hidratadas",
+        "Calentamiento rápido y ligero peso",
+        "Apta para temperaturas de hasta 250 °C"
+      ],
+      "pros": [
+        "Suela crujiente y uniforme sin zonas húmedas abajo",
+        "Permite barras más largas que un molde cerámico cerrado",
+        "Precio asequible y larga vida útil"
+      ],
+      "cons": [
+        "Exige generar vapor aparte en la base del horno",
+        "Los recortes de masa pueden marcar ligeramente los agujeros"
+      ],
+      "analysis": "Si ya dispones de una buena fuente de vapor o de una piedra refractaria debajo, la bandeja perforada De Buyer ofrece la mejor ventilación para la suela de las barras. Sus canales mantienen la sección redonda durante la fermentación final y las perforaciones evitan que la condensación ablande la base. Es la herramienta más práctica cuando horneas tres o cuatro baguettes largas de 300 g al mismo tiempo.",
+      "queryES": "De Buyer bandeja perforada baguettes",
+      "queryUS": "De Buyer perforated baguette tray"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula exacta con Poolish (para 3 baguettes de 300 g)",
+      "level": 2,
+      "paragraphs": [
+        "La auténtica baguette francesa no busca una harina de gran fuerza ni una miga chiclosa; utiliza harina panadera de media fuerza (como una T65 francesa o una mezcla de 75% harina panadera W200 y 25% harina de fuerza) junto con un poolish nocturno que aporta extensibilidad, aroma láctico suave y color dorado."
+      ],
+      "table": {
+        "caption": "Fórmula panadera en gramos y porcentajes para 3 baguettes",
+        "headers": [
+          "Fase",
+          "Ingrediente",
+          "Cantidad",
+          "% Panadero",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "Poolish (noche anterior)",
+            "Harina panadera T65",
+            "150 g",
+            "28% del total",
+            "Mezclar 12–14 h antes a 20–22 °C"
+          ],
+          [
+            "Poolish (noche anterior)",
+            "Agua",
+            "150 g",
+            "28% del total",
+            "100% hidratación del prefermento"
+          ],
+          [
+            "Poolish (noche anterior)",
+            "Levadura seca instantánea",
+            "0,2 g",
+            "0,04%",
+            "Equivale a una pizca pequeña (punta cuchillo)"
+          ],
+          [
+            "Masa final",
+            "Harina panadera T65",
+            "380 g",
+            "72% del total",
+            "Total harina de la receta: 530 g"
+          ],
+          [
+            "Masa final",
+            "Agua",
+            "220 g",
+            "41,5%",
+            "Hidratación total de la fórmula: 70%"
+          ],
+          [
+            "Masa final",
+            "Sal fina",
+            "11 g",
+            "2,1%",
+            "Añadir tras 20 min de autólisis"
+          ],
+          [
+            "Masa final",
+            "Levadura seca instantánea",
+            "1,5 g",
+            "0,3%",
+            "Para asegurar fermentación regular"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Preparación del poolish y amasado suave sin sobrecalentar",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla los ingredientes del poolish la noche previa en un tarro alto hasta eliminar grumos. Estará en su punto cuando haya triplicado su volumen, presente burbujas finas en la superficie y muestre un ligero hundimiento central o un aroma dulce parecido al yogur y la avellana.",
+        "Al día siguiente, disuelve el poolish en los 220 g de agua y mezcla con los 380 g de harina dejando reposar 25 minutos (fermentólisis). Añade la sal y la levadura final, y amasa solo 3–4 minutos hasta integrar. Completa el desarrollo del gluten con 3 series de pliegues suaves cada 30 minutos durante las primeras dos horas de fermentación en bloque. Esta técnica preserva el color crema natural de la miga y evita oxidar los carotenoides de la harina."
+      ]
+    },
+    {
+      "heading": "División, preformado y formado con tensión progresiva",
+      "level": 2,
+      "paragraphs": [
+        "Vuelca la masa fermentada (tras subir un 60%–70% en bloque) sobre una mesa ligeramente enharinada y divídela con una rasqueta en 3 porciones iguales de unos 300 g. Preforma cada porción en un cilindro flojo sin apretar demasiado y tápalas con un paño durante 20 minutos para que el gluten se relaje."
+      ],
+      "bullets": [
+        "Aplana suavemente el cilindro con la palma para formar un rectángulo de unos 18 cm de ancho.",
+        "Dobla el tercio superior hacia el centro y sella ligeramente con los pulgares sin aplastar las burbujas.",
+        "Gira la pieza 180 grados, vuelve a doblar el borde hacia el centro y finalmente cierra el pliegue longitudinal con el talón de la mano.",
+        "Rueda la barra desde el centro hacia las puntas aplicando presión suave hasta alcanzar 35–38 cm de largo.",
+        "Coloca las barras con el cierre hacia arriba en un paño de lino (couche) bien enharinado con pliegues separadores."
+      ]
+    },
+    {
+      "heading": "Greñado en paralelo al eje y horneado con vapor",
+      "level": 2,
+      "paragraphs": [
+        "Tras 40–50 minutos de fermentación final (cuando al presionar suavemente con el dedo la marca vuelve despacio), pasa las barras a la pala o bandeja con el cierre hacia abajo. El greñado de la baguette es distinto al de una hogaza: realiza 5 cortes solapados entre sí, casi paralelos al eje central de la barra (apenas 10 grados de inclinación) y con la cuchilla inclinada a 30 grados respecto a la superficie.",
+        "Introduce las barras en el horno precalentado a 245 °C con abundante vapor durante los primeros 10 minutos. Luego ventila el exceso de humedad y hornea 10–12 minutos más a 230 °C hasta lograr una corteza dorada intensa. Deja enfriar 30 minutos sobre rejilla para escuchar el característico crujido de la corteza al contraerse."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si los cortes de tu baguette salen anchos y sin pestaña, probablemente la barra se secó durante la fermentación final o entraste al horno con poco vapor inicial."
+      }
+    },
+    {
+      "heading": "Cómo conservar y regenerar baguettes en casa",
+      "level": 2,
+      "paragraphs": [
+        "La baguette tradicional tiene una vida óptima corta por su corteza fina y ausencia de grasas: está en su mejor momento entre 1 y 6 horas después de salir del horno. Nunca la guardes en bolsa de plástico hermética mientras esté tibia, ya que la humedad interior reblandecerá la corteza en minutos.",
+        "Si sobran barras, envuélvelas en papel o congélalas enteras en cuanto estén completamente frías. Para regenerarlas, pulveriza ligeramente con agua y hornea 5 minutos a 200 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer esta receta solo con harina común de supermercado?",
+      "answer": "Si tu harina común tiene al menos un 10,5%–11% de proteína, sí funcionará bajando la hidratación al 66% (350 g agua totales). Si tiene menos del 10% de proteína, conviene mezclarla con un 25% de harina de fuerza."
+    },
+    {
+      "question": "¿Por qué mis baguettes salen pálidas y duras por fuera?",
+      "answer": "Suele deberse a un horno demasiado frío (<220 °C), falta de vapor en los primeros 8 minutos o un poolish pasado de fermentación que consumió todos los azúcares disponibles para el dorado."
+    },
+    {
+      "question": "¿Se puede hacer el poolish con masa madre en lugar de levadura seca?",
+      "answer": "Sí, sustituyendo la levadura del poolish por 30 g de masa madre activa y dejando madurar el prefermento unas 10–12 horas. El sabor será ligeramente más ácido pero igual de aromático."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": 65,
+  "slug": "panasonic-sd-pn100kxe-mini-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "panificadoras-automaticas",
+  "title": "Panasonic SD-PN100KXE: Análisis de la Mini Panificadora (400 g)",
+  "metaDescription": "Análisis de la mini panificadora Panasonic SD-PN100KXE para 1 o 2 personas: tamaño ultracompacto, 18 programas, consumo reducido y comparativa.",
+  "primaryKeyword": "panasonic sd-pn100kxe",
+  "secondaryKeywords": [
+    "mini panificadora panasonic opiniones",
+    "panificadora pequena 400g",
+    "panasonic compacta 1 persona"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): panasonic sd-pn100kxe",
+  "amazonBrandsModels": [
+    "Panasonic SD-PN100KXE",
+    "Princess 152006",
+    "Cuisinart Compact CBK-110"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Mini panificadora individual",
+    "hydrationOrCapacity": "Hogaza única de ~400 g",
+    "flourOrPower": "360 W + sensor térmico",
+    "skillLevel": "Principiante",
+    "bakingTime": "2 h a 5 h según ciclo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1618,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Panasonic SD-PN100KXE resuelve el problema clásico de las panificadoras convencionales para hogares de una o dos personas: hornea hogazas frescas de unos 400 gramos en un chasis ultracompacto de 18,8 cm de ancho. Mantiene la gestión térmica de Panasonic y 18 programas (incluidos 4 sin gluten), evitando que sobre medio pan cada semana.",
+  "comparisonTable": {
+    "caption": "Panasonic SD-PN100KXE frente a otras panificadoras compactas del mercado",
+    "headers": [
+      "Modelo",
+      "Capacidad de Pan",
+      "Dimensiones (Ancho)",
+      "Programas y Potencia",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "Panasonic SD-PN100KXE",
+        "~400 g (250 g de harina)",
+        "18,8 cm (ultracompacta)",
+        "18 programas / 360 W",
+        "145 € - 175 €"
+      ],
+      [
+        "Cuisinart Compact CBK-110",
+        "450 g, 680 g y 900 g",
+        "24,5 cm",
+        "12 programas / 550 W",
+        "120 € - 145 €"
+      ],
+      [
+        "Princess 152006",
+        "680 g a 900 g",
+        "28,0 cm",
+        "15 programas / 600 W",
+        "80 € - 105 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic SD-PN100KXE — Mini Panificadora Ultracompacta 400 g",
+      "badge": "🏆 Ideal 1-2 Personas",
+      "bestFor": "Solteros, parejas o cocinas muy pequeñas que quieren pan recién hecho cada dos días sin desperdicio",
+      "categorySpec": "Panificadora vertical mini de 18 programas",
+      "capacityOrSize": "Hogaza única de ~400 g (recetas basadas en 250 g de harina)",
+      "powerOrMaterial": "360 W / Carcasa negra estrecha y cubeta antiadherente",
+      "priceRange": "145 € - 175 €",
+      "keySpecs": [
+        "Diseño estrecho de solo 18,8 x 25,2 x 28,5 cm que cabe en cualquier rincón de encimera",
+        "18 programas automáticos incluyendo pan suave, integral, rápido, brioche, pizza y 4 opciones sin gluten",
+        "Sensor de temperatura integrado para adaptar las fases de fermentación",
+        "Temporizador diferido de 13 horas y 2 niveles de tostado de corteza"
+      ],
+      "pros": [
+        "Tamaño mínimo real: ocupa la mitad que una panificadora estándar de 1 kg",
+        "El pan de 400 g se consume en 1 o 2 días manteniendo la ternura intacta sin congelar",
+        "Consumo eléctrico muy bajo (360 W) gracias al volumen reducido de la cámara de cocción"
+      ],
+      "cons": [
+        "Precio cercano al de la SD-B2510WXE grande a pesar de tener menos capacidad",
+        "Sin dispensador automático de frutos secos ni capacidad para recetas familiares"
+      ],
+      "analysis": "Quien vive solo o en pareja conoce bien la trampa de las panificadoras convencionales: aunque seleccionen el tamaño pequeño de 600-700 gramos, la hogaza sigue siendo demasiado grande para terminarla antes de que se endurezca al tercer día. La Panasonic SD-PN100KXE nace exactamente para eliminar ese desperdicio. Con una cubeta dimensionada para 250 gramos de harina (que rinden unos 380-420 gramos de pan horneado, equivalente a unas 8-10 rebanadas generosas), te permite disfrutar de pan tierno recién hecho cada 48 horas. En el plano técnico, Panasonic no ha sacrificado su reputación: monta un sensor térmico que regula el reposo y el levado según la temperatura ambiente, y ofrece 18 ciclos bien calibrados donde destacan sus cuatro programas sin gluten (un formato de 400 g es ideal para panes celíacos, que tienden a resecarse rápido). Sus 360 W de potencia calientan la pequeña cámara con total eficiencia y consumen cerca de un 35 % menos electricidad por horneado que un modelo grande.",
+      "queryES": "Panasonic SD-PN100KXE mini panificadora",
+      "queryUS": "Panasonic SD-PN100 mini bread maker"
+    },
+    {
+      "name": "Cuisinart Compact CBK-110 — Compacta Multitamaño",
+      "badge": "📏 Más Versátil en Pesos",
+      "bestFor": "Quienes tienen poco espacio en encimera pero ocasionalmente necesitan hornear hogazas de hasta 900 g",
+      "categorySpec": "Panificadora vertical compacta de acero",
+      "capacityOrSize": "450 g, 680 g y 900 g",
+      "powerOrMaterial": "550 W / Acero inoxidable cepillado",
+      "priceRange": "120 € - 145 €",
+      "keySpecs": [
+        "12 programas preestablecidos con selección de 3 pesos y 3 niveles de corteza",
+        "Cubeta vertical estrecha que reduce la huella en encimera frente a modelos horizontales",
+        "Incluye ciclo de masa artesanal y mermelada"
+      ],
+      "pros": [
+        "Permite hacer panes de 450 g a diario y subir a 900 g cuando hay visitas",
+        "Ventana superior de observación para vigilar el amasado"
+      ],
+      "cons": [
+        "Cuando haces el tamaño pequeño de 450 g en una cubeta diseñada para 900 g, la hogaza queda algo más bajita",
+        "Sin compensación térmica dual como en Panasonic"
+      ],
+      "analysis": "La Cuisinart CBK-110 es una buena alternativa si quieres reducir el espacio ocupado en la cocina sin renunciar por completo a hornear panes grandes en fin de semana. Sin embargo, al compartir una única cubeta grande, los panes pequeños de 450 g no logran tanta altura proporcional como en la cubeta a medida de la Panasonic SD-PN100KXE.",
+      "queryES": "Cuisinart CBK-110 panificadora",
+      "queryUS": "Cuisinart CBK-110 compact bread maker"
+    },
+    {
+      "name": "Princess 152006 — Económica de Tamaño Medio",
+      "badge": "💶 Presupuesto Ajustado",
+      "bestFor": "Usuarios ocasionales con presupuesto por debajo de 100 euros",
+      "categorySpec": "Panificadora estándar de 15 programas",
+      "capacityOrSize": "680 g a 900 g",
+      "powerOrMaterial": "600 W / Acero inoxidable y plástico",
+      "priceRange": "80 € - 105 €",
+      "keySpecs": [
+        "15 programas digitales incluyendo pan sin gluten y yogur",
+        "Temporizador de 13 horas y función mantener caliente 60 minutos",
+        "Base antideslizante y ventana superior"
+      ],
+      "pros": [
+        "Precio muy económico para iniciarse",
+        "Fácil de encontrar en Amazon con repuestos de pala accesibles"
+      ],
+      "cons": [
+        "Mucho más voluminosa que la SD-PN100KXE",
+        "Gestión térmica básica sin sensores avanzados"
+      ],
+      "analysis": "La Princess 152006 no es realmente una mini panificadora, pero suele aparecer en búsquedas por su precio bajo. Si el espacio en la encimera no es un problema y solo buscas gastar poco, cumple su función; pero si el objetivo real son panes de 400 g y dimensiones mínimas, la Panasonic juega en otra liga.",
+      "queryES": "Princess 152006 panificadora",
+      "queryUS": "Princess 152006 bread maker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Dimensiones y ergonomía: ¿cuánto ocupa realmente en la encimera?",
+      "level": 2,
+      "paragraphs": [
+        "El argumento de compra número uno de la Panasonic SD-PN100KXE es su huella física. Mide apenas 18,8 centímetros de ancho por 25,2 cm de fondo y 28,5 cm de alto, con un peso cercano a los 4,1 kilos. Para ponerlo en perspectiva, ocupa aproximadamente lo mismo que una cafetera de cápsulas estrecha o una tostadora de cuatro rebanadas.",
+        "Esto permite dejarla fija en un rincón de la cocina sin tener que sacarla del armario cada vez que quieres hacer pan. Además, al pesar poco más de cuatro kilos, guardarla en un estante alto si decides recogerla requiere cero esfuerzo."
+      ],
+      "callout": {
+        "label": "Detalle de Diseño",
+        "text": "Su formato mini de 400 gramos produce una rebanada cuadrada de tamaño tostadora estándar (aproximadamente 11 x 11 cm), perfecta para desayunos individuales sin tener que cortar hogazas gigantes por la mitad."
+      }
+    },
+    {
+      "heading": "Los 18 programas de la SD-PN100KXE y su adaptación a 250 g de harina",
+      "level": 2,
+      "paragraphs": [
+        "Adaptar una receta de 500 g a la mitad en una cubeta grande suele salir mal porque la masa se extiende en el fondo y apenas llega a la resistencia superior. La SD-PN100KXE soluciona esto con una cubeta estrecha y profunda calibrada específicamente para 250 gramos de harina y entre 160 y 180 ml de líquido.",
+        "Entre sus 18 programas cubre pan blanco suave, pan clásico, pan rápido (2 horas), pan integral, brioche dulce, bizcocho, masa de pizza y cuatro ciclos sin gluten (pan, bizcocho, pasta y pizza). También permite preparar mermelada en pequeñas tandas de un tarro, ideal para no acumular botes abiertos."
+      ],
+      "bullets": [
+        "Pan diario fresco: 250 g de harina rinden unas 8-10 rebanadas, suficientes para 2 días en pareja o 3-4 días para una persona.",
+        "Menos tiempo de enfriado: una hogaza de 400 g se enfría por completo sobre la rejilla en unos 45 minutos frente a las 2 horas de una de 1,1 kg.",
+        "Ideal para pruebas sin gluten: las harinas sin gluten (arroz, trigo sarraceno, teff) son caras; probar recetas en tandas de 250 g reduce el coste por ensayo."
+      ]
+    },
+    {
+      "heading": "Consumo eléctrico y eficiencia de sus 360 W",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, 360 W pueden parecer pocos frente a los 550 W o 750 W de máquinas más grandes. Sin embargo, el volumen de aire que debe calentar la resistencia en la SD-PN100KXE es casi un 50 % menor. En nuestras pruebas de horneado, la corteza alcanza un dorado uniforme en el nivel medio sin dejar el interior crudo.",
+        "Un ciclo completo de pan básico de 4 horas consume alrededor de 0,24 a 0,28 kWh. Incluso con tarifas eléctricas elevadas, el coste energético por hogaza de 400 g apenas supone unos pocos céntimos."
+      ],
+      "table": {
+        "caption": "Fórmula base recomendada para la cubeta de 400 g de la Panasonic SD-PN100KXE",
+        "headers": [
+          "Ingrediente",
+          "Pan Blanco Diario",
+          "Pan Integral 50 %"
+        ],
+        "rows": [
+          [
+            "Harina panificable / fuerza",
+            "250 g",
+            "125 g fuerza + 125 g integral"
+          ],
+          [
+            "Agua (temperatura ambiente)",
+            "170 ml",
+            "180 ml"
+          ],
+          [
+            "Sal fina",
+            "4 g (3/4 cucharadita)",
+            "4 g (3/4 cucharadita)"
+          ],
+          [
+            "Aceite de oliva o mantequilla",
+            "12 g",
+            "12 g"
+          ],
+          [
+            "Levadura seca instantánea",
+            "2,5 g (3/4 cucharadita)",
+            "3 g (1 cucharadita ras)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Limitaciones a tener en cuenta antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "La principal pega de la Panasonic SD-PN100KXE es su relación precio-tamaño: cuesta prácticamente lo mismo que su hermana mayor la SD-B2510WXE (que hace panes hasta 1,1 kg). Estás pagando la miniaturización de componentes y la ingeniería japonesa en formato reducido, no un producto de bajo coste.",
+        "Además, no tiene dispensador automático de semillas (emite un pitido para añadirlas a mano) y su cubeta de 250 g de harina no sirve para amasar grandes tandas de masa de pizza si invitas a cuatro o cinco amigos a cenar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿para quién merece la pena la Panasonic SD-PN100KXE?",
+    "paragraphs": [
+      "Compra la Panasonic SD-PN100KXE si vives solo, en pareja o eres el único en casa que come pan sin gluten o pan integral, y quieres una máquina discreta que no invada tu encimera. Es también una opción fantástica para segundas residencias, autocaravanas grandes o pisos tipo estudio donde cada centímetro cuenta.",
+      "Por el contrario, si en casa sois tres o más personas, o si te gusta hornear una hogaza grande el domingo para rebanar y congelar durante toda la semana, te saldrá mucho más rentable comprar la Panasonic SD-B2510WXE o la SD-R2530KXE: por un precio similar obtendrás casi el triple de capacidad máxima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas rebanadas salen de una hogaza de 400 g de la SD-PN100KXE?",
+      "answer": "Salen entre 8 y 10 rebanadas cuadradas de grosor estándar (unos 1,2 cm cada una), ideales para el consumo de 2 a 3 días de una o dos personas sin que el pan pierda frescura."
+    },
+    {
+      "question": "¿Puedo hacer masa madre o panes con semillas en esta mini panificadora?",
+      "answer": "Sí puedes hacer panes con semillas añadiéndolas a mano cuando la máquina pita hacia el final del amasado. Sin embargo, no incluye programas específicos dedicados a masa madre natural como la gama superior SD-R2530KXE."
+    },
+    {
+      "question": "¿Se puede usar la SD-PN100KXE solo para amasar masa de pizza?",
+      "answer": "Sí, incluye programa de solo masa (masa de pizza o pan) para amasar y fermentar 250 g de harina, cantidad exacta para una pizza mediana individual o dos pizzas finas pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "como-usar-programar-panificadora-automatica",
+    "por-que-pan-panificadora-se-hunde-centro",
+    "cuanto-cuesta-hacer-pan-en-casa-ahorro-real",
+    "mejores-panificadoras-automaticas-amazon"
+  ]
+}

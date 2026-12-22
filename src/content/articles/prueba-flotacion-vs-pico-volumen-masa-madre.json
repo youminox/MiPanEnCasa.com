@@ -1,0 +1,192 @@
+{
+  "id": 68,
+  "slug": "prueba-flotacion-vs-pico-volumen-masa-madre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Prueba de Flotación vs Pico de Volumen: Cuándo Usar tu Masa Madre",
+  "metaDescription": "Por qué la prueba del vaso de agua falla con centeno o masa madre sólida y qué señales visuales (cúpula, burbujas y aroma) garantizan fuerza real.",
+  "primaryKeyword": "prueba de flotacion masa madre",
+  "secondaryKeywords": [
+    "cuando esta lista masa madre para hornear",
+    "pico de actividad cupula fermento"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: prueba de flotacion masa madre",
+  "amazonBrandsModels": [
+    "Kefirko Sourdough Fermenter",
+    "Kilner Sourdough Starter Set"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Punto óptimo de fermento",
+    "hydrationOrCapacity": "Pico 2x a 3x de volumen",
+    "flourOrPower": "Trigo / Centeno / Sólida",
+    "skillLevel": "Principiante a intermedio",
+    "bakingTime": "3 h a 6 h tras refresco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La prueba de flotación en un vaso de agua solo mide si hay suficiente gas atrapado en ese instante, pero falla con frecuencia en masa madre de centeno, integral o sólida al 50 %, y da falsos positivos cuando la masa ya está sobrefermentada. Medir el pico de volumen (2x a 3x), observar la cúpula y oler el cultivo es mucho más fiable.",
+  "products": [
+    {
+      "name": "Kefirko Sourdough Fermenter — Medición Exacta del Pico",
+      "badge": "🏆 Adiós Falsos Positivos",
+      "bestFor": "Visualizar con exactitud cuándo el fermento alcanza 2x o 3x y justo antes de colapsar",
+      "categorySpec": "Tarro graduado de vidrio con anillo marcador",
+      "capacityOrSize": "900 ml",
+      "powerOrMaterial": "Vidrio borosilicato de paredes rectas",
+      "priceRange": "28 € - 35 €",
+      "keySpecs": [
+        "Anillo elástico móvil para fijar la altura exacta tras el refresco",
+        "Escala lateral en mililitros para calcular duplicación o triplicación sin estimar a ojo",
+        "Tapa con flujo de aire que mantiene la cúpula hidratada"
+      ],
+      "pros": [
+        "Elimina la incertidumbre de la prueba del vaso de agua",
+        "Paredes completamente rectas que facilitan ver el colapso de la cúpula"
+      ],
+      "cons": [
+        "Precio superior al de un tarro estándar"
+      ],
+      "analysis": "Para aplicar el método del pico de volumen con precisión necesitas un recipiente recto y una marca clara del nivel inicial. El anillo deslizante del Kefirko permite saber de un vistazo si tu masa madre ha alcanzado 2,5x y sigue abombada.",
+      "queryES": "Kefirko Sourdough Fermenter",
+      "queryUS": "Kefirko Sourdough Fermenter"
+    },
+    {
+      "name": "Kilner Sourdough Starter Set — Tarro Boca Ancha",
+      "badge": "💰 Clásico Eficaz",
+      "bestFor": "Observar el tejido alveolar lateral y medir con banda elástica en refrescos diarios",
+      "categorySpec": "Set de 2 tarros de vidrio de 350 ml",
+      "capacityOrSize": "350 ml por unidad",
+      "powerOrMaterial": "Vidrio transparente + banda medidora + termómetro",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Incluye banda elástica indicadora y etiqueta termómetro de cristal líquido",
+        "Boca ancha sin estrechamientos para no desgasificar al sacar la cucharada",
+        "Dos tarros para alternar limpio en cada horneado"
+      ],
+      "pros": [
+        "El termómetro adherido ayuda a predecir las horas hasta el pico",
+        "Fácil de limpiar y apto para lavavajillas"
+      ],
+      "cons": [
+        "Capacidad pensada para dosis de 100-180 g de prefermento"
+      ],
+      "analysis": "El conjunto Kilner incluye las dos herramientas clave para abandonar la prueba de flotación: una banda elástica para marcar la altura de partida y un termómetro lateral que te indica si el tarro está a 22 °C o a 27 °C.",
+      "queryES": "Kilner Sourdough Starter Set",
+      "queryUS": "Kilner Sourdough Starter Set"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué mide realmente la prueba de flotación y por qué engaña",
+      "level": 2,
+      "paragraphs": [
+        "La prueba de flotación consiste en dejar caer una cucharadita de masa madre en un vaso de agua templada: si flota, supuestamente está lista para amasar; si se hunde, supuestamente le falta fuerza. Sobre el papel tiene lógica física: una masa llena de dióxido de carbono es menos densa que el agua.",
+        "El problema es que la flotabilidad depende de factores que nada tienen que ver con la salud biológica del cultivo. Si al coger la cucharada presionas contra el borde del tarro y aplastas las burbujas, una masa madre potentísima se irá directo al fondo como una piedra. Y a la inversa: una masa madre pasada de fermentación que ya ha empezado a degradar su gluten puede seguir reteniendo microburbujas suficientes para flotar, pero cuando la mezcles con la harina producirá un pan ácido, plano y sin empuje en el horno."
+      ],
+      "callout": {
+        "label": "Fallo Seguro",
+        "text": "Nunca uses la prueba de flotación con masa madre de centeno integral ni con masa madre sólida (50 %). Su densidad natural o falta de gluten hace que se hundan casi siempre aunque estén en plena explosión fermentativa."
+      }
+    },
+    {
+      "heading": "Comparativa de fiabilidad: vaso de agua vs señales del pico",
+      "level": 2,
+      "paragraphs": [
+        "En obradores profesionales nadie tira trozos de masa madre a un vaso de agua. Se evalúa el conjunto de cuatro indicadores físicos que describen en qué punto exacto de su curva metabólica se encuentra el cultivo."
+      ],
+      "table": {
+        "caption": "Fiabilidad de los métodos para detectar el momento óptimo de uso",
+        "headers": [
+          "Método",
+          "Funciona en Trigo Blanco",
+          "Funciona en Centeno / Sólida",
+          "Riesgo de error"
+        ],
+        "rows": [
+          [
+            "Prueba de flotación (agua)",
+            "Solo a veces (si no desgasificas)",
+            "No (se hunde por densidad)",
+            "Alto: da falsos negativos y positivos"
+          ],
+          [
+            "Pico de volumen (2x - 3x)",
+            "Sí, muy preciso",
+            "Sí (1,8x - 2x en centeno)",
+            "Muy bajo con tarro recto y goma"
+          ],
+          [
+            "Geometría de la cúpula",
+            "Sí, indicador infalible",
+            "Sí (abombada con microcráteres)",
+            "Mínimo"
+          ],
+          [
+            "Aroma láctico / acético",
+            "Sí",
+            "Sí",
+            "Mínimo con algo de práctica"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Las 4 señales del pico de actividad perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr hogazas con buena greña y miga abierta, el momento ideal de incorporación está justo en el tramo final de subida o en el pico máximo, antes de que la curva empiece a descender."
+      ],
+      "bullets": [
+        "1. Crecimiento de 2x a 3x: Marca el nivel inicial tras refrescar con una goma elástica. En trigo blanco o mezcla 80/20 debe haber alcanzado entre 2,5 y 3 veces su altura inicial.",
+        "2. Cúpula abombada (efecto champiñón): Mira la superficie superior. Mientras sube, el centro está más alto que los bordes pegados al vidrio. Cuando la cúpula se aplana por completo o ves una mancha húmeda de descenso en las paredes del tarro, ya pasó su pico.",
+        "3. Red de burbujas en toda la altura: A través del cristal debes ver alveolos grandes y estirados desde el fondo hasta arriba, no solo espuma fina en la capa superior.",
+        "4. Aroma dulce-láctico: Al acercar la nariz tras abrir la tapa, debe oler a yogur fresco, fruta madura o crema ácida suave. Si huele a vinagre fuerte o acetona, las bacterias han consumido todo el azúcar y el fermento debilitará el gluten de tu masa."
+      ]
+    },
+    {
+      "heading": "Qué hacer si llegas tarde y la masa madre ya ha bajado",
+      "level": 2,
+      "paragraphs": [
+        "Es normal que un día de calor el cultivo suba más rápido de lo previsto y lo encuentres hundido dos centímetros respecto a la marca máxima en las paredes del tarro. Si solo ha bajado ligeramente (un 10-15 %) y sigue esponjosa y con aroma agradable, todavía puedes usarla sin problema, aunque la fermentación en bloque será algo más ácida.",
+        "En cambio, si ha colapsado por completo hasta casi su altura inicial, está muy líquida y desprende olor punzante a alcohol o acetona, no la eches a una hogaza de fermentación larga: las proteasas activadas por la acidez degradarán la malla de gluten y el pan se desparramará al salir del banneton. Hazle un refresco rápido en proporción 1:1:1 con agua templada (27 °C) y en 3 horas volverá a estar en su pico."
+      ]
+    },
+    {
+      "heading": "Cómo sincronizar el pico con tu horario de amasado",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no vivir esclavo del tarro es jugar con la proporción del refresco. Si quieres amasar en 3,5 o 4 horas, refresca en proporción 1:1:1 (por ejemplo, 40 g de madre + 40 g de harina + 40 g de agua a 26 °C). Si prefieres refrescar antes de irte a dormir para amasar a las 8 de la mañana siguiente, sube la dosis de harina nueva a 1:4:4 o 1:5:5 (15 g de madre + 75 g de harina + 75 g de agua fresca a 20 °C). Así la masa madre tardará entre 9 y 11 horas en llegar exactamente a su cúpula perfecta justo cuando te levantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar la masa madre justo cuando empieza a subir o en su pico máximo?",
+      "answer": "El rango óptimo va desde que ha duplicado (2x) con cúpula muy abombada hasta el pico máximo (2,5x - 3x). Usarla justo antes del pico (en plena fase ascendente, llamada 'masa madre joven') aporta levaduras muy vigorosas y un pan menos ácido."
+    },
+    {
+      "question": "¿Por qué mi masa madre flota pero mi pan queda denso y sin alveolos?",
+      "answer": "Porque la flotación solo indica presencia de gas atrapado, no fuerza fermentativa ni salud del gluten. Si tu masa madre es muy joven (menos de 10 días) o está sobrefermentada, puede flotar por burbujas residuales pero carecer de población suficiente de levaduras para levantar 500 g de harina."
+    },
+    {
+      "question": "¿Puedo refrigerar la masa madre cuando ya está en su pico para usarla al día siguiente?",
+      "answer": "Si ya alcanzó su pico y no puedes amasar, métela en la nevera para frenar la caída durante 6-12 horas. Aunque perderá un poco de gas al enfriarse, mantendrá buena actividad para amasar al día siguiente; si pasan más de 24 horas, conviene darle un refresco corto antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

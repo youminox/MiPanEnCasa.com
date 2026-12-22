@@ -1,0 +1,190 @@
+{
+  "id": 138,
+  "slug": "lavado-masa-madre-bagnetto-italiano-acidez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Lavado de Masa Madre (Bagnetto) al Estilo Italiano para Masas Dulces",
+  "metaDescription": "Técnica tradicional de maestros panettoneros para lavar el exceso de ácidos acéticos en agua templada y recuperar el equilibrio del cultivo.",
+  "primaryKeyword": "lavado masa madre bagnetto italiano",
+  "secondaryKeywords": [
+    "quitar acidez lievito madre",
+    "baño agua azucar masa madre"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: lavado masa madre bagnetto italiano",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Caputo Manitoba Oro"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bagnetto Italiano",
+    "hydrationOrCapacity": "Agua a 26 °C – 28 °C",
+    "flourOrPower": "Baño de 15–20 minutos",
+    "skillLevel": "Avanzado",
+    "bakingTime": "3 refrescos posteriores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bagnetto es un baño de masa madre en agua templada (26 °C–28 °C) con una pizca de azúcar (2 g por litro) durante 15 a 20 minutos. Permite disolver el exceso de ácido acético acumulado en cultivos descuidados o muy ácidos antes de realizar dos o tres refrescos seguidos para elaborar panettone, pandoro o brioche.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital de Lectura Instantánea",
+      "badge": "🌡️ Precisión obligatoria en bagnetto",
+      "bestFor": "Controlar los 27 °C exactos del agua del baño y la temperatura del corazón del panettone",
+      "categorySpec": "Termómetro sonda plegable impermeable",
+      "capacityOrSize": "Lectura en 2–3 segundos",
+      "powerOrMaterial": "Acero inox / Cuerpo IP65",
+      "priceRange": "18€ – 25€",
+      "keySpecs": [
+        "Precisión de ±0,5 °C en el rango de fermentación (20–40 °C)",
+        "Pantalla retroiluminada auto-rotatoria para zurdos y diestros",
+        "Sonda fina de acero inoxidable resistente al lavado bajo el grifo"
+      ],
+      "pros": [
+        "Imprescindible para no quemar las levaduras en el baño (si pasa de 35 °C mueren)",
+        "Sirve después para comprobar la cocción interna de brioches y panettones (92–94 °C)",
+        "Imán trasero para tenerlo siempre a mano en la nevera"
+      ],
+      "cons": [
+        "Requiere pila AAA",
+        "No puede dejarse dentro del horno cerrado durante la cocción"
+      ],
+      "analysis": "En el lavado o bagnetto italiano la temperatura del agua es crítica: por debajo de 22 °C los ácidos se disuelven peor y el fermento se enfría; por encima de 32 °C favoreces bacterias indeseadas o matas las levaduras. Con el ThermoPro TP19H verificas los 27 °C exactos del baño en dos segundos antes de sumergir las rodajas de masa madre.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    },
+    {
+      "name": "Caputo Manitoba Oro (1 kg) — Harina de Gran Fuerza (W360+)",
+      "badge": "🌾 Base para refrescos de panettone",
+      "bestFor": "Refrescar la masa madre tras el bagnetto y sostener masas ricas en mantequilla",
+      "categorySpec": "Harina de gran fuerza tipo 0",
+      "capacityOrSize": "Paquete 1 kg",
+      "powerOrMaterial": "Proteína 14,5% / W 360–380",
+      "priceRange": "4€ – 7€",
+      "keySpecs": [
+        "Alveolado elástico y enorme tolerancia a fermentaciones largas",
+        "Fuerza W360–380 ideal para llevar masa madre líquida a sólida (lievito madre)",
+        "Absorción elevada de yemas, azúcar y mantequilla"
+      ],
+      "pros": [
+        "Resiste tres refrescos consecutivos sin debilitarse",
+        "Fácil de encontrar en Amazon en paquetes de 1 kg"
+      ],
+      "cons": [
+        "Demasiado tenaz si se usa al 100% para pan rústico común",
+        "Requiere amasado mecánico o buen reposo en masas sólidas"
+      ],
+      "analysis": "Después de lavar la masa madre en agua, los tres refrescos sucesivos necesitan una harina de gran fuerza capaz de retener el gas mientras recuperas el equilibrio láctico. La Caputo Manitoba Oro es el estándar de oro para reactivar el lievito madre antes de abordar cualquier gran masa dulce navideña.",
+      "queryES": "Caputo Manitoba Oro 1 kg",
+      "queryUS": "Caputo Manitoba Oro flour"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre químicamente durante un bagnetto (y cuándo es necesario)",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de las semanas —sobre todo si guardas la masa madre en nevera entre horneados— las bacterias heterofermentativas producen un exceso de ácido acético (el responsable del olor punzante a vinagre y del sabor agrio que rompe las cadenas de gluten). Para hacer una hogaza rústica de trigo y centeno, un toque ácido resulta incluso agradable, pero en masas dulces cargadas de mantequilla y yemas como el panettone, el exceso de acidez arruina el aroma y debilita la estructura.",
+        "El bagnetto (baño en italiano) consiste en cortar la masa madre sólida en rodajas finas y sumergirlas en agua templada ligeramente azucarada. El ácido acético, al ser altamente hidrosoluble, migra hacia el agua del baño por ósmosis mientras la mínima cantidad de azúcar reactiva suavemente las levaduras. Al escurrir la masa y descartar el agua, eliminas gran parte de la acidez acumulada sin perder tu colonia microbiológica."
+      ]
+    },
+    {
+      "heading": "Parámetros exactos para realizar el lavado paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Esta técnica está pensada originalmente para masa madre sólida al 45%–50% de hidratación (lievito madre), ya que una masa madre líquida al 100% se disolvería por completo en el agua. Si tu masa madre es líquida, realiza primero un par de refrescos reduciendo el agua hasta obtener una bola firme."
+      ],
+      "table": {
+        "caption": "Guía de parámetros para un bagnetto seguro y efectivo",
+        "headers": [
+          "Parámetro",
+          "Valor recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Temperatura del agua",
+            "26 °C – 28 °C",
+            "Facilita la disolución de ácidos sin estresar ni matar las levaduras"
+          ],
+          [
+            "Proporción de agua",
+            "1 litro por cada 100–150 g de masa madre",
+            "Evita que el baño se sature rápido de ácido"
+          ],
+          [
+            "Azúcar o miel (opcional)",
+            "2 g por litro de agua (0,2%)",
+            "Estímulo osmótico suave para las levaduras"
+          ],
+          [
+            "Tiempo de inmersión",
+            "15 – 20 minutos máximo",
+            "Suficiente para lavar las rodajas sin deshacer el gluten"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Protocolo completo: del baño a los tres refrescos de recuperación",
+      "level": 2,
+      "paragraphs": [
+        "El bagnetto nunca se hace justo antes de mezclar la masa final; es el primer paso de una puesta a punto que culmina con varios refrescos encadenados."
+      ],
+      "bullets": [
+        "Corta tu lievito madre en rodajas de 1 cm de grosor y sumérgelas con suavidad en el bol con agua a 27 °C y 2 g de azúcar disuelto.",
+        "Observa cómo las rodajas se hunden al principio y, pasados 10–15 minutos, suelen flotar parcialmente hacia la superficie.",
+        "Saca las rodajas con las manos limpias escurriéndolas con delicadeza sin apretar en exceso (conserva la humedad que absorbieron por fuera; pesa cuánto pesa ahora la masa escurrida).",
+        "Realiza el Primer Refresco inmediato: por cada 100 g de masa madre escurrida, añade 100 g de harina de gran fuerza (Manitoba) y apenas 35–40 g de agua (menos de lo normal porque la masa ya viene mojada del baño).",
+        "Deja fermentar 3,5–4 horas a 27–28 °C hasta que triplique y encadena dos refrescos más en proporción 1:1:0,45 antes de amasar tu panettone o brioche."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si al tocar la masa madre ves que está tan degradada y pegajosa que empieza a deshacerse en hilos nada más tocar el agua, acorta el baño a 8 minutos y añade un poco más de harina en el primer refresco."
+      }
+    },
+    {
+      "heading": "Señales de que tu masa madre necesita un bagnetto urgente",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta lavar la masa madre cada semana; abusar de este método puede empobrecer la flora microbiana. Resérvalo exclusivamente para tres escenarios claros: cuando el cultivo huele intensamente a acetona o vinagre fuerte tras semanas olvidado en la nevera, cuando vas a preparar grandes masas festivas dulces (panettone, colomba, roscón de masa madre) o cuando el pH medido baja por debajo de 3,8 y las masas pierden elasticidad."
+      ]
+    },
+    {
+      "heading": "Alternativa sin baño para cultivos líquidos al 100%",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas siempre con masa madre líquida al 100% de hidratación y notas exceso de acidez, no intentes sumergirla en agua porque la perderás por el desagüe. En su lugar, aplica una serie de tres refrescos cálidos consecutivos en proporción alta (1:4:4 o 1:5:5 —por ejemplo, 10 g de masa madre + 40 g de agua a 28 °C + 40 g de harina fuerte—) dejando que alcance justo el pico antes del siguiente refresco. En 24 horas habrás diluido la acidez de forma natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El agua del bagnetto debe llevar cloro del grifo?",
+      "answer": "Es preferible usar agua embotellada de mineralización débil o agua del grifo filtrada/reposada para que el cloro no dañe las levaduras durante los 20 minutos de inmersión."
+    },
+    {
+      "question": "¿Puedo hacer un bagnetto si mi masa madre lleva meses sin alimentarse?",
+      "answer": "Primero aliméntala un par de veces de forma normal para asegurarte de que sigue viva y burbujea; una vez que recupere actividad, realiza el bagnetto para limpiar la acidez residual."
+    },
+    {
+      "question": "¿Cuánto dura el efecto dulce tras el lavado?",
+      "answer": "Si mantienes el lievito madre a 26–28 °C con refrescos regulares cada 4 horas o en agua (legato/in acqua), conservará el equilibrio dulce varios días. Si vuelve a la nevera semanas, volverá a acidificarse poco a poco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

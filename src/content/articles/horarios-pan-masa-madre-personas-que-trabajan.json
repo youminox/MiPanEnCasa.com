@@ -1,0 +1,198 @@
+{
+  "id": 184,
+  "slug": "horarios-pan-masa-madre-personas-que-trabajan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Calendario de Pan de Masa Madre para Quienes Trabajan Fuera de Casa",
+  "metaDescription": "Tres horarios reales (entre semana tras la oficina y fin de semana relajado) jugando con el % de inoculación y la nevera para que el pan se adapte a tu vida.",
+  "primaryKeyword": "horario hacer pan masa madre trabajando",
+  "secondaryKeywords": [
+    "cronograma pan masa madre oficina",
+    "pan casero fin de semana sin madrugar"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: horario hacer pan masa madre trabajando",
+  "amazonBrandsModels": [
+    "Brod & Taylor Fermentadora Plegable FP-205",
+    "Cambro CamSquare 6 Qt con Tapa"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cronogramas de masa madre",
+    "hydrationOrCapacity": "Inoculación 10%–25%",
+    "flourOrPower": "Nevera 4 °C / Ambiente 22–26 °C",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "35–40 min horneado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pan de masa madre trabajando fuera de casa, utiliza la nevera a 4 °C como botón de pausa y ajusta el porcentaje de inoculación (entre 10% y 25%) según tu jornada. Puedes refrescar el prefermento antes de salir, mezclar y plegar por la tarde tras la oficina, y hornear al día siguiente directo desde el frigorífico.",
+  "products": [
+    {
+      "name": "Brod & Taylor Fermentadora Plegable FP-205 — Control horario exacto",
+      "badge": "⏱️ Horarios Predecibles",
+      "bestFor": "Evitar que el frío de la cocina alargue la fermentación más allá de tu hora de dormir",
+      "categorySpec": "Cámara de fermentación plegable con termostato",
+      "capacityOrSize": "46 x 37 x 27 cm abierta (plegada 6 cm)",
+      "powerOrMaterial": "200 W / Rango de temperatura 21 °C–49 °C",
+      "priceRange": "195 € – 235 € / $199 – $229",
+      "keySpecs": [
+        "Control digital grado a grado entre 21 °C y 49 °C",
+        "Acorta la fermentación en bloque de 6 horas a 3,5 horas en invierno",
+        "Apta para dos hogazas grandes o cubeta Cambro",
+        "Se pliega plana para guardar en cualquier cajón"
+      ],
+      "pros": [
+        "Hace que el cronograma nocturno entre semana sea exacto al minuto",
+        "Acelera el refresco matutino de masa madre sin madrugar",
+        "Incluye bandeja de agua para mantener humedad durante el levado"
+      ],
+      "cons": [
+        "Inversión elevada frente a usar el horno con la luz encendida",
+        "No enfría por debajo de la temperatura ambiente"
+      ],
+      "analysis": "El principal enemigo de quien intenta encajar el pan de masa madre en un horario laboral es la imprevisibilidad térmica: en enero una masa a 19 °C tarda siete horas en doblar, obligándote a trasnochar hasta la madrugada para formar. La fermentadora plegable Brod & Taylor FP-205 resuelve ese cuello de botella fijando la cámara a 26 °C constantes. Con esa estabilidad, la fermentación en bloque termina siempre en unas 3 horas y media tras llegar de la oficina, permitiéndote formar y meter el banneton a la nevera antes de las 22:30 sin sorpresas.",
+      "queryES": "Brod Taylor fermentadora plegable FP-205",
+      "queryUS": "Brod Taylor folding proofer FP-205"
+    },
+    {
+      "name": "Cambro CamSquare 6 Qt con Tapa — Medición visual del volumen sin errores",
+      "badge": "📏 Control Visual del Levado",
+      "bestFor": "Saber al instante si la masa ha subido un 50% o un 75% tras llegar del trabajo",
+      "categorySpec": "Cubeta graduada de policarbonato alimentario",
+      "capacityOrSize": "5,7 litros (6 Qt) con tapa hermética",
+      "powerOrMaterial": "Policarbonato transparente resistente a -40 °C hasta 99 °C",
+      "priceRange": "18 € – 26 € / $16 – $24",
+      "keySpecs": [
+        "Paredes rectas graduadas en litros y cuartos",
+        "Tapa ajustada que evita que la masa haga costra",
+        "Apta para fermentación en bloque o guarda en nevera",
+        "Fácil de limpiar tras cada horneado"
+      ],
+      "pros": [
+        "Permite medir el porcentaje exacto de subida sin adivinar",
+        "Cabe en la mayoría de frigoríficos domésticos sin problemas",
+        "Material prácticamente irrompible y transparente"
+      ],
+      "cons": [
+        "La tapa sella con firmeza; requiere abrir por una esquina",
+        "Las esquinas rectas exigen algo de cuidado al volcar la masa"
+      ],
+      "analysis": "Cuando trabajas por tiempos ajustados, depender de un bol redondo opaco dificulta saber en qué punto exacto está la fermentación. La cubeta Cambro CamSquare de 6 cuartos cuenta con paredes verticales y marcas laterales que convierten la subida en un dato objetivo: si metiste la masa en la marca de 1,5 litros, sabes que a los 2,25 litros has alcanzado el 50% de crecimiento y toca formar. Además, su tapa evita secar la superficie si decides pausar el bloque en la nevera durante tu jornada laboral.",
+      "queryES": "Cambro CamSquare 6 Qt tapa",
+      "queryUS": "Cambro CamSquare 6 quart container"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La palanca secreta: porcentaje de inoculación y frío",
+      "level": 2,
+      "paragraphs": [
+        "El pan no exige que estés en la cocina durante ocho horas seguidas; exige apenas 25 minutos de trabajo activo repartidos entre mezcla, tres pliegues y formado. El resto del tiempo es biología pasiva que puedes acelerar o frenar jugando con dos variables: la cantidad de masa madre (inoculación) y la temperatura.",
+        "Una inoculación estándar del 20% (200 g de masa madre por kilo de harina) fermenta en 4–5 horas a 24 °C. Si bajas al 10% o al 12%, ese mismo bloque tarda entre 8 y 10 horas, perfecto para dejar la masa fermentando mientras estás en la oficina o duermes. A la inversa, un frigorífico a 4 °C detiene casi por completo la actividad de las levaduras durante 12 a 36 horas, permitiéndote hornear cuando mejor te convenga."
+      ],
+      "callout": {
+        "label": "Nota de Obrador",
+        "text": "Una masa madre alimentada en proporción 1:4:4 o 1:5:5 aguanta entre 9 y 11 horas a 21 °C antes de empezar a caer, ideal para dejarla lista antes de salir a trabajar."
+      }
+    },
+    {
+      "heading": "Horario 1: Entre semana después de la oficina (horneado al día siguiente)",
+      "level": 2,
+      "paragraphs": [
+        "Este cronograma está pensado para quienes salen de casa a las 08:00 y regresan alrededor de las 18:00. Todo el trabajo manual ocurre en una ventana tranquila de tres horas y media por la tarde-noche, dejando la cocción para la mañana siguiente o incluso la tarde siguiente."
+      ],
+      "bullets": [
+        "07:45 (5 min): Refresca tu masa madre en proporción 1:4:4 (ej. 20 g madre + 80 g agua + 80 g harina) con agua fresca. Déjala en la encimera.",
+        "18:00 (10 min): Al llegar a casa, la masa madre estará en su pico. Mezcla harina, agua, sal y masa madre (20% inoculación).",
+        "18:30 – 20:00 (3 min cada vez): Realiza 3 series de pliegues (stretch & fold) cada 30 minutos.",
+        "21:45 (5 min): Cuando la masa haya subido un 50%–65%, preforma y forma la hogaza en el banneton. Mete al frigorífico a 4 °C.",
+        "07:30 del día siguiente (o 18:30): Precalienta la olla 35 min y hornea la hogaza directamente fría desde la nevera."
+      ]
+    },
+    {
+      "heading": "Horario 2: Fermentación en bloque durante la jornada laboral",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres llegar a casa con la fermentación ya terminada para formar y hornear esa misma noche o dejar en frío, reduce la inoculación al 10% y mezcla por la mañana."
+      ],
+      "table": {
+        "caption": "Comparativa de los tres cronogramas adaptados a jornada laboral",
+        "headers": [
+          "Cronograma",
+          "Inoculación",
+          "Trabajo activo",
+          "Bloque fuera de nevera",
+          "Cuándo se hornea"
+        ],
+        "rows": [
+          [
+            "1. Tarde tras oficina",
+            "20% (1:4:4 previo)",
+            "25 min por la tarde",
+            "3,5–4 h (18:00–21:45)",
+            "Mañana o tarde siguiente"
+          ],
+          [
+            "2. Bloque durante jornada",
+            "10% (madre de noche)",
+            "15 min mañana + 10 min tarde",
+            "9–10 h (08:00–18:00)",
+            "Noche o mañana siguiente"
+          ],
+          [
+            "3. Fin de semana relajado",
+            "20% (refresco 09:30)",
+            "25 min mediodía",
+            "4 h (13:30–17:30)",
+            "Domingo 10:00 sin madrugar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Horario 3: Fin de semana sin madrugar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes abandonan el pan casero porque siguen recetas que obligan a refrescar la masa madre a las seis de la mañana. El sábado puedes dormir hasta las 09:30: alimenta tu masa madre en proporción 1:2:2 con agua tibia a 28 °C y estará lista a las 13:00.",
+        "Mezcla la masa después de comer, aplica los pliegues durante la sobremesa y forma alrededor de las 17:30. El banneton pasa la noche en la nevera y el domingo por la mañana horneas pan recién hecho a las 10:00 mientras preparas el desayuno, sin haber sacrificado una sola hora de sueño."
+      ]
+    },
+    {
+      "heading": "Qué hacer si un imprevisto te retrasa la llegada a casa",
+      "level": 2,
+      "paragraphs": [
+        "El tráfico o una reunión tardía no tienen por qué arruinar tu masa. Si sabes que llegarás dos horas tarde y la masa está en bloque, métela tal cual en la nevera antes de salir si ya iba avanzada, o utiliza agua más fría al mezclar para ganar margen.",
+        "Y si la masa en el banneton lleva 24 horas en el frigorífico y no puedes hornear hasta las 48 horas, mantenla en el estante más frío (fondo inferior, cerca de 3 °C–4 °C) bien cubierta con una bolsa de plástico cerrada para que no pierda humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguanta la masa formada en el banneton dentro de la nevera?",
+      "answer": "Con harinas de fuerza media-alta (W260–W320), aguanta entre 12 y 36 horas a 4 °C sin perder estructura. A partir de las 24 horas notarás una acidez más marcada y una corteza con ampollas más finas."
+    },
+    {
+      "question": "¿Se puede pausar la fermentación en bloque en la nevera a mitad del proceso?",
+      "answer": "Sí. Si tienes que salir de casa antes de que termine el bloque, mete la cubeta tapada a la nevera; la masa seguirá fermentando lentamente durante la primera hora mientras se enfría y luego quedará en pausa hasta que la saques."
+    },
+    {
+      "question": "¿Hace falta atemperar la hogaza antes de hornearla tras sacarla del frigorífico?",
+      "answer": "No. Hornear la masa fría directamente desde 4 °C facilita mucho el greñado con cuchilla porque la piel está firme, y ayuda a mantener la forma sin desparramarse al volcarla en la olla caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

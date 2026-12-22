@@ -1,0 +1,252 @@
+{
+  "id": 193,
+  "slug": "panificadoras-pequenas-compactas-parejas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "panificadoras-automaticas",
+  "title": "Panificadoras Pequeñas y Compactas (400 g–750 g) para 1 o 2 Personas",
+  "metaDescription": "Las mejores panificadoras compactas en Amazon para cocinas pequeñas y parejas (Panasonic SD-PN100, Cuisinart CBK-110 y Moulinex Pain Doré).",
+  "primaryKeyword": "panificadora pequena compacta",
+  "secondaryKeywords": [
+    "mini panificadora 500g",
+    "maquina hacer pan 1 o 2 personas",
+    "panificadora poco espacio encimera"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): panificadora pequena compacta",
+  "amazonBrandsModels": [
+    "Panasonic SD-PN100KXE",
+    "Cuisinart Compact CBK-110",
+    "Moulinex Pain Doré OW2101",
+    "Princess 152006"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Panificadoras compactas",
+    "hydrationOrCapacity": "400 g – 750 g por hogaza",
+    "flourOrPower": "430 W – 720 W",
+    "skillLevel": "Principiante",
+    "bakingTime": "2 h 30 min – 4 h 00 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hogares de una o dos personas con poca encimera, una panificadora compacta de 400 g a 750 g evita desperdiciar pan y ocupa un 30% menos de espacio. La Panasonic SD-PN100KXE es la mejor mini panificadora pura de 400 g, mientras la Moulinex Pain Doré OW2101 y la Cuisinart CBK-110 ofrecen el mejor equilibrio compacto hasta 1 kg.",
+  "comparisonTable": {
+    "caption": "Comparativa de panificadoras compactas y pequeñas disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad de pan",
+      "Dimensiones aprox.",
+      "Potencia",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Panasonic SD-PN100KXE",
+        "400 g (hogaza mini)",
+        "25,5 x 30,7 x 29 cm",
+        "430 W",
+        "1–2 personas que quieren pan fresco diario"
+      ],
+      [
+        "Cuisinart Compact CBK-110",
+        "450 g / 680 g / 900 g",
+        "26,5 x 33,5 x 29 cm",
+        "550 W",
+        "Cocinas pequeñas buscando cuerpo metálico"
+      ],
+      [
+        "Moulinex Pain Doré OW2101",
+        "500 g / 750 g / 1.000 g",
+        "29 x 31 x 29 cm",
+        "720 W",
+        "Mejor relación calidad-precio compacta"
+      ],
+      [
+        "Princess 152006",
+        "500 g / 750 g / 900 g",
+        "28 x 32 x 30 cm",
+        "600 W",
+        "Uso ocasional con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic SD-PN100KXE — Mini panificadora de precisión para 400 g",
+      "badge": "🏆 Mejor Mini Panificadora",
+      "bestFor": "Solteros y parejas que quieren pan recién hecho cada dos días sin sobras",
+      "categorySpec": "Mini panificadora automática con sensor térmico",
+      "capacityOrSize": "Hogaza única de ~400 g (250 g de harina)",
+      "powerOrMaterial": "430 W / Cubeta antiadherente de alta calidad",
+      "priceRange": "135 € – 170 € / $150 – $185",
+      "keySpecs": [
+        "Tamaño ultracompacto que cabe en cualquier esquina",
+        "18 programas automáticos incluyendo sin gluten y brioche",
+        "Sensor térmico de temperatura ambiente Panasonic",
+        "Inicio diferido de hasta 13 horas"
+      ],
+      "pros": [
+        "Hornea piezas pequeñas de 400 g sin desperdiciar ni congelar",
+        "Miga muy regular y esponjosa pese al tamaño reducido",
+        "Muy silenciosa y de bajo consumo eléctrico (430 W)"
+      ],
+      "cons": [
+        "No permite hacer panes de más de 500 g si vienen invitados",
+        "Sin dispensador automático de frutos secos"
+      ],
+      "analysis": "La mayoría de panificadoras del mercado parten de hogazas de 750 g o 1 kg, lo que obliga a una persona sola o a una pareja a congelar la mitad del pan o comerlo duro al cuarto día. La Panasonic SD-PN100KXE está diseñada exactamente para el formato pequeño: trabaja con 250 g de harina para entregar hogazas tiernas de unos 400 g que se consumen frescas en uno o dos días. Mantiene el sensor térmico característico de Panasonic, de modo que el pan sube igual de bien en invierno que en agosto, ocupando apenas 25 cm de ancho en la encimera.",
+      "queryES": "Panasonic SD-PN100KXE",
+      "queryUS": "Panasonic SD-PN100 mini bread maker"
+    },
+    {
+      "name": "Cuisinart Compact CBK-110 — Huella reducida en acero inoxidable",
+      "badge": "✨ Compacta de Acero",
+      "bestFor": "Cocinas estrechas que buscan estética inox y capacidad flexible hasta 900 g",
+      "categorySpec": "Panificadora vertical compacta de acero cepillado",
+      "capacityOrSize": "450 g / 680 g / 900 g (1 lb / 1,5 lb / 2 lb)",
+      "powerOrMaterial": "550 W / Carcasa acero inoxidable",
+      "priceRange": "130 € – 165 € / $120 – $155",
+      "keySpecs": [
+        "Diseño vertical estrecho que ahorra espacio frontal",
+        "12 programas preestablecidos con aviso para retirar pala",
+        "Ventana superior y luz interior para vigilar la masa",
+        "Cubeta de aluminio antiadherente vertical"
+      ],
+      "pros": [
+        "Permite elegir tamaño mínimo de 450 g para diario",
+        "Acabado en acero inoxidable fácil de limpiar",
+        "Aviso acústico antes del horneado para sacar la pala"
+      ],
+      "cons": [
+        "Más fácil de encontrar en Amazon US/UK (verificar voltaje EU)",
+        "Solo una pala amasadora"
+      ],
+      "analysis": "La Cuisinart CBK-110 demuestra que una máquina compacta no tiene por qué renunciar a hacer panes de 900 g cuando tienes visita en casa. Su diseño vertical estrecha la base y coloca la cubeta en posición alta, reduciendo la superficie ocupada sobre la encimera. La posibilidad de bajar al programa de 1 libra (450 g) la hace muy práctica para el día a día de una pareja, mientras que su luz interior permite comprobar la consistencia de la bola de masa sin levantar la tapa.",
+      "queryES": "Cuisinart CBK-110 panificadora",
+      "queryUS": "Cuisinart CBK-110 compact bread maker"
+    },
+    {
+      "name": "Moulinex Pain Doré OW2101 — Compacta versátil al mejor precio",
+      "badge": "💶 Mejor Relación Calidad-Precio",
+      "bestFor": "Parejas que buscan versatilidad de 500 g a 1 kg por debajo de 100 euros",
+      "categorySpec": "Panificadora automática compacta de 12 programas",
+      "capacityOrSize": "500 g / 750 g / 1.000 g",
+      "powerOrMaterial": "720 W / Cuerpo plástico compacto blanco",
+      "priceRange": "80 € – 105 € / $90 – $115",
+      "keySpecs": [
+        "12 programas (básico, francés, integral, sin gluten, mermelada)",
+        "Selección de 3 pesos desde 500 g",
+        "Potencia de 720 W para buen dorado en ciclos cortos",
+        "Peso ligero de solo 3,8 kg para guardar en armario"
+      ],
+      "pros": [
+        "Muy ligera para sacar y guardar tras cada uso",
+        "Precio muy competitivo y repuestos de cubeta fáciles de hallar",
+        "Hornea hogazas de 500 g con buena corteza"
+      ],
+      "cons": [
+        "Sin ventana de visualización en la tapa",
+        "Algo más ruidosa durante el amasado inicial"
+      ],
+      "analysis": "Con menos de 4 kilos de peso y unas dimensiones muy contenidas, la Moulinex Pain Doré OW2101 es la opción favorita de quienes no quieren dejar la panificadora fija en la encimera y prefieren guardarla en un mueble entre semana. Sus 720 W calientan rápido la cámara y ofrecen un dorado correcto incluso en el tamaño pequeño de 500 g, cubriendo desde pan diario hasta masa de pizza o mermelada casera.",
+      "queryES": "Moulinex Pain Dore OW2101",
+      "queryUS": "Moulinex Pain Dore bread maker"
+    },
+    {
+      "name": "Princess 152006 — Económica y sencilla para empezar",
+      "badge": "🔌 Económica Funcional",
+      "bestFor": "Segundas residencias o usuarios ocasionales con presupuesto mínimo",
+      "categorySpec": "Panificadora compacta de 15 programas",
+      "capacityOrSize": "500 g / 750 g / 900 g",
+      "powerOrMaterial": "600 W / Acabado blanco o negro",
+      "priceRange": "65 € – 85 € / $70 – $95",
+      "keySpecs": [
+        "15 programas digitales con pantalla LCD",
+        "Función mantener caliente durante 60 minutos",
+        "Cubeta antiadherente apta para limpieza rápida",
+        "Temporizador programable hasta 13 horas"
+      ],
+      "pros": [
+        "Muy económica para probar si te gusta hacer pan en máquina",
+        "Tamaño contenido para cocinas de apartamentos",
+        "Incluye programa sin gluten y amasado de pizza"
+      ],
+      "cons": [
+        "Aislamiento térmico más fino que Panasonic",
+        "Materiales plásticos sencillos en bisagra y tapa"
+      ],
+      "analysis": "Si quieres gastar lo mínimo para comprobar si realmente usarás una panificadora en tu apartamento, la Princess 152006 cumple sin florituras. Permite programar panes de 500 g por la noche y ofrece 15 ciclos básicos, aunque carece del control térmico fino de Panasonic cuando la cocina está muy fría o muy cálida.",
+      "queryES": "Princess 152006 panificadora",
+      "queryUS": "Princess 152006 bread maker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el tamaño de 400–500 g cambia la experiencia en parejas",
+      "level": 2,
+      "paragraphs": [
+        "Una hogaza de 1 kg equivale aproximadamente a 16–18 rebanadas gruesas. En una casa de una o dos personas, eso significa comer el mismo pan cuatro días seguidos o dedicar espacio del congelador a guardar bolsas.",
+        "Las panificadoras compactas ajustan los tiempos de amasado, levado y horneado a lotes de 250–320 g de harina (400–500 g de pan final). El resultado es una pieza tierna que se consume en 24–48 horas, permitiéndote variar de harina integral, semillas o pan francés cada dos días sin desperdicio."
+      ],
+      "callout": {
+        "label": "Dato de Consumo",
+        "text": "Una mini panificadora de 430 W consume apenas unos 0,25–0,30 kWh por ciclo completo, menos que precalentar un horno convencional de cocina."
+      }
+    },
+    {
+      "heading": "Diferencias entre cubetas mini puras y cubetas de 500–1000 g",
+      "level": 2,
+      "paragraphs": [
+        "Existe una diferencia importante entre una máquina diseñada exclusivamente para 400 g (como la Panasonic SD-PN100KXE) y una máquina compacta que admite 500 g, 750 g y 1.000 g (como la Moulinex Pain Doré).",
+        "En una máquina de 1 kg configurada en modo 500 g, la masa ocupa menos de la mitad de la altura de la cubeta, por lo que el pan tiende a salir más ancho y bajito, aunque perfectamente cocido. En una mini panificadora pura, la cubeta es estrecha y proporcional al lote pequeño, logrando rebanadas altas y bien formadas."
+      ]
+    },
+    {
+      "heading": "Ventajas de peso y almacenaje en cocinas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cocina no permite dejar electrodomésticos fijos sobre la encimera, fíjate tanto en el peso como en la altura con la tapa abierta."
+      ],
+      "bullets": [
+        "Peso por debajo de 4,5 kg: modelos como la Moulinex Pain Doré (3,8 kg) o la Panasonic SD-PN100 (aprox. 4,5 kg) se guardan y sacan con una sola mano.",
+        "Apertura superior: deja al menos 50 cm libres sobre la encimera si la colocas debajo de armarios altos de cocina.",
+        "Cable recogido y base estable: asegúrate de colocarla lejos del borde de la encimera, ya que durante el amasado las máquinas ligeras vibran ligeramente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor panificadora pequeña para tu hogar",
+    "paragraphs": [
+      "Si vives solo o en pareja y sabes que nunca necesitarás panes de un kilo, la Panasonic SD-PN100KXE es la compra más inteligente: ocupa poquísimo espacio, sus sensores térmicos garantizan migas regulares todo el año y el tamaño de 400 g evita sobras.",
+      "Si en cambio prefieres tener margen para hornear un pan de 750 g o 1 kg cuando recibes visitas el fin de semana, la Moulinex Pain Doré OW2101 ofrece la mejor relación calidad-precio por debajo de 100 euros y un peso muy ligero para guardarla en un armario. Y si buscas acabado metálico estrecho en encimera (verificando siempre compatibilidad eléctrica 230V/120V según tu país), la Cuisinart CBK-110 es una gran alternativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer masa de pizza en una mini panificadora de 400 g?",
+      "answer": "Sí, todas incluyen programa solo de amasado y levado. En la Panasonic SD-PN100 puedes amasar perfectamente 250–300 g de harina, lo que equivale a dos pizzas medianas individuales."
+    },
+    {
+      "question": "¿Las recetas de libros estándar sirven para máquinas de 400 g?",
+      "answer": "Solo tienes que dividir entre dos las recetas pensadas para 500 g de harina (usando 250 g de harina, unos 165–175 ml de agua, 5 g de sal y 3 g de levadura seca)."
+    },
+    {
+      "question": "¿Hacen menos ruido las panificadoras pequeñas?",
+      "answer": "Al mover menos masa y tener motores más contenidos, suelen ser algo más silenciosas que las máquinas de doble pala de 1,5 kg, especialmente los modelos Panasonic."
+    }
+  ],
+  "relatedSlugs": [
+    "como-usar-programar-panificadora-automatica",
+    "por-que-pan-panificadora-se-hunde-centro",
+    "cuanto-cuesta-hacer-pan-en-casa-ahorro-real",
+    "por-que-pan-panificadora-queda-duro-pequeno-ladrillo"
+  ]
+}

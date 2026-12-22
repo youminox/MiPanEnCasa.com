@@ -1,0 +1,209 @@
+{
+  "id": 210,
+  "slug": "receta-bagels-neoyorquinos-hervidos-horneados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Bagels Neoyorquinos Auténticos: Masa Firme, Hervido con Malta y Horneado",
+  "metaDescription": "Consigue la corteza brillante y masticabilidad característica de Nueva York con fermentación fría de 24 horas y baño hirviendo de 45 segundos por cara.",
+  "primaryKeyword": "receta bagels neoyorquinos autenticos",
+  "secondaryKeywords": [
+    "hervir bagels malta miel antes hornear",
+    "masa dura 55 hidratacion bagels"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta bagels neoyorquinos autenticos",
+  "amazonBrandsModels": [
+    "Harina de Malta Diastásica Panadera",
+    "Caputo Manitoba Oro"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bagels neoyorquinos hervidos",
+    "hydrationOrCapacity": "54%–56% baja hidratación",
+    "flourOrPower": "Harina alta en proteína + malta",
+    "skillLevel": "Intermedio",
+    "bakingTime": "24 h frío + 45 s hervido + 18 min horno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los bagels neoyorquinos auténticos exigen una masa muy firme de baja hidratación (54%–56%) con harina de gran fuerza y jarabe o harina de malta, seguida de una fermentación en frío de 18–24 horas ya formados. El secreto de su corteza brillante y miga masticable reside en hervirlos 45 segundos por cara antes de hornearlos a 230 °C.",
+  "products": [
+    {
+      "name": "Harina de Malta Diastásica Panadera — Azúcares naturales y corteza tostada",
+      "badge": "🏆 Ingrediente clave del sabor neoyorquino",
+      "bestFor": "Aportar el aroma dulce tostado clásico en la masa y en el agua de hervido",
+      "categorySpec": "Malta de cebada germinada y molida",
+      "capacityOrSize": "Bolsa 250 g – 500 g",
+      "powerOrMaterial": "Enzimas amilasas activas naturales",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Rica en enzimas que convierten el almidón en maltosa durante el reposo frío",
+        "Genera un color caoba brillante y uniforme al hornear",
+        "Dosificación baja: entre 0,5% y 1,5% sobre el peso de la harina",
+        "Larga caducidad conservada en bote hermético"
+      ],
+      "pros": [
+        "Marca la diferencia entre un panecillo con agujero y un bagel real de deli",
+        "Mejora la fermentación lenta en nevera alimentando a la levadura",
+        "Sirve también para baguettes francesas y chapatas"
+      ],
+      "cons": [
+        "Si te pasas del 2% en masa puede volver la miga algo pegajosa"
+      ],
+      "analysis": "La malta de cebada (en jarabe o en harina diastásica) es la firma gustativa de las panaderías de Brooklyn y Manhattan. Incorporar apenas un 1% en la masa —y una cucharada en el agua hirviendo junto con bicarbonato o miel— acelera la reacción de Maillard en la superficie gelatinizada. El resultado es esa corteza fina, crujiente al principio y agradablemente masticable que define al bagel auténtico.",
+      "queryES": "harina de malta diastasica panaderia",
+      "queryUS": "diastatic malt powder bread baking"
+    },
+    {
+      "name": "Caputo Manitoba Oro — Harina de gran fuerza (14,5% proteína)",
+      "badge": "💪 Estructura firme para baja hidratación",
+      "bestFor": "Conseguir la densidad elástica y masticable sin que el bagel quede blando",
+      "categorySpec": "Harina tipo 0 de gran fuerza W360+",
+      "capacityOrSize": "1 kg / 5 kg",
+      "powerOrMaterial": "14,5% proteína · Alto índice de absorción",
+      "priceRange": "4 € – 6 € / kg",
+      "keySpecs": [
+        "Aporta el nivel de proteína similar a la harina High Gluten americana",
+        "Soporta perfectamente 24 horas de fermentación en nevera sin perder forma",
+        "Mantiene el agujero central bien definido durante el hervido",
+        "Molienda fina y limpia"
+      ],
+      "pros": [
+        "Logra la textura masticable (chewy) imposible con harina panadera normal",
+        "Evita que los bagels se hundan o arruguen tras salir del agua hirviendo",
+        "Fácil de conseguir en Amazon España y Europa"
+      ],
+      "cons": [
+        "Al hidratarse al 55%, exige amasado enérgico o buena amasadora"
+      ],
+      "analysis": "En Estados Unidos los bagels se elaboran con harinas llamadas 'High Gluten' (14%–14,5% de proteína), muy difíciles de hallar en supermercados españoles o latinoamericanos. La Caputo Manitoba Oro replica exactamente ese perfil proteico: permite que una masa seca al 55% desarrolle un gluten compacto capaz de resistir el choque térmico del agua hirviendo sin deshacerse ni perder su forma anular.",
+      "queryES": "Caputo Manitoba Oro harina",
+      "queryUS": "Caputo Manitoba Oro flour"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un bagel no es un panecillo con agujero: la física del 55% de hidratación",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has probado un supuesto bagel casero que parecía un pan de hamburguesa blando con un hueco en el centro, el fallo estaba en la hidratación y la proteína. Un bagel neoyorquino lleva entre un 54% y un 56% de agua respecto al peso de la harina, lo que genera una masa muy densa, seca al tacto y firme.",
+        "Esa baja cantidad de agua limita la expansión libre de los alvéolos grandes, creando en su lugar una miga prieta, húmeda, elástica y muy masticable. Al combinar esta firmeza con harina de gran fuerza (14%+ de proteína) y un amasado sólido de 10 minutos, la estructura soporta perfectamente la inmersión en agua hirviendo."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si amasas en una batidora planetaria doméstica una masa tan dura al 55%, no subas de la velocidad 2 y vigila que el motor no se caliente; si notas esfuerzo excesivo, termina los últimos 4 minutos amasando a mano sobre la encimera."
+      }
+    },
+    {
+      "heading": "Fórmula exacta en porcentaje panadero para 8 bagels de 125 g",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar por peso exacto garantiza que todos los bagels floten y se cuezan al mismo ritmo en la olla. Esta fórmula produce 8 piezas generosas de unos 125 g cada una:"
+      ],
+      "table": {
+        "caption": "Fórmula profesional de bagels neoyorquinos (base 600 g harina)",
+        "headers": [
+          "Ingrediente",
+          "Peso exacto",
+          "% Panadero",
+          "Función técnica"
+        ],
+        "rows": [
+          [
+            "Harina Manitoba o High Gluten (14%+ prot.)",
+            "600 g",
+            "100%",
+            "Red proteica densa y masticabilidad"
+          ],
+          [
+            "Agua templada (20–22 °C)",
+            "330 g",
+            "55%",
+            "Hidratación firme que evita miga esponjosa"
+          ],
+          [
+            "Jarabe de malta, miel o azúcar moreno",
+            "24 g",
+            "4%",
+            "Alimento para levadura y color tostado"
+          ],
+          [
+            "Harina de malta diastásica (opcional)",
+            "6 g",
+            "1%",
+            "Sabor clásico de obrador y corteza fina"
+          ],
+          [
+            "Sal fina",
+            "12 g",
+            "2%",
+            "Control de fermentación y sabor"
+          ],
+          [
+            "Levadura seca instantánea",
+            "3 g",
+            "0,5%",
+            "Fermentación lenta en frío de 24 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Formado en cordón vs. método del dedo, y fermentación en frío de 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Tras amasar y dejar reposar la masa 45 minutos en bloque, divídela en 8 porciones de 125 g. Tienes dos formas de crear el anillo: el método clásico de obrador consiste en estirar cada pieza en un cilindro de 22 cm, rodear la palma de tu mano uniendo los extremos y rodar la junta sobre la mesa sin harina para sellarla. El método casero más rápido es bolear, descansar 10 minutos, clavar el pulgar en el centro y girar la masa ampliando el agujero hasta unos 5 cm.",
+        "Coloca los bagels formados sobre una bandeja con papel de horno ligeramente enharinado con sémola fina, tápalos bien con film para que no hagan costra y mételos en la nevera (4 °C) durante 18 a 24 horas. Este reposo frío desarrolla burbujas diminutas en la superficie y un sabor profundo imposible de lograr en dos horas."
+      ]
+    },
+    {
+      "heading": "El baño hirviendo: tiempos exactos y qué añadir al agua",
+      "level": 2,
+      "paragraphs": [
+        "Antes de hervir, haz la prueba del flotado con un bagel recién sacado de la nevera: si flota en un cuenco de agua fría en pocos segundos, está listo para el baño caliente; si se hunde como una piedra, déjalos templar 20–30 minutos fuera de la nevera.",
+        "Prepara una olla ancha con agua hirviendo suave y sigue estas pautas:"
+      ],
+      "bullets": [
+        "Disuelve en 2 litros de agua hirviendo 2 cucharadas de miel o jarabe de malta (para brillo y color) y opcionalmente 1 cucharadita de bicarbonato sódico si buscas una corteza más oscura y brillante tipo pretzel suave.",
+        "Cuece de 3 en 3 bagels sin amontonarlos: 45 segundos por una cara, dales la vuelta con espumadera y otros 45 segundos por la otra cara (para bagels muy masticables sube a 60 segundos; para corteza más fina quédate en 30 segundos).",
+        "Escurre sobre rejilla durante 1 minuto y rebózalos enseguida en semillas de sésamo, amapola, cebolla deshidratada o mezcla 'Everything' mientras la piel sigue húmeda y pegajosa."
+      ]
+    },
+    {
+      "heading": "Horneado a 230 °C sobre piedra, acero o bandeja invertida",
+      "level": 2,
+      "paragraphs": [
+        "El hervido gelatiniza los almidones de la piel exterior creando una barrera sellada que impide que el bagel siga creciendo descontroladamente en el horno. Precisamente por eso, la cocción posterior fija la corteza crujiente y cuece el corazón denso.",
+        "Hornea los bagels a 230 °C (calor arriba y abajo) durante 16–20 minutos sobre una piedra de hornear o una bandeja gruesa precalentada con papel de horno, hasta que presenten un color dorado oscuro con microampollas en la superficie."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis bagels se arrugaron como pasas al salir del agua o del horno?",
+      "answer": "Ocurre cuando fermentaron en exceso antes del hervido (sobrefermentación) o cuando los herviste más de 90 segundos por cara, debilitando demasiado la piel exterior."
+    },
+    {
+      "question": "¿Puedo hacer bagels sin hervirlos antes de hornear?",
+      "answer": "No serán bagels auténticos. Sin el baño de agua hirviendo que gelatiniza la corteza exterior, el pan crecerá demasiado en el horno y tendrá textura de rosquilla de pan blanco corriente."
+    },
+    {
+      "question": "¿Se congelan bien los bagels neoyorquinos?",
+      "answer": "Sí, es una de las piezas de panadería que mejor congela. Córtalos por la mitad longitudinalmente cuando estén fríos, congélalos en bolsa hermética y mételos directamente congelados en la tostadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

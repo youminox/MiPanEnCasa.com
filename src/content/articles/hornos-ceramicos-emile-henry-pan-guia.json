@@ -1,0 +1,265 @@
+{
+  "id": 157,
+  "slug": "hornos-ceramicos-emile-henry-pan-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Hornos Cerámicos Emile Henry para Pan: Cloche, Baguette, Crown y Loaf",
+  "metaDescription": "Comparamos todos los moldes panaderos de cerámica refractaria Emile Henry en Amazon para elegir según el formato de pan que horneas cada semana.",
+  "primaryKeyword": "moldes ceramicos emile henry pan",
+  "secondaryKeywords": [
+    "emile henry cloche vs crown vs baguette",
+    "ceramica refractaria panaderia"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): moldes ceramicos emile henry pan",
+  "amazonBrandsModels": [
+    "Emile Henry Bread Cloche",
+    "Emile Henry Baguette Baker",
+    "Emile Henry Artisan Bread Loaf",
+    "Emile Henry Crown Bread Baker"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cerámica Refractaria Emile Henry",
+    "hydrationOrCapacity": "2,5 kg a 5 kg de peso",
+    "flourOrPower": "Cerámica HR (High Resistance) hasta 270 °C",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "25 min tapado + 15 min destapado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1810,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama panadera de cerámica refractaria Emile Henry destaca frente al hierro fundido por pesar la mitad y no oxidarse jamás. El Bread Cloche es el rey para hogazas redondas de masa madre; el Baguette Baker hornea tres barritas crujientes a la vez; el Artisan Bread Loaf está pensado para pan de molde y batards rectangulares; y el Crown Baker permite hacer coronas de panecillos para compartir.",
+  "comparisonTable": {
+    "caption": "Comparativa de los cuatro hornos cerámicos Emile Henry para pan casero",
+    "headers": [
+      "Modelo Emile Henry",
+      "Formato de pan",
+      "Dimensiones / Capacidad",
+      "Peso aprox.",
+      "Precalentado previo",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Emile Henry Bread Cloche",
+        "Hogaza redonda (boule)",
+        "Ø 33,5 x 16,5 cm (~1,2 kg masa)",
+        "2,8 kg",
+        "Sí o arranque en frío",
+        "Panaderos de masa madre que buscan ligereza"
+      ],
+      [
+        "Emile Henry Baguette Baker",
+        "3 baguettes simultáneas",
+        "39 x 24 x 12 cm (3 canales)",
+        "3,5 kg",
+        "Opcional / arranque templado",
+        "Barras francesas crujientes en horno doméstico"
+      ],
+      [
+        "Emile Henry Artisan Bread Loaf",
+        "Pan rectangular / batard",
+        "34 x 22 x 15 cm (~1,5 kg masa)",
+        "3,1 kg",
+        "Sí o arranque en frío",
+        "Panes de molde rústicos y batards alargados"
+      ],
+      [
+        "Emile Henry Crown Bread Baker",
+        "Corona de 8 bollos",
+        "Ø 31 x 12,5 cm (8 cavidades)",
+        "2,7 kg",
+        "Arranque en frío",
+        "Panecillos tiernos de desayuno y cena"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emile Henry Bread Cloche — La Campana Ligera de Masa Madre",
+      "badge": "🏆 Alternativa ligera al hierro",
+      "bestFor": "Hornear hogazas redondas de masa madre sin cargar con ollas de 6 kilos",
+      "categorySpec": "Horno campana de cerámica refractaria HR",
+      "capacityOrSize": "Diámetro 33,5 cm · Alto 16,5 cm",
+      "powerOrMaterial": "Cerámica refractaria francesa · Esmalte vítreo resistente",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Base plana estriada que evita que el pan se pegue y facilita el greñado",
+        "Cúpula abovedada que atrapa el vapor natural de la masa",
+        "Asas anchas en base y pomo grande fácil de agarrar con manoplas",
+        "Pesa menos de 3 kg: la mitad que una olla de hierro fundido"
+      ],
+      "pros": [
+        "Comodidad absoluta al cargar y greñar sobre la base plana sin paredes altas",
+        "Cero mantenimiento: no se oxida y puede ir al lavavajillas",
+        "Corteza fina y crujiente con menos riesgo de quemar la suela del pan"
+      ],
+      "cons": [
+        "Frágil ante caídas o golpes secos contra la encimera de granito",
+        "Algo menos de inercia térmica que el hierro fundido si abres mucho el horno"
+      ],
+      "analysis": "El Emile Henry Bread Cloche resuelve el mayor freno físico que tienen las ollas de hierro fundido para muchas personas: el peso. Levantar una olla de hierro de 6 kilos a 250 °C desde un horno bajo exige fuerza en las muñecas; el Bread Cloche apenas ronda los 2,8 kg y ofrece una base prácticamente plana con pequeños surcos concéntricos que ayudan a que el pan no se pegue. En pruebas de cocción con masa madre al 75% de hidratación, la cerámica refractaria transmite un calor más suave a la base que el hierro desnudo, reduciendo muchísimo los casos de suelas quemadas. Aunque el empuje inicial es un par de puntos más sutil que en hierro fundido muy caliente, la corteza sale crujiente, fina y de color caramelo uniforme.",
+      "queryES": "Emile Henry Bread Cloche",
+      "queryUS": "Emile Henry Bread Cloche"
+    },
+    {
+      "name": "Emile Henry Baguette Baker — Tres Baguettes con Vapor Integrado",
+      "badge": "🥖 Mejor para barras francesas",
+      "bestFor": "Hornear tres baguettes caseras crujientes sin bandeja de agua aparte",
+      "categorySpec": "Molde cerámico acanalado con tapa abovedada",
+      "capacityOrSize": "39 x 24 cm · 3 canales de 35 cm",
+      "powerOrMaterial": "Cerámica refractaria HR con orificios de ventilación",
+      "priceRange": "110 € – 140 €",
+      "keySpecs": [
+        "Tres cavidades curvas que guían la forma cilíndrica de las barras",
+        "Base acanalada para que no se peguen las barritas sin usar papel",
+        "Tapa con dos pequeños orificios para regular la humedad al final del ciclo",
+        "Incluye cuchilla panadera de greñado en la mayoría de packs"
+      ],
+      "pros": [
+        "Genera su propia cámara de vapor cerrada alrededor de las tres barras",
+        "Permite fermentar directamente sobre los canales antes de meter al horno",
+        "Resultados muy consistentes sin piedra refractaria ni piedras volcánicas"
+      ],
+      "cons": [
+        "Tamaño largo (39 cm): verifica que cabe recto en tu horno",
+        "Las baguettes miden unos 32–34 cm (media baguette francesa, no barra de 60 cm)"
+      ],
+      "analysis": "Hacer buenas baguettes en un horno doméstico normal es difícil porque el vapor se escapa por la puerta y las barras tienden a quedar pálidas y gomosas. El Emile Henry Baguette Baker soluciona eso encerrando tres barras de unos 250 gramos cada una bajo una campana cerámica estrecha. Al contrario que el Bread Cloche, se suele usar arrancando en frío o con el molde templado tras fermentar las barras directamente en sus tres canales. A los 15 minutos retiras la tapa y en 10 minutos más obtienes tres barritas doradas con corteza fina y sonora.",
+      "queryES": "Emile Henry Baguette Baker",
+      "queryUS": "Emile Henry Baguette Baker"
+    },
+    {
+      "name": "Emile Henry Artisan Bread Loaf — El Rectangular Cerrado",
+      "badge": "🥪 Especial molde y batards",
+      "bestFor": "Panes de molde rústicos, panes sin gluten y batards alargados",
+      "categorySpec": "Molde cerámico rectangular con tapa",
+      "capacityOrSize": "34 x 22 x 15 cm (interior útil ~28 x 13 cm)",
+      "powerOrMaterial": "Cerámica refractaria francesa · Esmalte vítreo",
+      "priceRange": "105 € – 130 €",
+      "keySpecs": [
+        "Paredes altas con tapa abovedada que genera efecto horno de vapor",
+        "Pequeñas orejas laterales para abrir la tapa con comodidad",
+        "Ideal para harinas integrales, centeno o masas muy hidratadas",
+        "Apto para lavavajillas y resistente hasta 270 °C"
+      ],
+      "pros": [
+        "Convierte cualquier pan de molde en una hogaza de corteza artesanal",
+        "Sostiene masas blandas o sin gluten sin que se desparramen",
+        "Base estriada que evita pegotes"
+      ],
+      "cons": [
+        "La base estrecha no sirve para hogazas redondas grandes",
+        "Ocupa espacio en el armario por la altura de su tapa"
+      ],
+      "analysis": "El Artisan Bread Loaf es el formato más infravalorado de Emile Henry y probablemente el más práctico para el día a día. A diferencia de un molde metálico abierto donde el pan de molde sale con corteza blanda, su tapa cerámica atrapa la humedad durante los primeros 25 minutos, permitiendo que un pan integral o de espelta en molde crezca muchísimo y desarrolle una greña abierta en la parte superior. También funciona de maravilla para hornear batards alargados de masa madre sin que pierdan forma.",
+      "queryES": "Emile Henry Artisan Bread Loaf",
+      "queryUS": "Emile Henry Artisan Bread Loaf Baker"
+    },
+    {
+      "name": "Emile Henry Crown Bread Baker — Corona de Panecillos",
+      "badge": "🥐 Formato compartir y bollos",
+      "bestFor": "Bollos de cena, coronas de brioche, pan de ajo o panecillos de hamburguesa",
+      "categorySpec": "Molde circular de 8 cavidades con tapa cerámica",
+      "capacityOrSize": "Diámetro 31 cm · 8 bolas de ~90–100 g",
+      "powerOrMaterial": "Cerámica refractaria HR",
+      "priceRange": "95 € – 120 €",
+      "keySpecs": [
+        "Ocho huecos circulares unidos en corona para hornear bollos juntos",
+        "Tapa cerámica que aporta humedad para cortezas finas y migas tiernas",
+        "Permite llevar la corona entera directamente a la mesa",
+        "Recubrimiento esmaltado resistente a cortes suaves"
+      ],
+      "pros": [
+        "Presentación espectacular en comidas familiares o cenas",
+        "Los panecillos crecen pegados entre sí manteniendo los laterales súper tiernos",
+        "Muy fácil de desmoldar"
+      ],
+      "cons": [
+        "Uso muy específico: no sirve para hogazas grandes ni barras",
+        "Precio elevado para un molde de formato único"
+      ],
+      "analysis": "El Crown Bread Baker es un capricho muy bien resuelto para quienes disfrutan horneando panecillos individuales, coronas de brioche salado o bollos de masa madre para compartir en la mesa. Sus ocho cavidades guían la segunda fermentación para que cada bola crezca hacia arriba y se fusione ligeramente con sus vecinas, logrando un pan que se separa con las manos sin cuchillo.",
+      "queryES": "Emile Henry Crown Bread Baker",
+      "queryUS": "Emile Henry Crown Bread Baker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cerámica refractaria HR vs hierro fundido: diferencias en el horno",
+      "level": 2,
+      "paragraphs": [
+        "Todas las piezas de Emile Henry se fabrican en Marcigny (Francia) con arcilla de Borgoña vitrificada a alta temperatura (cerámica HR). Desde el punto de vista térmico, la cerámica tiene una conductividad algo menor que el hierro fundido pero una buena capacidad de retención de calor radiante.",
+        "En la práctica panadera eso significa dos cosas: primero, no transmite un latigazo térmico tan agresivo en la base como una Lodge precalentada a 260 °C, lo que evita quemar el culo del pan; segundo, pesa casi la mitad y no requiere curado con aceite ni cuidados contra el óxido."
+      ],
+      "callout": {
+        "label": "Cuidado Térmico",
+        "text": "Nunca pongas un molde cerámico Emile Henry recién salido del horno a 250 °C sobre una encimera fría de mármol o granito mojada: usa siempre un salvamanteles de madera o silicona."
+      }
+    },
+    {
+      "heading": "Precalentado vs arranque en frío en los moldes Emile Henry",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja curiosa de la cerámica refractaria frente al hierro fundido es que admite tanto el método tradicional con precalentado como el arranque en horno frío en varios de sus moldes.",
+        "En el Bread Cloche, si buscas el máximo volumen y oreja en hogazas de masa madre muy hidratadas, precalentar la base y la tapa a 250 °C durante 30–35 minutos da el mejor empuje inicial. En cambio, en el Baguette Baker y el Crown Baker es mucho más cómodo fermentar las piezas directamente sobre la base cerámica sin precalentar y meter el conjunto al horno caliente (o incluso arrancar en frío a 230–240 °C sumando 10 minutos al tiempo total)."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que la masa se pegue a la cerámica esmaltada",
+      "level": 2,
+      "paragraphs": [
+        "El esmalte vítreo de Emile Henry no es un antiadherente químico tipo teflón; es vidrio cocido sobre arcilla. Si pones una masa al 80% de hidratación directamente sobre la base caliente sin nada en medio, puede quedar adherida en algún punto.",
+        "Para garantizar un desmoldado limpio en cualquier molde Emile Henry:"
+      ],
+      "bullets": [
+        "Espolvorea una capa fina de sémola de trigo duro o harina de maíz (polenta) sobre la base antes de volcar la hogaza.",
+        "En el Bread Cloche y el Artisan Loaf puedes usar un recorte de papel sulfurizado bajo la masa sin afectar al dorado.",
+        "En el Baguette Baker y el Crown Baker basta con pincelar una película mínima de aceite o espolvorear harina antes de colocar las piezas."
+      ]
+    },
+    {
+      "heading": "Durabilidad, golpes y limpieza en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "El único punto débil real de Emile Henry frente a una olla de hierro fundido es su fragilidad ante impactos mecánicos. Si se te resbala la tapa cerámica sobre el fregadero o golpeas el borde contra la rejilla metálica con fuerza, puede astillarse o partirse.",
+        "Por lo demás, su mantenimiento es comodísimo: una vez frío, se limpia con agua tibia, jabón y un cepillo suave, o directamente en el lavavajillas si ha quedado algún resto tostado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía para elegir tu horno cerámico Emile Henry",
+    "paragraphs": [
+      "Como los moldes Emile Henry rondan entre los 95 y los 145 euros, conviene acertar a la primera con el formato que realmente encaja en tu rutina semanal. Si tu pan habitual es la hogaza redonda de masa madre de los sábados y quieres evitar los 6 kilos de peso del hierro fundido o proteger tu espalda y muñecas, el Bread Cloche es la compra más redonda y versátil.",
+      "Si en casa preferís barras crujientes para bocadillos y desayuno y no queréis complicaros generando vapor con bandejas de piedras volcánicas, el Baguette Baker ofrece resultados difíciles de igualar en horno doméstico. Por último, si horneas pan de molde integral, pan sin gluten o batards alargados para rebanar durante la semana, el Artisan Bread Loaf te dará mucha más miga útil por cada horneado que un molde abierto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Emile Henry Bread Cloche se puede precalentar vacío a 250 °C?",
+      "answer": "Sí, la cerámica HR de Emile Henry está diseñada para soportar precalentados en seco hasta 270 °C sin agrietarse."
+    },
+    {
+      "question": "¿Qué tamaño de hogaza cabe en el Bread Cloche?",
+      "answer": "Admite cómodamente hogazas hechas con 450 g a 600 g de harina (entre 800 g y 1,150 g de masa final) sin que la cúpula toque la tapa al subir."
+    },
+    {
+      "question": "¿Es mejor Emile Henry o una olla Lodge de hierro fundido?",
+      "answer": "La Lodge cuesta algo menos, es irrompible ante caídas y retiene algo más de energía térmica brutal; la Emile Henry pesa la mitad, no se oxida jamás, quema menos la base del pan y se lava sin esfuerzo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

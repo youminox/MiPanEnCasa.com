@@ -1,0 +1,221 @@
+{
+  "id": 205,
+  "slug": "amasadoras-espirales-bol-giratorio-alta-hidratacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasadoras Espirales y de Bol Giratorio para Pan de Alta Hidratación",
+  "metaDescription": "Por qué las amasadoras espirales y de bol giratorio (Ankarsrum, Famag Grilletta y Ooni Halo) oxigenan mejor masas al 75%–85% sin calentar el gluten.",
+  "primaryKeyword": "amasadora espiral casera alta hidratacion",
+  "secondaryKeywords": [
+    "amasadora pizza y chapata casa",
+    "bol giratorio vs planetaria",
+    "amasadora espiral amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): amasadora espiral casera alta hidratacion",
+  "amazonBrandsModels": [
+    "Ankarsrum Assistent Original AKM 6230",
+    "Famag Grilletta IM 5",
+    "Ooni Halo Pro Spiral Mixer"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadora espiral / bol giratorio",
+    "hydrationOrCapacity": "75% – 90% hidratación sin calentamiento",
+    "flourOrPower": "Motor de alto par (350 W – 1.500 W)",
+    "skillLevel": "Intermedio / Panadero avanzado",
+    "bakingTime": "8–12 min desarrollo de membrana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1621,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las amasadoras espirales y de bol giratorio son superiores a las batidoras planetarias para pan de alta hidratación (75%–85%) porque mantienen la masa en contacto constante con un gancho espiral o rodillo mientras el bol gira. Esta mecánica desarrolla el gluten en la mitad de tiempo, oxigena la masa y evita que la fricción supere los 25 °C.",
+  "comparisonTable": {
+    "caption": "Comparativa de amasadoras espirales y de bol giratorio para panadería casera",
+    "headers": [
+      "Modelo",
+      "Sistema mecánico",
+      "Capacidad masa",
+      "Hidratación óptima",
+      "Peso del equipo"
+    ],
+    "rows": [
+      [
+        "Ankarsrum Assistent Original AKM 6230",
+        "Bol giratorio + rodillo lateral",
+        "Hasta 5 kg de masa",
+        "55% – 90%",
+        "8,6 kg (ligera)"
+      ],
+      [
+        "Famag Grilletta IM 5 (10 velocidades)",
+        "Espiral fija + barra rompe-masa",
+        "0,5 kg – 5 kg",
+        "50% – 85%+",
+        "27 kg (industrial compacta)"
+      ],
+      [
+        "Ooni Halo Pro Spiral Mixer",
+        "Espiral + barra + bol giratorio",
+        "1 kg – 5 kg (bol 7 L)",
+        "55% – 85%",
+        "14,6 kg (compacta)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ankarsrum Assistent Original AKM 6230 — Versatilidad sueca de bol giratorio",
+      "badge": "🏆 Mejor equilibrio peso-polivalencia",
+      "bestFor": "Panaderos caseros que amasan desde chapatas al 80% hasta brioches y masas madre",
+      "categorySpec": "Amasadora de bol rotatorio 7 L",
+      "capacityOrSize": "Bol acero inox 7 L (hasta 5 kg masa)",
+      "powerOrMaterial": "1.500 W · Motor en base con engranajes",
+      "priceRange": "690 € – 760 €",
+      "keySpecs": [
+        "El bol gira sobre su base mientras el rodillo estira la masa contra la pared",
+        "Incluye brazo raspador que limpia continuamente el lateral del bol",
+        "Control continuo de velocidad y temporizador mecánico de 12 min",
+        "Incluye segundo bol de 3,5 L para claras, bizcochos y cremas"
+      ],
+      "pros": [
+        "Pesa solo 8,6 kg: fácil de mover sobre la encimera",
+        "No calienta las masas hidratadas ni sufre bloqueos con 2 kg de masa",
+        "Multifunción real gracias a accesorios opcionales de molino y batidor"
+      ],
+      "cons": [
+        "Con cantidades muy pequeñas (menos de 300 g de harina) cuesta más recoger la masa",
+        "Requiere aprender a usar el rodillo vs. el gancho incluido"
+      ],
+      "analysis": "La Ankarsrum Assistent Original lleva décadas siendo la favorita de panaderos domésticos europeos que huyen de los cabezales basculantes endebles. Al estar el motor de 1.500 W alojado debajo del bol y no en un brazo aéreo, no existe juego mecánico ni vibración violenta al amasar 2 o 3 kilos de hogaza de masa madre. Su rodillo acanalado pliega y presiona la masa con suavidad, permitiendo hidrataciones del 80%–85% mediante bassinage progresivo sin desgarrar el gluten.",
+      "queryES": "Ankarsrum Assistent Original AKM 6230",
+      "queryUS": "Ankarsrum Assistent Original"
+    },
+    {
+      "name": "Famag Grilletta IM 5 (10V) — Espiral italiana de obrador para casa",
+      "badge": "🍕 Referencia absoluta en pizza y chapata",
+      "bestFor": "Quienes buscan rendimiento idéntico al de una panadería profesional en casa",
+      "categorySpec": "Amasadora espiral profesional monofásica",
+      "capacityOrSize": "Cuba de 5 kg de masa (mínimo 0,5 kg)",
+      "powerOrMaterial": "370 W (alto par por reducción de cadena) · Acero pintado",
+      "priceRange": "780 € – 920 €",
+      "keySpecs": [
+        "Gancho espiral profesional + columna central rompe-masa",
+        "Variador de 10 velocidades (hasta 290 rpm en espiral)",
+        "Cabezal abatible y cuba extraíble en versiones HH",
+        "Transmisión por doble cadena de acero de alta resistencia"
+      ],
+      "pros": [
+        "Desarrolla una prueba de membrana perfecta en 7–9 minutos",
+        "Mantiene la temperatura de la masa 3–4 °C más baja que una planetaria",
+        "Absorbe agua al 85% en segundos gracias a la barra rompe-masa"
+      ],
+      "cons": [
+        "Pesa 27 kg: necesita un sitio fijo en la encimera",
+        "Solo sirve para amasar (no bate claras ni nata)"
+      ],
+      "analysis": "La Famag Grilletta IM 5 es, sencillamente, una amasadora de pizzería y panadería reducida a tamaño doméstico. Sus 370 W nominales engañan sobre el papel: gracias a su caja reductora por cadena, entrega un par brutal que mueve 3 kg de masa dura de bagel o chapata al 85% sin inmutarse. La barra central corta continuamente la masa mientras la espiral la pliega contra la cuba giratoria, oxigenándola y logrando una suavidad sedosa imposible en una planetaria.",
+      "queryES": "Famag Grilletta IM 5 amasadora espiral",
+      "queryUS": "Famag Grilletta IM 5 spiral mixer"
+    },
+    {
+      "name": "Ooni Halo Pro Spiral Mixer — Espiral doméstica moderna de 7 litros",
+      "badge": "✨ Mejor diseño compacto de nueva generación",
+      "bestFor": "Pizzaiolos y panaderos caseros que quieren espiral real en formato estilizado",
+      "categorySpec": "Amasadora espiral doméstica con bol extraíble",
+      "capacityOrSize": "Bol de 7 litros (hasta 5 kg de masa)",
+      "powerOrMaterial": "Motor DC silencioso · Aluminio fundido y acero",
+      "priceRange": "750 € – 850 €",
+      "keySpecs": [
+        "Gancho espiral + barra rompedora desmontable + bol giratorio",
+        "58 niveles digitales de velocidad (60 a 345 rpm) con pantalla LED",
+        "Temporizador digital con parada automática",
+        "Incluye también paleta mezcladora y batidor de varillas"
+      ],
+      "pros": [
+        "Combina mecánica espiral real con la estética y ligereza de un robot doméstico",
+        "La barra rompe-masa se quita fácil para usar accesorios de repostería",
+        "Muy silenciosa y estable gracias a sus 14,6 kg bien repartidos"
+      ],
+      "cons": [
+        "Precio elevado para un equipo reciente en el mercado",
+        "Capacidad mínima recomendada de unos 500 g de harina para aprovechar la espiral"
+      ],
+      "analysis": "La Ooni Halo Pro resuelve el mayor freno de compra de las espirales italianas tradicionales: su peso mastodóntico y su uso exclusivo para masas. Incorpora una auténtica geometría de espiral y barra central rompe-masa dentro de un chasis de aluminio fundido de 14,6 kg que encaja bajo cualquier mueble alto de cocina. Además, permite desmontar la barra central para usar varillas o pala plana, convirtiéndose en una solución única para pizza napolitana, pan de cristal y repostería.",
+      "queryES": "Ooni Halo Pro amasadora espiral",
+      "queryUS": "Ooni Halo Pro spiral mixer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una batidora planetaria falla en masas de alta hidratación",
+      "level": 2,
+      "paragraphs": [
+        "En una batidora planetaria clásica (como KitchenAid o Kenwood), el bol permanece fijo y un gancho en C o en espiral gira describiendo órbitas. Cuando la hidratación supera el 72%–75%, la masa húmeda se pega al gancho y gira con él como una bandera sin golpear apenas contra las paredes del recipiente. Si subes la velocidad para forzar el amasado, el motor sufre, el cabezal cabecea y la fricción dispara la temperatura de la masa por encima de los 28 °C.",
+        "Las amasadoras espirales invierten esa física: tanto el bol como el gancho espiral giran al mismo tiempo, obligando a la masa a pasar por un estrecho canal entre la espiral y una barra vertical fija (rompe-masa). En cada vuelta, solo una pequeña porción de masa recibe trabajo mecánico mientras el resto descansa, evitando el sobrecalentamiento y formando una malla de gluten elástica en la mitad de tiempo."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si trabajas al 80%–85% de hidratación en una espiral, empieza añadiendo solo el 70% del agua; cuando la masa esté lisa y despegada a los 4 minutos, vierte el 10%–15% restante a hilo muy fino (técnica bassinage) a velocidad media-alta."
+      }
+    },
+    {
+      "heading": "Diferencias técnicas: espiral fija con rompe-masa vs. bol giratorio con rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas ofrecen resultados muy superiores a las planetarias en panadería, trabajan la masa de forma distinta. La espiral con rompe-masa (Famag Grilletta, Ooni Halo Pro) ejerce un amasado vertical y de estiramiento continuo ideal para incorporar grandes cantidades de agua y desarrollar fuerza rápida en masas de pizza o chapata.",
+        "Por su parte, el sistema de bol giratorio con rodillo lateral (Ankarsrum) presiona y pliega la masa suavemente contra la pared del bol rotatorio. Es ligeramente más lento en hidrataciones extremas (tarda 2 o 3 minutos más en cerrar la masa), pero resulta extraordinariamente delicado con masas enriquecidas con mantequilla o masas madre muy fermentadas que no conviene castigar con rpm altas."
+      ]
+    },
+    {
+      "heading": "Control de la temperatura de la masa (TDM) en amasadoras espirales",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes argumentos para dar el salto a una espiral es el control de la Temperatura Deseada de la Masa (TDM). Mientras que una planetaria suele añadir entre 6 °C y 9 °C de fricción en 12 minutos de trabajo, una espiral bien calibrada apenas sube entre 2 °C y 4 °C.",
+        "Esto significa que puedes amasar durante todo el año sin necesidad de recurrir constantemente a cubitos de hielo en el agua, obteniendo una fermentación en bloque mucho más predecible y evitando que la enzima proteasa debilite el gluten antes de tiempo."
+      ]
+    },
+    {
+      "heading": "Qué capacidad de cuba necesitas realmente en casa",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir una espiral doméstica, no mires solo la capacidad máxima (5 kg), sino la capacidad mínima de trabajo efectivo. Si sueles hornear una sola hogaza semanal de 450 g de harina, una cuba demasiado ancha no atrapará bien la pequeña bola de masa entre la espiral y la pared.",
+        "Las máquinas de 5 a 7 litros como la Famag IM 5, la Ooni Halo Pro o la Ankarsrum trabajan con total solvencia desde unos 500 g de harina (aproximadamente 850–900 g de masa total) hasta tandas de 3 a 4 kg para varias hogazas o 15 bolas de pizza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu amasadora espiral o de bol giratorio",
+    "paragraphs": [
+      "Antes de invertir entre 700 € y 900 € en una amasadora especializada, define qué porcentaje de tu tiempo lo dedicas a pan de masa madre/pizza frente a repostería clásica. Si buscas una máquina exclusivamente para panadería artesanal, chapatas al 85% y masas de pizza napolitana con la máxima durabilidad mecánica posible, la Famag Grilletta IM 5 de 10 velocidades es prácticamente indestructible si tienes sitio fijo para sus 27 kg.",
+      "Si necesitas que el equipo también bata claras, monte nata o te permita moverlo de la despensa a la encimera sin esfuerzo lumbar, la Ankarsrum Assistent Original (8,6 kg) ofrece la mejor polivalencia contrastada durante décadas. Y si quieres auténtica mecánica espiral con barra rompe-masa pero en un formato compacto, ligero y con control digital de tiempos, la Ooni Halo Pro cubre exactamente ese punto intermedio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una amasadora espiral para hacer solo 500 g de pan?",
+      "answer": "Sí, tanto la Famag IM 5 como la Ooni Halo Pro y la Ankarsrum manejan masas desde 500 g de harina (~850 g de masa total). Por debajo de 350 g de harina, el gancho espiral puede quedar algo alejado de la masa y requerir ayuda inicial con una rasqueta."
+    },
+    {
+      "question": "¿Por qué una Famag Grilletta tiene 370 W y amasa mejor que una batidora de 1.500 W?",
+      "answer": "Los vatios eléctricos no miden el par mecánico en el gancho. Las espirales usan reductores de cadena y engranajes de alta desmultiplicación que convierten 370 W eficientes en una fuerza de torsión enorme sin calentarse."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión estándar y la versión HH (cabezal abatible) en espirales?",
+      "answer": "En las espirales fijas, la cuba no se desmonta y se limpia in situ con un paño húmedo; en las versiones HH (Head-Up / cuba extraíble), el cabezal se levanta y puedes sacar el bol para lavarlo cómodamente en el fregadero."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

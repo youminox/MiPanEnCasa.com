@@ -1,0 +1,252 @@
+{
+  "id": 197,
+  "slug": "ollas-hierro-fundido-esmaltadas-economicas-pan",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Ollas de Hierro Fundido Esmaltadas Económicas (< 75 € / $80) para Pan",
+  "metaDescription": "Las mejores cocottes esmaltadas económicas en Amazon (Amazon Basics, Velaze, Kichly y Navaris) aptas hasta 250 °C con pomo metálico para masa madre.",
+  "primaryKeyword": "olla hierro fundido barata para pan",
+  "secondaryKeywords": [
+    "cocotte esmaltada menos 75 euros amazon",
+    "alternativa barata le creuset masa madre"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): olla hierro fundido barata para pan",
+  "amazonBrandsModels": [
+    "Amazon Basics Dutch Oven 4.3 L",
+    "Velaze Cocotte Hierro Fundido",
+    "Navaris Olla Hierro Esmaltada",
+    "Kichly Dutch Oven"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cocottes económicas (<75 €)",
+    "hydrationOrCapacity": "4,3 L – 5,2 L (hogazas 800–1.100 g)",
+    "flourOrPower": "Hierro fundido esmaltado hasta 260 °C",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "20 min tapada + 20 min destapada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1477,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No necesitas gastar 300 euros en una cocotte francesa para hornear masa madre con corteza crujiente. Las ollas esmaltadas de Amazon Basics (4,3 L), Velaze, Navaris y Kichly ofrecen hierro fundido grueso, pomo metálico apto hasta 250 °C–260 °C y retención de vapor prácticamente idéntica por debajo de 75 euros.",
+  "comparisonTable": {
+    "caption": "Comparativa de ollas de hierro fundido esmaltadas económicas en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Diámetro útil",
+      "Pomo de tapa",
+      "Temperatura máx. declarada"
+    ],
+    "rows": [
+      [
+        "Amazon Basics Dutch Oven 4.3 L",
+        "4,3 L (24 cm)",
+        "24 cm redonda",
+        "Acero inoxidable",
+        "Hasta 260 °C (500 °F)"
+      ],
+      [
+        "Velaze Cocotte Hierro Fundido",
+        "4,7 L – 5,0 L",
+        "26 cm redonda",
+        "Acero inoxidable",
+        "Hasta 250 °C"
+      ],
+      [
+        "Navaris Olla Hierro Esmaltada",
+        "4,5 L",
+        "24–26 cm redonda",
+        "Acero inoxidable",
+        "Hasta 260 °C"
+      ],
+      [
+        "Kichly Dutch Oven",
+        "4,7 L (5 Qt)",
+        "26 cm redonda",
+        "Acero inoxidable",
+        "Hasta 260 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Dutch Oven 4.3 L — La alternativa económica más probada",
+      "badge": "🏆 Mejor Relación Calidad-Precio",
+      "bestFor": "Hogazas redondas de 450–500 g de harina y guisos diarios",
+      "categorySpec": "Olla de hierro fundido esmaltado con pomo metálico",
+      "capacityOrSize": "4,3 litros / 24 cm diámetro",
+      "powerOrMaterial": "Hierro fundido con esmalte vitrificado claro",
+      "priceRange": "48 € – 65 € / $45 – $62",
+      "keySpecs": [
+        "Pomo de acero inoxidable resistente hasta 260 °C sin derretirse",
+        "Paredes gruesas de hierro con excelente inercia térmica",
+        "Asas laterales amplias para sujetar con manoplas gruesas",
+        "Apta para horno, inducción, gas y vitrocerámica"
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que una marca francesa premium",
+        "Encaja perfecto con hogazas estándar de 850–900 g de masa",
+        "Esmalte interior claro que facilita limpiar tras guisos"
+      ],
+      "cons": [
+        "El esmalte claro tiende a oscurecerse tras muchos precalentados en seco",
+        "Algo pesada (~5,4 kg) para manejar con una sola mano"
+      ],
+      "analysis": "La Amazon Basics de 4,3 litros lleva años siendo la puerta de entrada favorita de quienes empiezan con la masa madre sin querer gastar más de 60 euros. Desde el punto de vista térmico, el hierro fundido de sus paredes almacena calor igual de bien que una olla de lujo, logrando esa expansión vertical y corteza fina con ampollas durante los primeros 20 minutos tapada. Su pomo metálico de serie aguanta los 250 °C del precalentado sin problemas, evitando el riesgo de pomos de baquelita que se agrietan a 200 °C.",
+      "queryES": "Amazon Basics olla hierro fundido 4.3",
+      "queryUS": "Amazon Basics enameled cast iron dutch oven"
+    },
+    {
+      "name": "Velaze Cocotte Hierro Fundido — Extra de espacio en 26 cm",
+      "badge": "🍞 Ideal Hogazas Grandes",
+      "bestFor": "Quienes hornean hogazas grandes de 1 kg o buscan tapa con puntos de condensación",
+      "categorySpec": "Cocotte esmaltada de 26 cm con interior crema",
+      "capacityOrSize": "4,7 L – 5,0 L / 26 cm diámetro",
+      "powerOrMaterial": "Hierro fundido esmaltado con pomo inox",
+      "priceRange": "55 € – 72 € / $58 – $75",
+      "keySpecs": [
+        "Diámetro de 26 cm que deja espacio cómodo para bajar la masa",
+        "Tapa pesada con relieve interior de autocondensación",
+        "Pomo metálico resistente a altas temperaturas",
+        "Base plana compatible con todo tipo de cocinas"
+      ],
+      "pros": [
+        "Los 26 cm reducen el riesgo de quemarse los nudillos al meter el pan",
+        "Cierre pesado que retiene muy bien el vapor",
+        "Buena disponibilidad de colores en Amazon"
+      ],
+      "cons": [
+        "El esmalte del borde puede astillarse si se golpea la tapa",
+        "Precalentado ligeramente más largo por su mayor masa"
+      ],
+      "analysis": "Si tus hogazas suelen superar el kilo de masa total o tienes manos grandes y te cuesta dejar caer el pan dentro de una olla de 24 cm sin rozar las paredes calientes, los 26 cm de la Velaze marcan una diferencia ergonómica notable. Mantiene el precio por debajo de 75 euros e incorpora un pomo metálico robusto apto para 250 °C, ofreciendo espacio holgado incluso para algún batard corto de 22–23 cm.",
+      "queryES": "Velaze cocotte hierro fundido 26 cm",
+      "queryUS": "Velaze enameled cast iron dutch oven"
+    },
+    {
+      "name": "Navaris Olla Hierro Fundido Esmaltada — Diseño limpio y tapa ajustada",
+      "badge": "✨ Buen Acabado Europeo",
+      "bestFor": "Uso mixto panadería semanal y cocina de fuego lento",
+      "categorySpec": "Olla cocotte esmaltada redonda con asas anchas",
+      "capacityOrSize": "4,5 litros / 24–26 cm según versión",
+      "powerOrMaterial": "Hierro fundido esmaltado / Pomo acero",
+      "priceRange": "55 € – 74 € / $59 – $78",
+      "keySpecs": [
+        "Ajuste firme entre cuerpo y tapa para sellar vapor",
+        "Esmalte exterior satinado resistente a manchas",
+        "Pomo de acero inoxidable apto hasta 260 °C",
+        "Asas ergonómicas de buen tamaño"
+      ],
+      "pros": [
+        "Buen control de calidad en el reborde esmaltado",
+        "Tamaño equilibrado para hornos domésticos estándar",
+        "Rendimiento de cocción estable y uniforme"
+      ],
+      "cons": [
+        "Peso superior a 5 kg",
+        "Conviene usar papel de hornear para evitar manchas en el fondo claro"
+      ],
+      "analysis": "Navaris ofrece una cocotte muy bien terminada para su franja de precio, cuidando especialmente el espesor uniforme de la base para evitar puntos calientes que quemen la suela del pan. Su esmalte interior aguanta bien el uso continuo siempre que se eviten utensilios metálicos y choques térmicos bruscos (como meter la olla ardiendo bajo el grifo frío).",
+      "queryES": "Navaris olla hierro fundido esmaltada",
+      "queryUS": "Navaris enameled cast iron pot"
+    },
+    {
+      "name": "Kichly Dutch Oven 4.7 L — Capacidad generosa a precio contenido",
+      "badge": "💶 Opción Económica 5 Qt",
+      "bestFor": "Presupuestos ajustados que buscan 4,7–5 litros de volumen",
+      "categorySpec": "Horno holandés de hierro fundido esmaltado",
+      "capacityOrSize": "4,7 litros (5 Qt) / 26 cm",
+      "powerOrMaterial": "Hierro fundido con esmalte porcelánico",
+      "priceRange": "46 € – 64 € / $45 – $65",
+      "keySpecs": [
+        "Capacidad de 4,7 litros apta para hogazas grandes",
+        "Pomo metálico apto para 260 °C",
+        "Incluye a veces protectores de silicona según pack",
+        "Base amplia con buena estabilidad sobre la rejilla"
+      ],
+      "pros": [
+        "Una de las cocottes de 5 Qt más baratas en Amazon",
+        "Retención térmica sólida durante 40 minutos de cocción",
+        "Fácil de limpiar si se hornea con papel vegetal"
+      ],
+      "cons": [
+        "Acabado de esmalte algo más rústico en la zona de las asas",
+        "Tapa ligeramente menos pesada que modelos premium"
+      ],
+      "analysis": "La Kichly de 4,7 litros demuestra que el hierro fundido barato cumple perfectamente en panadería: su única función es actuar como cámara térmica cerrada durante 20 minutos y proteger la masa del aire seco del ventilador del horno. Por unos 50 euros entrega capacidad de sobra para hogazas familiares.",
+      "queryES": "Kichly olla hierro fundido",
+      "queryUS": "Kichly enameled cast iron dutch oven"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "En qué se diferencia una olla de 60 € de una Le Creuset de 300 € al hornear pan",
+      "level": 2,
+      "paragraphs": [
+        "Para cocinar guisos ácidos durante tres horas o heredar una pieza de por vida, el esmalte multicapa más fino y ligero de marcas como Le Creuset o Staub justifica su fama. Sin embargo, al hornear pan de masa madre a 245 °C, la diferencia en el resultado final del pan es prácticamente nula.",
+        "La física del horneado solo exige dos cosas: masa de hierro suficiente para retener calor al abrir la puerta, y una tapa ajustada que mantenga el vapor dentro los primeros 20 minutos. Todas las cocottes esmaltadas económicas de esta guía cumplen ambos requisitos."
+      ],
+      "callout": {
+        "label": "Advertencia de Esmalte",
+        "text": "Precalentar una olla esmaltada completamente vacía a 250 °C durante 45 minutos puede microfisurar el esmalte claro con los años. Si la usas solo para pan, usa papel de hornear y acepta que el fondo tome un tono tostado normal."
+      }
+    },
+    {
+      "heading": "Qué debes revisar antes de comprar una cocotte económica en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el hierro fundido es sencillo, hay cuatro detalles técnicos que separan una compra segura de un dolor de cabeza en panadería."
+      ],
+      "bullets": [
+        "Pomo metálico obligatorio: descarta cualquier olla barata con pomo negro de plástico o baquelita, porque suelen ablandarse o agrietarse por encima de 200 °C.",
+        "Diámetro mínimo de 24 cm (4,2 L): las ollas de 20 cm o 2,8 L solo sirven para panes muy pequeños de 300 g de harina.",
+        "Base sin recubrimiento plástico: comprueba que las asas sean integrales de hierro y no atornilladas con piezas sintéticas.",
+        "Precalentado progresivo: mete la olla en el horno frío mientras el horno sube a 245 °C en lugar de meter la olla fría en un horno ya ardiendo."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que el esmalte claro se manche o se queme la base",
+      "level": 2,
+      "paragraphs": [
+        "El esmalte interior crema tiende a coger manchas marrones de aceite polimerizado o harina quemada cuando horneas pan a alta temperatura. Colocar una tira de papel de hornear recortado en forma de cabestrillo debajo de la hogaza facilita bajar la masa sin quemarte y mantiene el fondo limpio.",
+        "Además, recuerda que tras los primeros 20 minutos tapada, conviene deslizar una bandeja metálica vacía en la rejilla inferior para cortar el exceso de calor radiante y evitar que la suela del pan se carbonice."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué olla esmaltada económica comprar para tu cocina",
+    "paragraphs": [
+      "Si horneas hogazas estándar de 450–500 g de harina (aproximadamente 850 g de masa), la Amazon Basics Dutch Oven de 4,3 litros es la apuesta más segura por consistencia de fabricación, pomo de acero y precio contenido alrededor de 55 euros.",
+      "Si sueles hacer panes más grandes (de 600 g de harina en adelante) o quieres más margen lateral para no quemarte al introducir la masa, elige un modelo de 26 cm y 4,7–5 litros como la Velaze o la Kichly. En cualquiera de los casos, prioriza siempre hornear con papel vegetal para alargar la vida estética del esmalte interior y disfrutarás de cortezas crujientes desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El esmalte económico aguanta los 250 °C del horneado de masa madre?",
+      "answer": "Sí, el esmalte vítreo fundido a más de 800 °C resiste 250 °C–260 °C sin liberar sustancias tóxicas. Solo evita precalentarla 90 minutos seguidos en vacío o enfriarla de golpe bajo el grifo."
+    },
+    {
+      "question": "¿Es mejor esmaltada económica o hierro fundido sin esmaltar (tipo Lodge)?",
+      "answer": "Para hornear pan exclusivo a 250 °C cada semana, el hierro sin esmaltar (como Lodge Combo Cooker) es aún más resistente al calor en seco y no se mancha. La esmaltada económica gana si también la vas a usar mucho para guisos con tomate, vino o limón."
+    },
+    {
+      "question": "¿Cómo quito las manchas oscuras del fondo esmaltado tras hornear pan?",
+      "answer": "Haz una pasta con bicarbonato sódico y unas gotas de agua, frota suavemente con una esponja no abrasiva o deja hervir agua con dos cucharadas de bicarbonato durante 10 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-generar-vapor-horno-domestico-sin-olla",
+    "como-hornear-pan-olla-hierro-fundido-tiempos",
+    "temperatura-interna-coccion-pan-termometro-sonda",
+    "por-que-base-pan-se-quema-olla-hierro-piedra"
+  ]
+}

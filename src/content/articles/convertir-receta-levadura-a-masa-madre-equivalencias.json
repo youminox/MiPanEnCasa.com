@@ -1,0 +1,216 @@
+{
+  "id": 128,
+  "slug": "convertir-receta-levadura-a-masa-madre-equivalencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Cómo Convertir Cualquier Receta con Levadura a Masa Madre (Tabla Exacta)",
+  "metaDescription": "Fórmula matemática sencilla para sustituir levadura fresca o seca por un 20% de masa madre descontando su harina y agua sin alterar la hidratación.",
+  "primaryKeyword": "convertir receta levadura a masa madre",
+  "secondaryKeywords": [
+    "sustituir levadura seca por masa madre tabla",
+    "ajustar agua harina receta"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: convertir receta levadura a masa madre",
+  "amazonBrandsModels": [
+    "My Weigh KD-8000",
+    "Cambro CamSquare 4 Qt"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Conversión a Masa Madre",
+    "hydrationOrCapacity": "20% masa madre al 100%",
+    "flourOrPower": "Descuento exacto agua/harina",
+    "skillLevel": "Intermedio",
+    "bakingTime": "3–5 h fermentación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir cualquier receta con levadura comercial a masa madre al 100% de hidratación, elimina la levadura, añade un 20% de masa madre activa respecto al peso total de harina original y resta la mitad de ese peso de la harina y la otra mitad del agua de la receta. Así mantienes intacta la hidratación y el peso final.",
+  "products": [
+    {
+      "name": "My Weigh KD-8000 — Báscula de Precisión Panadera",
+      "badge": "⚖️ Imprescindible para conversiones",
+      "bestFor": "Calcular porcentajes panaderos y pesar descuentos de agua/harina al gramo",
+      "categorySpec": "Báscula digital de obrador",
+      "capacityOrSize": "Hasta 8 kg / Resolución 1 g",
+      "powerOrMaterial": "Plataforma acero inoxidable + función porcentaje",
+      "priceRange": "45€ – 55€",
+      "keySpecs": [
+        "Función integrada de porcentaje panadero (Baker's Percentage)",
+        "No se apaga automáticamente a los 30 segundos en medio de una mezcla",
+        "Cubierta protectora transparente contra salpicaduras de harina"
+      ],
+      "pros": [
+        "Precisión estable desde 1 g hasta 8 kg",
+        "Teclas selladas fáciles de limpiar con manos enharinadas",
+        "Funciona a pilas o con adaptador de corriente"
+      ],
+      "cons": [
+        "Tamaño algo más voluminoso que una báscula plana de bolsillo",
+        "Para micro-dosis de 0,1 g de levadura conviene báscula joyero aparte"
+      ],
+      "analysis": "Al adaptar fórmulas de levadura a masa madre, cualquier error al restar gramos de agua o harina desequilibra la textura final. La My Weigh KD-8000 es la favorita de los panaderos caseros avanzados precisamente porque mantiene el peso en pantalla sin auto-apagado molesto y permite calcular porcentajes directos sobre el peso total de harina.",
+      "queryES": "My Weigh KD-8000 bascula",
+      "queryUS": "My Weigh KD-8000 digital scale"
+    },
+    {
+      "name": "Cambro CamSquare 4 Qt (3,8 L) — Cubeta de Fermentación Graduada",
+      "badge": "📏 Control exacto del crecimiento",
+      "bestFor": "Medir visualmente cuándo la masa convertida duplica o crece un 50%",
+      "categorySpec": "Contenedor de policarbonato transparente",
+      "capacityOrSize": "3,8 litros con escala en litros y cuartos",
+      "powerOrMaterial": "Policarbonato libre de BPA",
+      "priceRange": "18€ – 25€",
+      "keySpecs": [
+        "Paredes rectas con marcas graduadas rojas de alta visibilidad",
+        "Tapa hermética que evita que la masa haga costra",
+        "Resistente de -40 °C a 99 °C (apta para fermentadora o nevera)"
+      ],
+      "pros": [
+        "Permite medir el porcentaje exacto de subida en bloque sin adivinar",
+        "Fácil de hacer pliegues dentro o volcar sobre la mesa",
+        "Indestructible y apta para lavavajillas"
+      ],
+      "cons": [
+        "La tapa suele venderse por separado en algunos listados",
+        "Ocupa más espacio en nevera que un bol redondo estrecho"
+      ],
+      "analysis": "Cuando pasas de levadura instantánea a masa madre, los tiempos de reloj dejan de ser fiables: una masa que subía en 60 minutos ahora puede tardar 4 horas. Con la cubeta cuadrada graduada Cambro CamSquare ves al milímetro cuándo la masa ha subido un 50% o un 75%, evitando el mayor fallo de principiante: hornear antes de tiempo o sobrefermentar.",
+      "queryES": "Cambro CamSquare 4 Qt cubeta fermentacion",
+      "queryUS": "Cambro CamSquare 4 Qt"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La regla matemática del 20% sin alterar la hidratación",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al adaptar una receta de pan con levadura es limitarse a quitar el sobre de levadura y añadir 100 o 150 gramos de masa madre sin tocar el resto de ingredientes. Si tu masa madre está alimentada al 100% de hidratación (partes iguales de harina y agua), añadir 100 gramos de fermento introduce de golpe 50 gramos extra de harina y 50 gramos extra de agua. En masas de brioche o pan de molde, ese agua adicional puede volver la masa inmanejable.",
+        "La conversión limpia funciona en tres pasos rápidos: primero, calcula el 20% del peso total de harina de la receta original; esa será tu cantidad de masa madre activa. Segundo, divide esa cantidad entre dos (50% harina y 50% agua). Tercero, resta esas dos mitades a la harina y al agua originales. La sal y las grasas se mantienen exactamente iguales."
+      ]
+    },
+    {
+      "heading": "Tabla de conversión rápida (receta base de 500 g y 1.000 g de harina)",
+      "level": 2,
+      "paragraphs": [
+        "Aquí tienes un ejemplo práctico aplicando la fórmula sobre un pan rústico clásico al 65% de hidratación. Observa cómo la hidratación real y el peso total de la masa permanecen invariables tras la conversión."
+      ],
+      "table": {
+        "caption": "Ejemplo de conversión exacta de levadura comercial a masa madre al 100%",
+        "headers": [
+          "Ingrediente",
+          "Receta original (500 g harina)",
+          "Convertida a Masa Madre (20%)",
+          "Receta original (1.000 g harina)",
+          "Convertida a Masa Madre (20%)"
+        ],
+        "rows": [
+          [
+            "Harina panificable",
+            "500 g",
+            "450 g (500 - 50)",
+            "1.000 g",
+            "900 g (1.000 - 100)"
+          ],
+          [
+            "Agua (65% hidratación)",
+            "325 g",
+            "275 g (325 - 50)",
+            "650 g",
+            "550 g (650 - 100)"
+          ],
+          [
+            "Sal (2%)",
+            "10 g",
+            "10 g",
+            "20 g",
+            "20 g"
+          ],
+          [
+            "Levadura seca",
+            "5 g",
+            "0 g",
+            "10 g",
+            "0 g"
+          ],
+          [
+            "Masa madre activa (100%)",
+            "0 g",
+            "100 g (50H + 50A)",
+            "0 g",
+            "200 g (100H + 100A)"
+          ],
+          [
+            "Peso total de masa",
+            "840 g",
+            "835 g (igual hidratación 65%)",
+            "1.680 g",
+            "1.670 g (igual hidratación 65%)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué hacer si tu masa madre es sólida (50%) o líquida (125%)",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con lievito madre italiano o masa madre sólida al 50% de hidratación (por cada 100 g de harina lleva 50 g de agua), la división ya no es mitad y mitad. En 100 gramos de masa madre sólida hay aproximadamente 67 gramos de harina y 33 gramos de agua. Por tanto, debes restar 67 g a la harina de la receta y 33 g al agua.",
+        "Del mismo modo, si usas un cultivo muy líquido al 125%, divide el peso del fermento entre 2,25 para saber cuánta harina aporta y el resto será agua. Mantener esta contabilidad exacta te permite adaptar incluso recetas delicadas de croissants, panettone o focaccia sin perder la consistencia original."
+      ]
+    },
+    {
+      "heading": "Ajuste obligatorio de los tiempos de fermentación",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar de levadura industrial a masa madre modifica por completo el reloj biológico de la masa. Mientras la levadura prensada o instantánea contiene una población masiva de Saccharomyces cerevisiae pura que duplica una masa en 45–60 minutos, la masa madre contiene una simbiosis de levaduras salvajes y bacterias lácticas que trabajan a un ritmo más pausado y complejo."
+      ],
+      "bullets": [
+        "Primera fermentación (bloque): pasa de 1 hora (con levadura) a entre 3,5 y 5 horas a 24–25 °C con masa madre.",
+        "Segunda fermentación (formado): pasa de 45 minutos a unas 2–3 horas a temperatura ambiente, o bien 10–14 horas en nevera a 4 °C.",
+        "Masas dulces (brioche, roscón): la grasa y el azúcar ralentizan aún más las levaduras salvajes; sube la dosis de masa madre al 25%–30% y busca temperaturas de fermentación cercanas a 27 °C.",
+        "Guiarse por el volumen: en lugar de mirar el reloj, espera a que la masa crezca entre un 50% y un 75% en la cubeta antes de formar."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si quieres el sabor complejo de la masa madre pero necesitas terminar el pan en el mismo día con seguridad, utiliza el método híbrido: añade un 15% de masa madre activa más apenas 1 gramo de levadura seca por kilo de harina."
+      }
+    },
+    {
+      "heading": "Cuándo conviene mantener una harina un punto más fuerte",
+      "level": 2,
+      "paragraphs": [
+        "Al alargarse la fermentación de una hora a cuatro o cinco horas, las bacterias lácticas acidifican progresivamente la masa. Un nivel de acidez moderado fortalece el gluten, pero si tu masa madre está muy ácida o la temperatura ambiente supera los 28 °C, las enzimas proteasas pueden debilitar la red proteica de una harina floja.",
+        "Si vas a convertir una receta de pan de molde pensada para levadura rápida (que suele pedir harina panificable estándar del 10,5% de proteína) y planeas una fermentación nocturna en nevera, sustituye un 20% de esa harina por harina de gran fuerza (W300+) para asegurar que la hogaza suba con energía en el horno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué equivalen exactamente 7 gramos de levadura seca en masa madre?",
+      "answer": "No existe una equivalencia fija por gramo de levadura sino por porcentaje de harina. Para 500 g de harina (donde suele ir un sobre de 7 g de levadura seca), usa 100 g de masa madre activa al 100% de hidratación (un 20%) y descuenta 50 g de harina y 50 g de agua."
+    },
+    {
+      "question": "¿Puedo convertir recetas de masa dulce como brioche o roscón?",
+      "answer": "Sí, pero usa una masa madre recién refrescada con pH suave (sin sabor agrio) y sube la proporción al 25%–30% para vencer el efecto frenante de la mantequilla y el azúcar."
+    },
+    {
+      "question": "¿Es necesario usar el mismo tipo de harina de mi masa madre para el descuento?",
+      "answer": "En panes rústicos no afecta apenas si tu masa madre es de centeno o integral, pero si vas a convertir una receta de pan blanco muy delicado o brioche, conviene refrescar previamente una pequeña parte de masa madre con harina blanca de fuerza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

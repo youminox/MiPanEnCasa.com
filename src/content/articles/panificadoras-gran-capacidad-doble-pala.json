@@ -1,0 +1,256 @@
+{
+  "id": 203,
+  "slug": "panificadoras-gran-capacidad-doble-pala",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "panificadoras-automaticas",
+  "title": "Panificadoras de Gran Capacidad (1.5 kg) con Doble Pala Amasadora",
+  "metaDescription": "Comparamos las panificadoras familiares de doble pala (Cecotec 1500, Moulinex OW6101, Zojirushi Virtuoso Plus y Unold Extra) para hogares grandes.",
+  "primaryKeyword": "panificadora 1.5 kg doble pala",
+  "secondaryKeywords": [
+    "panificadora grande familias",
+    "maquina pan doble amasador",
+    "panificadora hogaza horizontal"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): panificadora 1.5 kg doble pala",
+  "amazonBrandsModels": [
+    "Cecotec Bread&Co 1500 PerfectCook",
+    "Moulinex Home Bread Baguette OW6101",
+    "Zojirushi Virtuoso Plus BB-PDC20",
+    "Unold Backmeister Extra 68511"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Panificadora familiar de doble pala",
+    "hydrationOrCapacity": "1,0 kg – 1,8 kg por hogaza",
+    "flourOrPower": "700 W – 1.600 W según modelo",
+    "skillLevel": "Todos los niveles / Familiar",
+    "bakingTime": "3 h – 3 h 45 min ciclo estándar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1789,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las panificadoras de gran capacidad (1,5 kg) con doble pala amasadora están diseñadas para familias numerosas que consumen rebanadas anchas y uniformes a diario. Su cubeta horizontal reparte el esfuerzo mecánico entre dos ejes paralelos, evitando que la harina se acumule en las esquinas y logrando una hogaza rectangular clásica similar a la de un molde Pullman grande.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de panificadoras de gran capacidad y doble pala en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Potencia",
+      "Formato de cubeta",
+      "Diferencial clave"
+    ],
+    "rows": [
+      [
+        "Cecotec Bread&Co 1500 PerfectCook",
+        "1,5 kg (3 pesos)",
+        "850 W",
+        "Horizontal doble pala",
+        "15 programas y precio muy accesible"
+      ],
+      [
+        "Moulinex Home Bread Baguette OW6101",
+        "1,5 kg (3 pesos)",
+        "1.650 W",
+        "Horizontal doble pala",
+        "Bandejas dobles para hornear 4 baguettes"
+      ],
+      [
+        "Zojirushi Virtuoso Plus BB-PDC20",
+        "900 g – 1,0 kg (2 lb)",
+        "700 W",
+        "Horizontal doble pala",
+        "Resistencia en tapa para dorado uniforme"
+      ],
+      [
+        "Unold Backmeister Extra 68511",
+        "1,8 kg (hasta 1.800 g)",
+        "700 W",
+        "Horizontal doble pala",
+        "La mayor capacidad del mercado doméstico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Bread&Co 1500 PerfectCook — Panificadora económica de 1,5 kg",
+      "badge": "💡 Mejor relación calidad-precio",
+      "bestFor": "Familias que buscan hogazas grandes de 1,5 kg con presupuesto contenido",
+      "categorySpec": "Panificadora horizontal 850 W",
+      "capacityOrSize": "1.000 g, 1.250 g y 1.500 g",
+      "powerOrMaterial": "850 W · Cubeta antiadherente extraíble",
+      "priceRange": "85 € – 110 €",
+      "keySpecs": [
+        "Doble resistencia y doble pala amasadora sincronizada",
+        "15 programas automáticos incluyendo sin gluten y yogur",
+        "Temporizador programable hasta 15 horas",
+        "Ventana superior de control y mantenimiento en caliente 60 min"
+      ],
+      "pros": [
+        "Precio imbatible para una máquina real de 1,5 kg y doble pala",
+        "Amasa masas densas con harina integral sin atascarse",
+        "Cubeta fácil de limpiar en el fregadero"
+      ],
+      "cons": [
+        "El recubrimiento antiadherente requiere cuidado con esponjas suaves",
+        "Los pitidos son algo agudos y no se pueden silenciar"
+      ],
+      "analysis": "La Cecotec Bread&Co 1500 PerfectCook democratiza el formato horizontal de gran capacidad. Frente a las panificadoras verticales de 1 kg que dejan hogazas muy altas y difíciles de rebanar para tostadora, su cubeta alargada produce un pan de molde ancho y equilibrado. Sus 850 W ofrecen par suficiente para mover hasta 900 g de harina en bloque, aunque conviene raspar con una espátula de silicona las esquinas superiores durante los primeros 3 minutos de amasado si trabajas con harinas integrales pesadas.",
+      "queryES": "Cecotec Bread Co 1500 PerfectCook panificadora",
+      "queryUS": "Cecotec Bread Co 1500 bread maker"
+    },
+    {
+      "name": "Moulinex Home Bread Baguette OW6101 — Potencia y versatilidad con barras",
+      "badge": "🥖 Mejor para familias y baguettes",
+      "bestFor": "Quienes quieren hogazas de 1,5 kg y además hornear baguettes caseras",
+      "categorySpec": "Panificadora multifunción 1.650 W",
+      "capacityOrSize": "750 g, 1.000 g y 1.500 g",
+      "powerOrMaterial": "1.650 W · Incluye soporte doble para 4 baguettes",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "16 programas automáticos con ciclos específicos para baguette",
+        "Potencia de 1.650 W para horneado rápido y corteza crujiente",
+        "Accesorios incluidos: cuchilla greñadora, pincel y bandejas antiadherentes",
+        "Doble pala con rotación opuesta"
+      ],
+      "pros": [
+        "Gran potencia térmica que mejora el tueste lateral y superior",
+        "Permite hornear 4 mini baguettes crujientes en dos tandas",
+        "Repuestos de cubeta y palas fáciles de encontrar en Europa"
+      ],
+      "cons": [
+        "Ocupa bastante espacio sobre la encimera por su longitud",
+        "El consumo eléctrico pico durante el horneado es mayor"
+      ],
+      "analysis": "La Moulinex Home Bread Baguette OW6101 destaca por su músculo térmico: sus 1.650 W duplican la potencia de muchas competidoras, lo que se traduce en una corteza mucho más firme y dorada en hogazas de 1,5 kg. Su gran atractivo diferencial es el módulo apilable con dos bandejas perforadas para hornear baguettes tras el ciclo de amasado y fermentado. Es una máquina robusta pensada para hogares de 4 o 5 personas donde el pan desaparece a diario.",
+      "queryES": "Moulinex Home Bread Baguette OW6101",
+      "queryUS": "Moulinex Home Bread Baguette OW6101"
+    },
+    {
+      "name": "Zojirushi Virtuoso Plus BB-PDC20 — Referencia de precisión térmica",
+      "badge": "🏆 Máxima calidad de miga y dorado",
+      "bestFor": "Panaderos exigentes que priorizan textura artesanal y corteza superior dorada",
+      "categorySpec": "Panificadora premium con resistencia en tapa",
+      "capacityOrSize": "900 g – 1.000 g (formato horizontal 2 lb)",
+      "powerOrMaterial": "700 W · Doble resistencia (base y tapa superior)",
+      "priceRange": "360 € – 430 €",
+      "keySpecs": [
+        "Resistencia calefactora integrada en la tapa superior",
+        "Doble pala amasadora de alto par",
+        "3 programas totalmente personalizables en memoria",
+        "Ciclo rápido de 2 horas y programas específicos para trigo entero y masa madre"
+      ],
+      "pros": [
+        "Única con calentamiento activo en la tapa: cero coronas pálidas",
+        "Construcción japonesa extremadamente duradera y silenciosa",
+        "Permite programar tiempos exactos de amasado, levado y cocción"
+      ],
+      "cons": [
+        "Su capacidad real es de 1 kg (2 lb), menor que los modelos de 1,5–1,8 kg",
+        "Precio elevado y disponibilidad intermitente en voltaje europeo 220V"
+      ],
+      "analysis": "Aunque su capacidad nominal es de 2 libras (~1 kg) y no alcanza los 1,5 kg de Cecotec o Unold, la Zojirushi Virtuoso Plus BB-PDC20 es el estándar de oro entre las máquinas de doble pala horizontal. Resuelve el talón de Aquiles de casi todas las panificadoras: la parte superior pálida y blanda, gracias a una resistencia real incrustada en la tapa. Sus programas personalizados permiten ajustar minuto a minuto cada fase, convirtiéndola casi en un pequeño obrador automatizado.",
+      "queryES": "Zojirushi Virtuoso Plus panificadora",
+      "queryUS": "Zojirushi Virtuoso Plus BB-PDC20"
+    },
+    {
+      "name": "Unold Backmeister Extra 68511 — La gigante de hasta 1,8 kg",
+      "badge": "⚖️ Mayor capacidad del mercado",
+      "bestFor": "Familias muy numerosas o quienes hornean una vez para toda la semana",
+      "categorySpec": "Panificadora XL alemana 1.800 g",
+      "capacityOrSize": "750 g hasta 1.800 g",
+      "powerOrMaterial": "700 W · Carcasa de acero inoxidable cepillado",
+      "priceRange": "140 € – 175 €",
+      "keySpecs": [
+        "Cubeta extra profunda capaz de hornear hogazas de hasta 1,8 kg",
+        "Doble pala con recubrimiento cerámico Fusion Sol-Gel",
+        "9 programas preestablecidos + 1 programa libre individual",
+        "Temporizador de 13 horas y gran pantalla LCD retroiluminada"
+      ],
+      "pros": [
+        "Capacidad real sin rival para panes familiares o de centeno pesados",
+        "Recubrimiento cerámico libre de PTFE más resistente al rayado",
+        "Buen servicio de recambios de palas y cubetas en Alemania y España"
+      ],
+      "cons": [
+        "Con cargas pequeñas de 750 g la masa queda algo baja en la cubeta XL",
+        "Estética industrial bastante voluminosa"
+      ],
+      "analysis": "La Unold Backmeister Extra 68511 es la elección lógica cuando incluso 1,5 kg se queda corto. Diseñada en Alemania pensando en panes densos de centeno, espelta y semillas que requieren mucho par de arrastre, su cubeta horizontal soporta masas totales de hasta 1,8 kg (más de 1,1 kg de harina). El recubrimiento cerámico aguanta mejor el desgaste de las semillas duras que el teflón convencional, y su programa individual te da libertad para ajustar tiempos de fermentación.",
+      "queryES": "Unold Backmeister Extra 68511",
+      "queryUS": "Unold Backmeister Extra bread maker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la doble pala cambia por completo la estructura de la hogaza",
+      "level": 2,
+      "paragraphs": [
+        "Las panificadoras estándar de 750 g o 1 kg utilizan una cubeta vertical alta con una sola pala en el centro. Cuando intentas aumentar la carga por encima de 550 g de harina en ese formato, la masa tiende a girar en bloque sobre sí misma sin estirarse, dejando bolsas de harina seca en las esquinas y sobrecargando la correa del motor.",
+        "En una panificadora de doble pala con cubeta horizontal, los dos amasadores giran sincronizados cubriendo toda la longitud del molde. Al estirarse entre dos ejes, la red de gluten se desarrolla de forma mucho más homogénea, permitiendo hidrataciones ligeramente superiores (65%–68%) y logrando una hogaza alargada fácil de cortar en rebanadas iguales para sándwiches o tostadas."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "En cubetas de doble pala, retira ambas palas justo después del último desgasificado (antes del levado final) con las manos ligeramente aceitadas; así evitarás dos agujeros grandes en la base de tu hogaza de 1,5 kg."
+      }
+    },
+    {
+      "heading": "Proporciones reales de harina y líquido para hogazas de 1,5 kg",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al estrenar una panificadora XL es multiplicar una receta pequeña sin tener en cuenta la absorción real y el volumen de expansión en el molde. Si llenas la cubeta en exceso, la masa tocará el cristal de la tapa durante el impulso de horno (oven spring) y colapsará al deshincharse.",
+        "Como regla general para obtener una hogaza de 1,5 kg bien formada sin desbordamientos, mantén la harina entre 820 g y 900 g, con una hidratación del 60% al 64% (unos 500–550 ml de agua), 16–18 g de sal y no más de 7–8 g de levadura seca instantánea. El volumen máximo de la masa cruda tras el levado no debe superar el borde superior de la cubeta antes de encenderse la resistencia."
+      ]
+    },
+    {
+      "heading": "Consumo eléctrico y tamaño en cocina: lo que debes medir antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Una panificadora de doble pala pesa entre 6,5 kg y 8,5 kg en vacío y suele superar los 40 cm de ancho. Si piensas guardarla en un armario alto tras cada uso, acabarás dejándola olvidada por pura pereza física. Mide primero el hueco libre bajo tus muebles superiores de cocina, ya que la tapa abatible necesita al menos 55 cm de altura libre para abrirse por completo.",
+        "En cuanto al gasto eléctrico, aunque modelos como la Moulinex OW6101 declaran 1.650 W de potencia máxima, ese pico solo se consume durante los 45–55 minutos de horneado intermitente; el amasado y la fermentación consumen apenas 60–100 W. El coste eléctrico completo de una hogaza de 1,5 kg ronda los 0,18 € – 0,25 € según tarifa."
+      ]
+    },
+    {
+      "heading": "Mantenimiento de las dos juntas de estanqueidad y recubrimiento",
+      "level": 2,
+      "paragraphs": [
+        "Al contar con dos ejes atravesando la base de la cubeta, estas máquinas tienen el doble de juntas de goma (retenes) expuestas a fricción y calor. Nunca sumerjas la cubeta entera en agua caliente durante horas ni la metas al lavavajillas: el detergente alcalino reseca los retenes y gripa los rodamientos inferiores.",
+        "Lávala siempre a mano con agua tibia en cuanto se enfríe, gira suavemente ambos ejes con los dedos para comprobar que no queda masa seca incrustada y aplica una gota mínima de aceite vegetal neutro en los ejes si notas que chirrían tras meses de uso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para acertar con tu panificadora de doble pala",
+    "paragraphs": [
+      "Elige tu modelo según el volumen real de consumo semanal en casa. Si sois cuatro o cinco personas y buscáis un equipo económico para hacer pan de molde diario sin complicaciones, la Cecotec Bread&Co 1500 PerfectCook cumple sobradamente por menos de 110 €. Si además os apetece hornear barras pequeñas o valoráis una corteza más tostada gracias a una resistencia potente, la Moulinex Home Bread Baguette OW6101 justifica la diferencia de precio.",
+      "Para quienes elaboran panes alemanes densos de centeno, trigo integral molido en casa o necesitan tandas gigantes de hasta 1,8 kg para congelar rebanadas, la Unold Backmeister Extra 68511 ofrece el recubrimiento cerámico y el espacio de cubeta más capaces. Por último, si tu prioridad absoluta no es el kilo y medio sino la perfección de la miga, el dorado homogéneo en la corona superior y la posibilidad de programar tiempos propios, la Zojirushi Virtuoso Plus BB-PDC20 juega en otra liga."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las palas de una panificadora de 1,5 kg dejan dos agujeros muy grandes en el pan?",
+      "answer": "Si las dejas puestas hasta el final, sí dejan dos marcas visibles en la parte inferior de la hogaza. Sin embargo, todas permiten pausar o aprovechar la señal acústica previa al último levado para sacar ambas palas en 10 segundos y dejar una base prácticamente lisa."
+    },
+    {
+      "question": "¿Puedo hacer un pan pequeño de 750 g en una panificadora de 1,5 kg?",
+      "answer": "Sí, todos los modelos de doble pala incorporan selector de peso (750 g / 1.000 g / 1.500 g). No obstante, en cubetas muy anchas como la de 1,8 kg, las masas de 750 g quedan más bajitas y alargadas; funcionan mejor a partir de 1 kg."
+    },
+    {
+      "question": "¿Qué modelo tiene mejor disponibilidad de cubetas y palas de repuesto?",
+      "answer": "Moulinex y Unold cuentan con catálogos oficiales de repuestos muy estables en Europa, donde puedes comprar juegos de palas o juntas nuevas por separado tras varios años de uso intensivo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-usar-programar-panificadora-automatica",
+    "por-que-pan-panificadora-se-hunde-centro",
+    "cuanto-cuesta-hacer-pan-en-casa-ahorro-real",
+    "por-que-pan-panificadora-queda-duro-pequeno-ladrillo"
+  ]
+}

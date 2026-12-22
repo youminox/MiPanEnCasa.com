@@ -1,0 +1,215 @@
+{
+  "id": 180,
+  "slug": "receta-pan-hamburguesa-brioche-potato-roll",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Pan de Hamburguesa Artesanal: Brioche Tierno y Potato Roll de Patata",
+  "metaDescription": "Dos fórmulas profesionales de bollos de hamburguesa blandos por dentro pero capaces de aguantar salsas y jugos sin deshacerse.",
+  "primaryKeyword": "receta pan hamburguesa brioche potato roll",
+  "secondaryKeywords": [
+    "bollo patata tierno hamburguesa casero",
+    "pan burger que no se rompe"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan hamburguesa brioche potato roll",
+  "amazonBrandsModels": [
+    "Bosch MUM5 CreationLine",
+    "Lesaffre Saf-Instant Oro"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bollos de Hamburguesa (Brioche & Potato Roll)",
+    "hydrationOrCapacity": "64% - 68% hidratación efectiva + grasa",
+    "flourOrPower": "Harina de fuerza (12%–13% prot.) + tangzhong o patata",
+    "skillLevel": "Intermedio",
+    "bakingTime": "14 - 16 min a 190 °C (piezas de 85–95 g)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de un pan de hamburguesa que sea nube al morder pero no se deshaga con el jugo de la carne es combinar harina de fuerza (12,5% proteína) con un almidón gelatinizado: puré de patata cocida en el Potato Roll (25%) o un tangzhong de harina y leche en el Brioche Burger. Bolea piezas de 85–90 g con buena tensión, aplástalas suavemente tras formar y hornea a 190 °C durante 14–16 minutos.",
+  "products": [
+    {
+      "name": "Bosch MUM5 CreationLine — Amasadora ideal para bollos enriquecidos",
+      "badge": "🍔 Amasado Rápido de Bollos",
+      "bestFor": "Integrar mantequilla y puré de patata en tandas de 8 a 10 bollos",
+      "categorySpec": "Motor 1.000 W con PlanetaryMixing 3D y bol de 3,9 L",
+      "capacityOrSize": "3,9 litros (perfecto para 500 g de harina = 10 bollos)",
+      "powerOrMaterial": "1.000 W / ABS reforzado",
+      "priceRange": "185€ - 260€",
+      "keySpecs": [
+        "Integra rápido masas pegajosas con puré de patata o tangzhong",
+        "Bol de acero ideal para tandas de 8–10 bollos de 90 g",
+        "Velocidades bajas estables para incorporar mantequilla",
+        "Compacta y fácil de limpiar"
+      ],
+      "pros": [
+        "Ahorra 15 minutos de amasado pegajoso a mano",
+        "Tamaño exacto para una hornada familiar de hamburguesas"
+      ],
+      "cons": [
+        "No conviene superar 650 g de harina en masas firmes",
+        "Conviene descansar 5 min si encadenas dos tandas"
+      ],
+      "analysis": "Tanto el Potato Roll americano como el brioche burger con tangzhong producen masas blandas y algo pegajosas que cuesta bastante amasar a mano sin caer en la tentación de echar harina extra. La Bosch MUM5 CreationLine maneja tandas de 500 g de harina con total soltura y desarrolla la membrana en apenas 8 minutos.",
+      "queryES": "Bosch MUM5 CreationLine amasadora",
+      "queryUS": "Bosch MUM5 CreationLine mixer"
+    },
+    {
+      "name": "Lesaffre Saf-Instant Oro — Levadura osmotolerante para masas con azúcar",
+      "badge": "✨ Levado Rápido en Masas Dulces",
+      "bestFor": "Bollos brioche y potato rolls con 8%–12% de azúcar y mantequilla",
+      "categorySpec": "Levadura seca instantánea osmotolerante (etiqueta dorada)",
+      "capacityOrSize": "Paquete 500 g",
+      "powerOrMaterial": "Cepa específica resistente a presión osmótica de azúcar y grasa",
+      "priceRange": "9€ - 14€",
+      "keySpecs": [
+        "Diseñada específicamente para masas con >5% de azúcar",
+        "Evita fermentaciones lentas o atascadas en brioche",
+        "Se añade directo sobre la harina sin hidratar",
+        "Gran vigor en el segundo levado en bandeja"
+      ],
+      "pros": [
+        "Consigue bollos altísimos y esponjosos en menos tiempo",
+        "Muy estable almacenada en nevera en tarro hermético"
+      ],
+      "cons": [
+        "Para panes salados sin azúcar es preferible usar Saf-Instant Roja",
+        "Formato profesional de 500 g (aunque cunde muchísimo)"
+      ],
+      "analysis": "El azúcar y la mantequilla frenan a las levaduras normales. Usar Lesaffre Saf-Instant Oro marca una diferencia visible en el volumen final de tus bollos de hamburguesa, asegurando un levado potente antes de entrar al horno.",
+      "queryES": "Saf Instant Oro levadura dulce",
+      "queryUS": "Saf Instant Gold yeast"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se rompen los bollos caseros y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Un buen pan de hamburguesa debe cumplir dos requisitos contradictorios: tener una miga ultra blanda que ceda sin aplastar la carne al morder, y poseer suficiente elasticidad estructural para no deshacerse cuando absorbe el jugo de la carne o las salsas.",
+        "El fallo típico al hacer bollos en casa es usar harina floja o amasar poco: el bollo sale bonito pero se desmigaja al partirlo por la mitad, o queda tan alto y estrecho como una pelota de tenis en lugar de un disco ancho. La solución técnica pasa por dos caminos: el método japonés Tangzhong (harina cocida con leche) para el Brioche Burger, o la incorporación de patata cocida machacada para el famoso Potato Roll estilo Martin's."
+      ]
+    },
+    {
+      "heading": "Fórmulas comparadas: Brioche Burger vs Potato Roll (para 9–10 bollos de ~90 g)",
+      "level": 2,
+      "paragraphs": [
+        "Ambas recetas parten de 500 gramos de harina de fuerza (12%–13% de proteína) y salen aproximadamente 9 o 10 bollos de 90–95 gramos cada uno, la medida estándar para hamburguesas de 150–180 g o smash burgers dobles."
+      ],
+      "table": {
+        "caption": "Fórmulas comparadas de pan de hamburguesa artesanal (base 500 g harina)",
+        "headers": [
+          "Ingrediente",
+          "Opción A: Brioche Burger (con Tangzhong)",
+          "Opción B: Potato Roll (Patata)",
+          "Función técnica"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza",
+            "500 g (reservar 30 g para tangzhong)",
+            "500 g",
+            "Estructura elástica que no se desmiga"
+          ],
+          [
+            "Leche entera tibia",
+            "210 g (+ 150 g para tangzhong)",
+            "180 g",
+            "Aporta suavidad y color dorado"
+          ],
+          [
+            "Patata cocida en puré seco",
+            "—",
+            "125 g (25%)",
+            "Retiene humedad días y da miga nube"
+          ],
+          [
+            "Huevo entero batido",
+            "1 unidad (~55 g) + 1 yema",
+            "1 unidad (~55 g)",
+            "Emulsión y volumen esponjoso"
+          ],
+          [
+            "Mantequilla fría/pomada",
+            "75 g (15%)",
+            "60 g (12%)",
+            "Miga tierna y sabor lácteo"
+          ],
+          [
+            "Azúcar (o miel en Potato)",
+            "35 g (7%)",
+            "30 g (6%)",
+            "Dulzor sutil y caramelización"
+          ],
+          [
+            "Sal fina + Levadura seca Oro",
+            "10 g sal + 6 g levadura seca",
+            "10 g sal + 6 g levadura seca",
+            "Control y fermentación vigorosa"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Preparación del Tangzhong o del puré de patata sin exceso de agua",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges el Brioche Burger, prepara primero el tangzhong: mezcla en un cazo 30 g de harina (de los 500 g totales) con 150 g de leche (o 75 g agua + 75 g leche) y cuece a fuego medio-bajo removiendo sin parar durante 2–3 minutos hasta obtener una papilla espesa tipo bechamel (65 °C). Déjala templar antes de amasar.",
+        "Si eliges el Potato Roll, cuece la patata con piel (o al microondas para que no absorba agua extra), pélala en caliente y pásala por un pasapurés o tenedor hasta que quede un puré fino y seco, totalmente frío antes de integrarlo con la harina."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para el Potato Roll auténtico, sustituye 15 g del azúcar por 15 g de miel suave y añade una pizca mínima de cúrcuma (0,5 g) para lograr ese tono amarillo cálido característico sin alterar el sabor."
+      }
+    },
+    {
+      "heading": "Amasado, boleado tenso y el truco de aplastar antes del segundo levado",
+      "level": 2,
+      "paragraphs": [
+        "Amasa todos los ingredientes excepto la mantequilla durante 5 minutos hasta formar una masa lisa. Incorpora la mantequilla en dados poco a poco y amasa otros 6–8 minutos hasta que supere la prueba de la membrana. Fermenta en bloque tapado 60–75 minutos hasta doblar volumen.",
+        "Divide la masa en porciones exactas de 90 g. Bolea cada porción con firmeza sobre la mesa limpia (sin apenas harina) girando la palma en forma de jaula hasta conseguir esferas lisas y tensas. Colócalas bien separadas sobre papel de horno y —aquí está el truco profesional— presiona suavemente cada bola con la palma de la mano hasta aplanarla a unos 2 cm de grosor (unos 8–9 cm de diámetro)."
+      ],
+      "bullets": [
+        "Si no aplanas las bolas tras formarlas, en el horno crecerán en forma de cúpula alta y estrecha incómoda para morder.",
+        "Deja fermentar tapadas 45–60 minutos hasta que estén muy esponjosas y doblen altura.",
+        "Pincela con huevo batido + 1 cucharada de leche y espolvorea sésamo tostado si te gusta."
+      ]
+    },
+    {
+      "heading": "Horneado rápido a 190 °C y el tostado final en sartén con mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Hornea en horno precalentado a 190 °C (calor arriba y abajo, sin ventilador) durante apenas 14 a 16 minutos hasta que tomen un color dorado brillante y marquen 92–93 °C internos. No los hornees de más o secarás el borde.",
+        "Al sacarlos, puedes pincelar la cúpula aún caliente con una fina capa de mantequilla derretida para ablandar al máximo la corteza. Déjalos enfriar sobre rejilla 45 minutos antes de abrirlos por la mitad. Antes de montar la hamburguesa, tuéstalos cara abajo en la sartén caliente con un poco de mantequilla: esa capa caramelizada impermeabiliza la miga frente a la salsa y los jugos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden congelar los bollos de hamburguesa caseros?",
+      "answer": "Sí, congelan de maravilla. Una vez fríos del todo, guárdalos en bolsa hermética (puedes incluso dejarlos ya cortados por la mitad) hasta 2 meses. Descongélalos 30 minutos a temperatura ambiente y tuéstalos directo en sartén."
+    },
+    {
+      "question": "¿Por qué mis bollos se quedaron planos como tortitas en la bandeja?",
+      "answer": "Puede deberse a dos causas: los aplastaste demasiado tarde cuando ya estaban fermentados (hay que aplastarlos justo tras bolear) o dejaste pasar demasiado tiempo en el segundo levado (sobrefermentación)."
+    },
+    {
+      "question": "¿Puedo usar copos de puré de patata deshidratado para el Potato Roll?",
+      "answer": "Sí, es un atajo muy usado en panaderías americanas: mezcla 35 g de copos de patata pura sin aditivos con 110 g de agua tibia y añádelo a la masa en lugar de los 125 g de patata cocida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

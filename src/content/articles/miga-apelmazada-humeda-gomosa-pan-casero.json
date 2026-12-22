@@ -1,0 +1,203 @@
+{
+  "id": 47,
+  "slug": "miga-apelmazada-humeda-gomosa-pan-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Miga Apelmazada, Húmeda o Gomosa en el Pan Casero: 7 Causas y Soluciones",
+  "metaDescription": "Aprende a diferenciar si tu miga gomosa viene de subfermentación, exceso de centeno, falta de cocción interna a 98 °C o cortar el pan en caliente.",
+  "primaryKeyword": "miga gomosa apelmazada pan casero",
+  "secondaryKeywords": [
+    "pan crudo por dentro masa madre",
+    "solucion miga humeda densa"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: miga gomosa apelmazada pan casero",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Brod & Taylor Fermentadora Plegable FP-205"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Corrección de Miga",
+    "hydrationOrCapacity": "Cocción 96 °C – 99 °C",
+    "flourOrPower": "Reposo 2 h tras horno",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Enfriado completo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una miga apelmazada, húmeda o gomosa se debe a siete causas concretas: cortar el pan antes de que enfríe por completo, sacarlo del horno antes de alcanzar 96–98 °C internos, subfermentación en bloque, sobrefermentación ácida, exceso de harina de centeno sin reposo de 24 horas, exceso de hidratación o falta de reposo tras la cocción sobre rejilla.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro digital sonda de lectura instantánea",
+      "badge": "🌡️ Fin de los panes crudos",
+      "bestFor": "Verificar con exactitud si el corazón de la miga alcanzó los 96–98 °C antes de apagar el horno y controlar la temperatura de fermentación.",
+      "categorySpec": "Termómetro sonda plegable impermeable",
+      "capacityOrSize": "Lectura en 2-3 seg · -50 °C a 300 °C",
+      "powerOrMaterial": "Acero inoxidable · Pantalla retroiluminada",
+      "priceRange": "22 € – 29 €",
+      "keySpecs": [
+        "Precisión de ±0,5 °C en cocción y fermentación",
+        "Punta fina que no destroza la corteza al pinchar",
+        "Función Hold para leer cómodamente fuera del horno"
+      ],
+      "pros": [
+        "Descarta de inmediato si la miga gomosa es por falta de horno",
+        "Sirve también para controlar la temperatura de la masa en bloque"
+      ],
+      "cons": [
+        "No sustituye la paciencia de esperar 2 horas antes de cortar"
+      ],
+      "analysis": "Cuando alguien corta una hogaza y encuentra la miga pegajosa, suele echar la culpa al horno o a la harina a ciegas. El ThermoPro TP19H divide el diagnóstico en dos segundos: si el centro marcó 98 °C al salir del horno, el problema no fue falta de cocción sino corte en caliente o fermentación defectuosa; si marcó 89 °C, simplemente necesitaba diez minutos más a 200 °C.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H Digital Thermometer"
+    },
+    {
+      "name": "Brod & Taylor Fermentadora Plegable FP-205 — Cámara térmica controlada",
+      "badge": "🔥 Fermentación sin sorpresas",
+      "bestFor": "Mantener la masa madre y la fermentación en bloque exactamente a 25 °C – 26 °C todo el año evitando panes subfermentados en invierno.",
+      "categorySpec": "Fermentadora eléctrica plegable de precisión",
+      "capacityOrSize": "Espacio para 2 hogazas o boles grandes",
+      "powerOrMaterial": "200 W · Rango 21 °C a 49 °C",
+      "priceRange": "195 € – 235 €",
+      "keySpecs": [
+        "Control térmico grado a grado para estabilizar los tiempos de fermentación",
+        "Se pliega en plano ocupando apenas 7 cm de grosor",
+        "Bandeja de agua incluida para mantener humedad sin resecar"
+      ],
+      "pros": [
+        "Elimina la causa más frecuente de miga apelmazada en invierno (masas frías a 18 °C)",
+        "Acelera y estandariza los refrescos de masa madre"
+      ],
+      "cons": [
+        "Inversión pensada para panaderos habituales"
+      ],
+      "analysis": "La gran mayoría de los panes de masa madre con miga densa y gomosa en la base ocurren entre noviembre y abril, cuando la cocina baja de 20 °C y la fermentación en bloque se queda corta aunque hayas seguido las horas de la receta. La Brod & Taylor FP-205 fija la cámara a 25 °C constantes y te garantiza que cada hogaza complete su fermentación antes de entrar en la nevera.",
+      "queryES": "Brod Taylor fermentadora FP-205",
+      "queryUS": "Brod and Taylor Folding Proofer FP-205"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El error número 1: cortar el pan cuando todavía está caliente",
+      "level": 2,
+      "paragraphs": [
+        "Es la tentación más difícil de resistir: sacas una hogaza dorada y crujiente del horno y, a los quince minutos, la rebanas para probarla con mantequilla. En cuanto el cuchillo atraviesa la miga a 60 °C, aplasta las celdas de almidón aún blandas y libera de golpe el vapor interno que debía redistribuirse.",
+        "El resultado es que toda la hogaza —incluso la que vas a comer al día siguiente— queda con una textura pastosa y gomosa que se pega al paladar y al cuchillo. Durante las dos horas posteriores al horneado, mientras el pan enfría sobre una rejilla ventilada, los almidones gelatinizados terminan de cristalizar (retrogradación) y fijan la estructura seca y elástica de una buena miga."
+      ]
+    },
+    {
+      "heading": "Las 7 causas de la miga gomosa y cómo diferenciarlas",
+      "level": 2,
+      "paragraphs": [
+        "Cada fallo deja una huella visual ligeramente distinta dentro del pan. Usa esta tabla diagnóstica para identificar qué ocurrió exactamente en tu última hornada:"
+      ],
+      "table": {
+        "caption": "Diagnóstico completo de miga apelmazada, húmeda o gomosa",
+        "headers": [
+          "Causa",
+          "Aspecto de la miga",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "1. Cortar en caliente",
+            "Gomosa por el centro, miga que se aplasta bajo el cuchillo",
+            "Esperar mínimo 2 horas en rejilla (24 h en centeno)"
+          ],
+          [
+            "2. Falta de cocción interna",
+            "Franja grisácea cruda en el corazón, corteza fina",
+            "Hornear hasta 96–98 °C internos medidos con sonda"
+          ],
+          [
+            "3. Subfermentación",
+            "Banda densa y dura abajo + agujeros grandes arriba",
+            "Alargar bloque hasta subida del 50 %–70 % a 24-25 °C"
+          ],
+          [
+            "4. Sobrefermentación ácida",
+            "Miga muy húmeda, sin fuerza, sabor avinagrado",
+            "Refrescar MM 1:4:4 antes y acortar bloque en verano"
+          ],
+          [
+            "5. Exceso de centeno",
+            "Miga húmeda tipo bizcocho compacto",
+            "Dejar reposar el pan 24 h envuelto en paño antes de cortar"
+          ],
+          [
+            "6. Exceso de hidratación",
+            "Miga brillante y elástica en exceso que no seca",
+            "Bajar agua al 68 %–72 % y destapar 5 min más en el horno"
+          ],
+          [
+            "7. Enfriado sobre superficie cerrada",
+            "Base mojada y blanda por condensación",
+            "Enfriar siempre sobre rejilla elevada con aire debajo"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "La franja apelmazada en la base (el famoso 'Fool's Crumb')",
+      "level": 2,
+      "paragraphs": [
+        "Si ves una línea compacta de un centímetro en la parte inferior de la rebanada mientras arriba hay burbujas enormes, no es un problema de horno ni de exceso de agua: es subfermentación clásica. Ocurre cuando la masa entró al horno o a la nevera antes de que la masa madre hubiera aireado todo el bloque.",
+        "En ese estado, la masa aún tiene poca actividad uniforme; al entrar al horno caliente, las pocas bolsas de aire existentes se expanden con violencia hacia la cúpula mientras la parte inferior, aún fría y densa, se aplasta bajo su propio peso. La solución es dar más tiempo o más temperatura (25 °C) a la fermentación en bloque."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu cocina está a 18 °C en invierno, mete el bol de fermentación dentro del horno apagado con la luz interior encendida (suele estabilizarse entre 24 °C y 26 °C) o usa agua templada a 32 °C al mezclar."
+      }
+    },
+    {
+      "heading": "El caso especial del centeno y las harinas molidas a la piedra",
+      "level": 2,
+      "paragraphs": [
+        "Las harinas de centeno contienen unas fibras llamadas pentosanos que absorben hasta ocho veces su peso en agua y forman una especie de gel natural. Por eso, un pan con más del 40 % de centeno siempre parecerá crudo y pegajoso si lo cortas el mismo día en que lo horneas.",
+        "Los obradores alemanes y nórdicos nunca cortan un pan de centeno antes de 24 horas: lo dejan reposar envuelto en un paño de lino o bolsa de papel transpirable durante un día entero para que la humedad se estabilice y el corte salga limpio."
+      ]
+    },
+    {
+      "heading": "Pasos rápidos para que tu próximo pan salga seco y esponjoso",
+      "level": 2,
+      "paragraphs": [
+        "Aplica esta rutina sencilla en tu siguiente horneado y notarás la diferencia desde la primera rebanada:"
+      ],
+      "bullets": [
+        "Comprueba que tu masa madre haya triplicado tras el refresco antes de amasar.",
+        "Controla que la masa suba entre un 50 % y un 70 % en cubeta recta durante la fermentación en bloque.",
+        "Pincha el centro con un termómetro sonda y no saques la hogaza hasta ver 96–98 °C.",
+        "Deja enfriar la pieza sobre una rejilla metálica abierta un mínimo de 2 horas completas sin tapar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede arreglar un pan que ya ha salido gomoso por dentro?",
+      "answer": "Si el pan ya se enfrió y la miga quedó algo húmeda pero está cocida, córtalo en rebanadas y tuéstalo ligeramente: al evaporarse esa humedad extra recupera una textura estupenda. Si la masa está literalmente cruda por dentro (marcaba menos de 85 °C), puedes volver a meter las mitades abiertas a 170 °C durante 15 minutos, aunque quedará algo más seco."
+    },
+    {
+      "question": "¿Por qué las hogazas de masa madre tienen la miga más brillante y elástica que el pan de levadura?",
+      "answer": "La fermentación lenta y la mayor hidratación (72 %–78 %) gelatinizan el almidón formando una miga sedosa y algo translúcida conocida como 'custard-like crumb'. Es un rasgo de calidad siempre que no se pegue al cuchillo ni resulte pesada al masticar."
+    },
+    {
+      "question": "¿Es mejor enfriar el pan dentro del horno apagado con la puerta entreabierta?",
+      "answer": "Solo si tu pan tenía una hidratación muy alta (>80 %) o mucho centeno y quieres secar un poco más la corteza durante 10 minutos con el horno apagado y la puerta abierta. Si lo dejas horas dentro, perderá humedad en exceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

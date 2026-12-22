@@ -1,0 +1,193 @@
+{
+  "id": 102,
+  "slug": "harina-trigo-duro-semola-rimacinata-pan-mediterraneo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "harinas-levaduras-e-ingredientes",
+  "title": "Harina de Trigo Duro y Semola Rimacinata en Panadería Mediterránea",
+  "metaDescription": "Descubre cómo aporta color dorado intenso, aroma dulce y corteza súper crujiente sustituir del 30% al 100% por sémola remolida fina.",
+  "primaryKeyword": "harina trigo duro semola rimacinata pan",
+  "secondaryKeywords": [
+    "pan altamura semola italiana",
+    "porcentaje semola hogaza dorada"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: harina trigo duro semola rimacinata pan",
+  "amazonBrandsModels": [
+    "Caputo Semola Rimacinata",
+    "Lodge Combo Cooker LCC3"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Sémola remolida de trigo duro",
+    "hydrationOrCapacity": "72 % - 78 % hidratación recomendada",
+    "flourOrPower": "12,5 % - 13,5 % proteína (baja extensibilidad)",
+    "skillLevel": "Intermedio",
+    "bakingTime": "40 - 45 min a 240 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La semola rimacinata es sémola de trigo duro (Triticum durum) molida dos veces hasta alcanzar una textura fina como harina amarilla. Aporta a la miga un color dorado intenso rico en carotenoides, un aroma dulce a nuez y cereal maduro, y una corteza extraordinariamente crujiente que resiste la humedad sin ablandarse, funcionando desde el 20 % hasta el 100 % en panes tipo Altamura.",
+  "products": [
+    {
+      "name": "Caputo Semola Rimacinata di Grano Duro — Molienda fina napolitana para pan",
+      "badge": "🌾 Sémola Auténtica",
+      "bestFor": "Pan de Altamura, Pane di Matera, hogazas doradas y masas de pizza crujientes",
+      "categorySpec": "Sémola remolida 100 % trigo duro italiano",
+      "capacityOrSize": "Paquete de 1 kg (disponible en packs)",
+      "powerOrMaterial": "12,5 % proteína / W 220-240 aprox.",
+      "priceRange": "4 € - 7 € / kg",
+      "keySpecs": [
+        "Granulometría ultrafina que se hidrata rápido sin dejar grumos arenosos",
+        "Alto contenido natural en pigmentos carotenoides (miga color miel)",
+        "Excelente absorción de agua superior al trigo blando convencional",
+        "Apta también para pasta fresca artesanal"
+      ],
+      "pros": [
+        "Aroma dulce inconfundible y corteza fina que cruje horas después de hornear",
+        "Mantiene la frescura de la miga hasta cuatro días sin resecarse",
+        "Fácil de combinar con harinas de fuerza o masa madre"
+      ],
+      "cons": [
+        "Menor extensibilidad que el trigo blando; exige buena autólisis",
+        "No conviene sobreamasarla en amasadora rápida porque rompe su gluten"
+      ],
+      "analysis": "A diferencia de la sémola gruesa amarilla que se usa para espolvorear palas de pizza, la Caputo Semola Rimacinata pasa por un doble molido que suaviza sus aristas y permite formar una red de gluten continua. Su capacidad de absorción sorprende la primera vez que la trabajas: admite fácilmente un 75 % de agua sin sentirse líquida y regala hogazas con una miga tierna, elástica y de un amarillo luminoso imposible de imitar con harina blanca.",
+      "queryES": "Caputo Semola Rimacinata 1kg",
+      "queryUS": "Caputo Semola Rimacinata flour"
+    },
+    {
+      "name": "Lodge Combo Cooker LCC3 — Olla de hierro fundido para corteza de sémola",
+      "badge": "🔥 Cocción Ideal",
+      "bestFor": "Hornear hogazas de trigo duro con máxima expansión y base plana",
+      "categorySpec": "Hierro fundido curado de 3 litros (26 cm)",
+      "capacityOrSize": "Hogazas de hasta 1,1 kg",
+      "powerOrMaterial": "Hierro fundido macizo",
+      "priceRange": "58 € - 75 €",
+      "keySpecs": [
+        "Tapa que actúa como sartén base para depositar la masa sin quemarse",
+        "Retención térmica extrema para expandir masas tenaces de trigo duro",
+        "Vapor natural atrapado durante los primeros 20 minutos",
+        "Compatible con todo tipo de hornos y fuegos"
+      ],
+      "pros": [
+        "Potencia la caramelización dorada característica del pan de sémola",
+        "Evita que la corteza se reseque antes de tiempo",
+        "Durabilidad eterna sin recubrimientos frágiles"
+      ],
+      "cons": [
+        "Pesa más de 5 kg en vacío",
+        "Requiere 45 minutos de precalentamiento previo"
+      ],
+      "analysis": "Las masas con alto porcentaje de semola rimacinata tienen un gluten algo más corto y tenaz que el trigo blando, por lo que agradecen un golpe de calor intenso y concentrado desde el primer segundo en el horno. La Lodge Combo Cooker crea esa cámara húmeda a 250 °C que permite al pan de Altamura abrir una greña limpia antes de destapar para dorar la corteza.",
+      "queryES": "Lodge Combo Cooker LCC3 hierro fundido",
+      "queryUS": "Lodge Combo Cooker cast iron LCC3"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia entre sémola gruesa, semolina y semola rimacinata",
+      "level": 2,
+      "paragraphs": [
+        "En los estantes del supermercado suelen convivir tres productos derivados del trigo duro (Triticum durum) bajo nombres parecidos que no sirven para lo mismo. La sémola gruesa tiene partículas grandes y angulosas pensadas para gnocchi, cuscús o para evitar que las pizzas se peguen a la pala; si intentas hacer pan con ella, sus granos cortarán los filamentos de gluten y obtendrás un ladrillo arenoso.",
+        "La semola rimacinata (literalmente sémola remolida) se somete a una segunda pasada por los cilindros de molienda hasta lograr un polvo fino de color amarillo pálido. Aunque sigue teniendo un tacto ligeramente más sedoso-granular que la harina 00 de trigo blando, sus partículas absorben el agua de manera uniforme y desarrollan una red de gluten sorprendentemente elástica y aromática."
+      ],
+      "callout": {
+        "label": "Regla de Compra",
+        "text": "Busca siempre las palabras 'Rimacinata' o 'Harina fina de trigo duro' en el paquete. Si solo pone 'Semola di grano duro' sin 'rimacinata', es demasiado gruesa para panificar al 100 %."
+      }
+    },
+    {
+      "heading": "Cómo cambia la masa según el porcentaje de sémola remolida",
+      "level": 2,
+      "paragraphs": [
+        "El trigo duro posee un porcentaje alto de proteínas (entre 12 % y 13,5 %), pero su proporción entre gliadina y glutenina es distinta a la del trigo blando de fuerza. Da masas con mucha tenacidad y poca extensibilidad: se estiran con cierta resistencia, absorben mucha más agua y fermentan ligeramente más rápido gracias a su contenido natural de azúcares y almidón dañado durante la doble molienda."
+      ],
+      "table": {
+        "caption": "Comportamiento de la masa según proporción de Semola Rimacinata",
+        "headers": [
+          "Porcentaje de Sémola",
+          "Hidratación sugerida",
+          "Carácter de la miga",
+          "Estilo de pan resultante"
+        ],
+        "rows": [
+          [
+            "20 % - 30 %",
+            "68 % - 72 %",
+            "Dorada suave, alveolo abierto, muy elástica",
+            "Hogaza rústica de diario, chapata dorada"
+          ],
+          [
+            "50 %",
+            "73 % - 76 %",
+            "Amarilla intensa, tierna y húmeda varios días",
+            "Pan siciliano mixto, barras crujientes"
+          ],
+          [
+            "100 %",
+            "76 % - 80 %",
+            "Miga compacta pero sedosa, aroma dulce a miel",
+            "Pane di Altamura, Pane di Matera"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Por qué la autólisis larga es obligatoria con trigo duro",
+      "level": 2,
+      "paragraphs": [
+        "Si mezclas todos los ingredientes de golpe y pasas a un amasado intenso con sémola remolida, notarás que la masa se desgarra con facilidad y tarda en quedar lisa. Esto ocurre porque las partículas más densas del endospermo del trigo duro necesitan más tiempo para embeberse de agua hasta el núcleo.",
+        "La solución técnica es aplicar una autólisis de 45 a 60 minutos mezclando únicamente la sémola rimacinata y el agua antes de añadir la sal y el fermento. Durante esa hora de reposo, las proteínas se hidratan por completo sin fricción mecánica; cuando por fin incorporas la masa madre o la levadura, apenas necesitarás tres o cuatro tandas de pliegues suaves (stretch & fold) para obtener una masa satinada y manejable."
+      ],
+      "bullets": [
+        "Sube la hidratación entre un 4 % y un 6 % respecto a tu receta habitual de harina blanca.",
+        "Evita velocidades altas en amasadora planetaria; la sémola se sobrecalienta y oxida los pigmentos amarillos, blanqueando la miga.",
+        "Espolvorea sémola gruesa o arroz sobre el banneton para un acabado rústico tradicional."
+      ]
+    },
+    {
+      "heading": "Fermentación y horneado: aprovechando sus azúcares naturales",
+      "level": 2,
+      "paragraphs": [
+        "El trigo duro contiene de forma natural mayor cantidad de azúcares simples y pigmentos carotenoides que el trigo blando refinado. Esto significa dos cosas prácticas en el obrador doméstico: las levaduras arrancan con algo más de brío, por lo que conviene vigilar la fermentación en bloque para no pasarse del punto, y la corteza carameliza con una rapidez asombrosa en el horno.",
+        "Hornea los primeros 20 minutos a 245-250 °C con abundante vapor (o dentro de olla de hierro tapada) para permitir que la masa tenaz expanda hacia arriba, y después baja a 215 °C sin vapor durante otros 20 minutos. Verás cómo desarrolla una corteza fina, quebradiza y de color avellana dorado que cruje al enfriarse."
+      ]
+    },
+    {
+      "heading": "Fórmula base de hogaza mediterránea al 50 % de sémola",
+      "level": 2,
+      "paragraphs": [
+        "Para iniciarte sin pelearte con la tenacidad pura del 100 % trigo duro, prueba esta fórmula equilibrada: 250 g de semola rimacinata, 250 g de harina panadera de fuerza media (W 200-240), 370 g de agua (74 % de hidratación), 100 g de masa madre activa (o 2 g de levadura seca instantánea) y 10 g de sal marina.",
+        "Haz autólisis de 45 minutos con las harinas y 350 g de agua; incorpora luego la masa madre, la sal y los 20 g de agua restantes. Realiza cuatro pliegues cada 30 minutos durante dos horas, deja completar el bloque hasta aumentar un 50 % su volumen, forma con tensión media sin desgarrar la piel y fermenta en frío toda la noche antes de hornear en olla precalentada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pan de semola rimacinata es apto para celíacos o tiene menos gluten?",
+      "answer": "No es apto para celíacos. El trigo duro tiene un contenido de proteínas y gluten incluso superior al trigo blando común (12-13,5 %), aunque su estructura es más tenaz y menos extensible."
+    },
+    {
+      "question": "¿Puedo hacer pan solo con semola rimacinata sin mezclar harina blanca?",
+      "answer": "Sí, es exactamente así como se elaboran panes italianos míticos como el Pane di Altamura DOP. Solo necesitas aumentar la hidratación al 76-78 %, respetar una autólisis de una hora y trabajar la masa con pliegues suaves."
+    },
+    {
+      "question": "¿Por qué mi pan con sémola salió muy amarillo por dentro pero con poca greña?",
+      "answer": "Suele deberse a falta de hidratación o a un exceso de tensión durante el formado. Al ser un gluten más corto, si formas demasiado apretado o con poca agua, la piel se frena en el horno en lugar de abrirse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-harinas-de-fuerza-gran-fuerza-amazon",
+    "harina-caputo-manitoba-oro-analisis",
+    "king-arthur-unbleached-bread-flour-analisis",
+    "levadura-saf-instant-roja-vs-oro-analisis"
+  ]
+}

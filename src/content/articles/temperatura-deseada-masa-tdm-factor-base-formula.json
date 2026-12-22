@@ -1,0 +1,201 @@
+{
+  "id": 51,
+  "slug": "temperatura-deseada-masa-tdm-factor-base-formula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Temperatura Deseada de la Masa (TDM): Fórmula Exacta del Agua de Amasado",
+  "metaDescription": "Aplica la regla del factor base (harina + ambiente + fricción) para que todas tus masas salgan a 25 °C constantes tanto en enero como en agosto.",
+  "primaryKeyword": "temperatura deseada de la masa tdm formula",
+  "secondaryKeywords": [
+    "como calcular temperatura agua pan",
+    "factor base panaderia"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: temperatura deseada de la masa tdm formula",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "My Weigh KD-8000"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Control térmico TDM",
+    "hydrationOrCapacity": "24 °C - 26 °C meta",
+    "flourOrPower": "Factor base x3 / x4",
+    "skillLevel": "Intermedio",
+    "bakingTime": "1 min de cálculo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la temperatura del agua de amasado, multiplica tu Temperatura Deseada de la Masa (TDM, habitualmente 24-25 °C) por 3 (o por 4 si usas prefermento) y réstale la temperatura de la harina, la temperatura ambiente, el factor de fricción del amasado y la temperatura del prefermento.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital de Sonda Fina",
+      "badge": "🏆 Imprescindible para TDM",
+      "bestFor": "Medir en segundos la harina, el agua, la masa madre y el corazón de la masa",
+      "categorySpec": "Termómetro digital instantáneo IP65 con rango -50 °C a 300 °C",
+      "capacityOrSize": "Sonda plegable de acero inoxidable",
+      "powerOrMaterial": "Acero inoxidable grado alimenticio",
+      "priceRange": "18 - 25 €",
+      "keySpecs": [
+        "Lectura estabilizada en 2-3 segundos para harina y líquidos",
+        "Precisión de ±0,5 °C en el rango de fermentación (15 °C - 40 °C)",
+        "Cuerpo resistente al agua y con imán para la nevera",
+        "Autoencendido al desplegar la sonda"
+      ],
+      "pros": [
+        "Un solo aparato mide agua, harina, ambiente y cocción final",
+        "No necesitas termómetro infrarrojo aparte para la masa",
+        "Sonda larga que llega al fondo del saco de harina"
+      ],
+      "cons": [
+        "Mide la temperatura del aire con unos segundos de retardo frente a líquidos",
+        "Funciona con pila AAA en lugar de batería recargable"
+      ],
+      "analysis": "Sin termómetro, la fórmula de la Temperatura Deseada de la Masa es pura teoría. El ThermoPro TP19H te permite tomar la temperatura real del centro del saco de harina —que suele estar 1 o 2 grados más fría que el aire de la cocina— y ajustar el agua del grifo mezclando agua fría y caliente hasta clavar el grado exacto antes de verterla al bol.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    },
+    {
+      "name": "My Weigh KD-8000 — Báscula Digital de Precisión 8 kg",
+      "badge": "🎯 Complemento de Precisión",
+      "bestFor": "Pesar hielo o agua fría con exactitud cuando la TDM exige bajar temperatura",
+      "categorySpec": "Báscula de 8 kg con resolución de 1 g y protector contra salpicaduras",
+      "capacityOrSize": "8.000 g (resolución 1 g)",
+      "powerOrMaterial": "Plataforma de acero inoxidable desmontable",
+      "priceRange": "45 - 60 €",
+      "keySpecs": [
+        "Permite tarar el bol y añadir cubitos de hielo triturados al gramo",
+        "Protector transparente que resiste gotas de agua helada o harina",
+        "Función de porcentaje panadero integrada",
+        "Respuesta instantánea sin retardo"
+      ],
+      "pros": [
+        "Facilita sustituir parte del agua por hielo en verano sin alterar la hidratación",
+        "Gran estabilidad con boles pesados de cerámica o amasadora",
+        "Muy duradera en entornos húmedos de obrador"
+      ],
+      "cons": [
+        "No mide décimas de gramo",
+        "Ocupa algo más de espacio en encimera que una báscula plana"
+      ],
+      "analysis": "En pleno agosto, cuando la cocina supera los 28 °C, la fórmula TDM suele pedir agua a 8 °C o incluso 4 °C. En ese escenario, la única manera limpia de enfriar el agua sin pasarte de hidratación es pesar el agua fría junto con unos gramos de hielo picado en una báscula fiable como la My Weigh KD-8000, manteniendo intacto el peso total líquido.",
+      "queryES": "My Weigh KD 8000 bascula panaderia",
+      "queryUS": "My Weigh KD-8000 baker scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el agua es el único termostato fácil de regular",
+      "level": 2,
+      "paragraphs": [
+        "En una masa de pan intervienen cuatro fuentes térmicas principales: la harina, la cocina (temperatura ambiente), el prefermento o masa madre, el calor mecánico generado por tus manos o la amasadora, y el agua. No puedes enfriar cinco kilos de harina de forma rápida ni cambiar el clima de tu cocina sin gastar electricidad, pero el agua representa entre el 65% y el 80% del peso de la harina y puedes enfriarla o calentarla en treinta segundos.",
+        "La Temperatura Deseada de la Masa (TDM) es el punto térmico objetivo al terminar el amasado. Para la inmensa mayoría de panes artesanos con masa madre o levadura, ese punto dulce se sitúa entre 24 °C y 25,5 °C. Por debajo de 22 °C la fermentación se vuelve perezosa y ácida; por encima de 27 °C la masa acelera demasiado, pierde extensibilidad y corre riesgo de sobrefermentar antes del horneado."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En invierno, usar agua a 34 °C no mata la levadura ni la masa madre (las levaduras mueren a partir de 55 °C-60 °C). Al mezclarse con la harina fría, la masa entera se estabiliza suavemente en 25 °C."
+      }
+    },
+    {
+      "heading": "La fórmula del factor base paso a paso (sin y con prefermento)",
+      "level": 2,
+      "paragraphs": [
+        "El cálculo clásico de obrador parte de multiplicar la TDM por el número de variables térmicas que intervienen. Si haces una masa directa solo con levadura comercial (tres variables: harina, ambiente y agua), multiplicas la TDM por 3. Si incorporas masa madre, poolish o biga (cuatro variables), multiplicas la TDM por 4.",
+        "Por ejemplo, supongamos que buscas una TDM de 25 °C usando masa madre (4 variables). Tu 'Factor Base Objetivo' es 25 x 4 = 100. Ahora sumas las temperaturas medidas con tu termómetro más el factor de fricción del amasado: si la cocina está a 22 °C, la harina a 21 °C, la masa madre a 23 °C y amasas a mano (fricción ~2 °C), la suma da 68. Restas 100 - 68 = 32 °C: esa es la temperatura exacta a la que debes añadir el agua."
+      ],
+      "table": {
+        "caption": "Ejemplos reales de cálculo TDM = 25 °C (con masa madre, multiplicador x4 = 100)",
+        "headers": [
+          "Escenario estacional",
+          "Tª Ambiente + Harina + Masa Madre",
+          "Factor de fricción",
+          "Temperatura del agua necesaria"
+        ],
+        "rows": [
+          [
+            "Invierno frío (amasado manual)",
+            "18 °C + 17 °C + 20 °C = 55",
+            "2 °C (manual)",
+            "100 - 57 = 43 °C (agua tibia-caliente)"
+          ],
+          [
+            "Primavera templada (pliegues)",
+            "22 °C + 21 °C + 23 °C = 66",
+            "1 °C (solo pliegues)",
+            "100 - 67 = 33 °C (agua templada)"
+          ],
+          [
+            "Verano suave (amasadora planetaria)",
+            "26 °C + 25 °C + 26 °C = 77",
+            "6 °C (gancho 10 min)",
+            "100 - 83 = 17 °C (agua fresca de nevera)"
+          ],
+          [
+            "Agosto intenso (amasadora planetaria)",
+            "29 °C + 28 °C + 29 °C = 86",
+            "7 °C (gancho 12 min)",
+            "100 - 93 = 7 °C (agua helada con hielo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calcular el factor de fricción real de tu amasadora",
+      "level": 2,
+      "paragraphs": [
+        "El factor de fricción es la energía térmica que las cuchillas, el gancho espiral o tus propias manos transfieren a la masa por rozamiento. Cada máquina calienta de forma distinta: una amasadora de espiral profesional apenas sube 4 °C en 10 minutos, mientras que una planetaria doméstica en velocidad media o un procesador de alimentos puede disparar la temperatura 8 °C o 10 °C.",
+        "No adivines este número; calcúlalo una sola vez en casa y apúntalo en la nevera. Haz un amasado habitual midiendo la temperatura de todos los ingredientes antes de mezclar. Al terminar de amasar, pincha el centro de la masa y compara la temperatura real obtenida con tu TDM teórica sin fricción: esa diferencia es tu factor de fricción exacto."
+      ],
+      "bullets": [
+        "Método sin amasado (solo autólisis y 4 tandas de pliegues): factor de fricción 0 °C a 1 °C.",
+        "Amasado francés o Bertinet a mano durante 10 minutos: factor de fricción de 2 °C a 3 °C.",
+        "Amasadora planetaria doméstica (KitchenAid, Bosch, Kenwood) 10 min: factor de fricción de 5 °C a 8 °C.",
+        "Amasadora de espiral con barra central a velocidad lenta/media: factor de fricción de 3 °C a 5 °C."
+      ]
+    },
+    {
+      "heading": "Qué hacer si tu amasadora calienta demasiado en verano",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la temperatura ambiente supera los 28 °C, la fórmula TDM puede arrojar un resultado cercano a 0 °C o incluso negativo si amasas mucho tiempo en máquina. En ese caso, el agua fría del grifo (que en verano suele salir a 22 °C) arruinará tu masa antes de empezar la fermentación.",
+        "Para compensarlo sin pasarte del porcentaje de hidratación, pesa la cantidad total de agua que pide tu fórmula y sustituye entre un 20% y un 40% de ese peso por hielo picado o cubitos pequeños. Si usas autólisis, haz la mezcla de harina y agua helada primero y deja que el reposo de 45 minutos hidrate la harina y disipe el calor antes de encender el gancho con la masa madre."
+      ]
+    },
+    {
+      "heading": "TDM recomendada según el tipo de pan",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 25 °C es el estándar más versátil, no todas las masas buscan la misma temperatura de salida. Las masas con alto porcentaje de centeno (más del 50%) agradecen salir ligeramente más cálidas, en torno a 27 °C o 28 °C, para activar la acidez que protege el almidón de las enzimas amilasas.",
+        "Por el contrario, las masas enriquecidas como el brioche, el roscón de Reyes o el panettone llevan mantequilla que se funde a partir de 28 °C y destruye la estructura si se engrasa el gluten antes de tiempo. En estos casos, apunta a una TDM de 23 °C-24 °C como máximo y vigila el termómetro cada cuatro minutos de amasado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El factor base funciona igual si hago autólisis de una hora?",
+      "answer": "Sí, pero durante una autólisis larga la mezcla de harina y agua tiende a acercarse a la temperatura ambiente de la cocina. Si en verano tu cocina está a 28 °C, guarda el bol tapado en la nevera durante la autólisis o usa el agua calculada justo al final."
+    },
+    {
+      "question": "¿Qué hago si el cálculo me da agua a más de 45 °C en un invierno muy frío?",
+      "answer": "Evita usar agua por encima de 42 °C directamente sobre levadura o masa madre para no estresar ni matar parte del cultivo. En su lugar, templa la harina o deja fermentar la masa dentro del horno apagado con la luz encendida (suele mantenerse a 26 °C)."
+    },
+    {
+      "question": "¿La sal modifica el cálculo de la Temperatura Deseada de la Masa?",
+      "answer": "Su peso es tan pequeño (2% de la harina) que su aporte térmico resulta despreciable y no se incluye como variable en la fórmula estándar de 3 o 4 factores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-precision-panaderia",
+    "mejores-molinos-cereales-domesticos-harina-fresca",
+    "my-weigh-kd-8000-bascula-panadero-analisis",
+    "mockmill-100-mockmill-200-molino-grano-analisis"
+  ]
+}

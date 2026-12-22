@@ -1,0 +1,199 @@
+{
+  "id": 144,
+  "slug": "ciencia-tangzhong-yudane-harina-escaldada-pan-tierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Tangzhong y Yudane (Harina Escaldada): Ciencia para Panes Tiernos 5 Días",
+  "metaDescription": "Por qué escaldar una fracción de harina a 65 °C retiene más agua libre y retrasa el endurecimiento de panes de molde, bollos y shokupan japonés.",
+  "primaryKeyword": "tangzhong yudane harina escaldada pan",
+  "secondaryKeywords": [
+    "gelatinizacion almidon pan tierno",
+    "como calcular tangzhong receta"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: tangzhong yudane harina escaldada pan",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "USA Pan Pullman Loaf Pan"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Gelatinización de Almidón",
+    "hydrationOrCapacity": "Ratio 1:5 (Tangzhong) / 1:1 (Yudane)",
+    "flourOrPower": "65 °C – 100 °C",
+    "skillLevel": "Intermedio",
+    "bakingTime": "Frescura 4–5 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tangzhong y el yudane son técnicas de pre-gelatinización del almidón que consisten en cocer o escaldar entre un 5% y un 20% de la harina total con parte del líquido de la receta antes de amasar. Al superar los 65 °C, los gránulos de almidón absorben hasta tres veces más agua, manteniéndola atrapada tras el horneado y frenando la retrogradación que endurece la miga.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital Instantáneo",
+      "badge": "🌡️ Control exacto de 65 °C",
+      "bestFor": "Medir la temperatura exacta del tangzhong y la temperatura interna del pan",
+      "categorySpec": "Termómetro de sonda ultrarrápida resistente al agua",
+      "capacityOrSize": "Rango -50 °C a 300 °C · Lectura 2–3 s",
+      "powerOrMaterial": "Acero inoxidable grado alimentario · IP65",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Precisión de ±0,5 °C en el rango de gelatinización (60–75 °C)",
+        "Pantalla retroiluminada con rotación automática de 180 grados",
+        "Sonda plegable con imán trasero para pegar en el horno o campana",
+        "Función Hold para bloquear la lectura en la pantalla"
+      ],
+      "pros": [
+        "Evita pasarse de temperatura y quemar la pasta del tangzhong",
+        "Sirve también para verificar si la miga alcanzó los 93–96 °C al salir del horno",
+        "Respuesta muy rápida sin necesidad de mantener la mano sobre el cazo"
+      ],
+      "cons": [
+        "Funciona con pila AAA incluida (no es recargable por USB)",
+        "La punta fina requiere cuidado al guardarla aunque sea plegable"
+      ],
+      "analysis": "En el método tangzhong la diferencia entre una pasta sedosa que aporta humedad y un engrudo demasiado cocido que apelmaza la miga se juega en apenas cinco grados. El ThermoPro TP19H permite clavar el punto exacto de 65 °C en el cazo en apenas dos segundos mientras remueves con las varillas. Fuera de esta técnica, es la herramienta más fiable para comprobar que un pan de molde enriquecido con mantequilla y leche ha llegado a los 94 °C en el centro sin abrirlo antes de tiempo. Su carcasa sellada IP65 soporta salpicaduras de masa y lavado bajo el grifo.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital thermometer"
+    },
+    {
+      "name": "USA Pan Pullman Loaf Pan — Molde Aluminizado Con Tapa",
+      "badge": "🍞 Ideal para Shokupan y molde",
+      "bestFor": "Hornear panes de molde ultra tiernos con técnica tangzhong o yudane",
+      "categorySpec": "Molde rectangular profesional de acero aluminizado",
+      "capacityOrSize": "23 x 10 x 10 cm (1 lb / ~900 g masa)",
+      "powerOrMaterial": "Acero aluminizado con recubrimiento Americoat",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Tapa deslizante para obtener rebanadas perfectamente cuadradas",
+        "Paredes acanaladas que mejoran la rigidez y el desmoldado",
+        "Recubrimiento de silicona alimentaria sin PTFE ni PFOA",
+        "Conducción térmica rápida para subidas de horno muy uniformes"
+      ],
+      "pros": [
+        "Miga protegida de la desecación directa por la tapa superior",
+        "Desmoldado limpio incluso en masas muy hidratadas y pegajosas",
+        "Construcción muy sólida que no se deforma con el calor"
+      ],
+      "cons": [
+        "No debe lavarse en lavavajillas para no dañar el acero aluminizado",
+        "Requiere secarlo bien en el horno residual tras su uso"
+      ],
+      "analysis": "Las masas elaboradas con tangzhong o yudane desarrollan un empuje en el horno espectacular gracias al vapor interno extra generado por el agua retenida. El molde Pullman de USA Pan aprovecha esa expansión tanto si lo usas destapado —para lograr la clásica cúpula dorada del Hokkaido Shokupan— como con su tapa deslizante puesta para obtener pan de sándwich cuadrado de obrador. Su acero aluminizado transmite el calor con rapidez desde los primeros minutos, fijando la estructura de la miga antes de que los almidones cedan por el peso de la leche y la mantequilla.",
+      "queryES": "USA Pan Pullman molde pan",
+      "queryUS": "USA Pan Pullman loaf pan"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La ciencia detrás del pan duro: por qué envejecen las hogazas",
+      "level": 2,
+      "paragraphs": [
+        "Contrariamente a lo que se suele pensar, un pan de molde o un bollo no se vuelve duro al día siguiente solo porque pierda humedad por evaporación. El verdadero culpable es un fenómeno físico llamado retrogradación del almidón. Durante el horneado, los gránulos de almidón absorben agua y pasan de una estructura cristalina rígida a un estado amorfo y blando. Al enfriarse el pan y pasar las horas, las cadenas de amilosa y amilopectina vuelven a ordenarse y cristalizar, expulsando el agua ligada y endureciendo la miga.",
+        "Cuando aplicas tangzhong o yudane, sometes una pequeña parte de la harina a un calentamiento previo con líquido por encima de su temperatura de gelatinización (60–65 °C). Esos gránulos se rompen y forman un gel estable capaz de retener mucha más agua dentro de la red de gluten, ralentizando la recristalización durante cuatro o cinco días sin necesidad de añadir mejorantes químicos ni emulsionantes industriales."
+      ]
+    },
+    {
+      "heading": "Diferencias prácticas entre Tangzhong y Yudane",
+      "level": 2,
+      "paragraphs": [
+        "Ambos métodos persiguen el mismo objetivo —gelatinizar el almidón antes del amasado—, pero cambian la proporción de harina y agua, la temperatura de trabajo y el perfil de textura final en boca."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: método Tangzhong vs método Yudane",
+        "headers": [
+          "Criterio",
+          "Tangzhong (método chino/taiwanés)",
+          "Yudane (método japonés)"
+        ],
+        "rows": [
+          [
+            "Proporción de escaldado",
+            "1 parte de harina por 5 partes de agua o leche (1:5)",
+            "1 parte de harina por 1 parte de agua hirviendo (1:1)"
+          ],
+          [
+            "Porcentaje de harina escaldada",
+            "5% a 8% de la harina total de la receta",
+            "15% a 20% de la harina total de la receta"
+          ],
+          [
+            "Temperatura objetivo",
+            "Cocción suave en cazo hasta 65 °C",
+            "Verter agua a 95–100 °C sobre la harina en un bol"
+          ],
+          [
+            "Tiempo de reposo previo",
+            "Enfriar a temperatura ambiente (30–60 min)",
+            "Reposo mínimo de 4 horas o toda la noche en nevera"
+          ],
+          [
+            "Textura resultante",
+            "Miga muy ligera, aireada y en hebras largas",
+            "Miga algo más elástica, húmeda y ligeramente dulce"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo calcular e integrar el Tangzhong en cualquier receta",
+      "level": 2,
+      "paragraphs": [
+        "Adaptar una fórmula estándar de pan de molde, brioche o bollos de hamburguesa al método tangzhong es muy sencillo si respetas los porcentajes panaderos. No añades harina ni líquido extra por encima de la receta: simplemente apartas una fracción de los ingredientes que ya ibas a usar.",
+        "Por ejemplo, para una receta con 500 g de harina y 325 g de leche o agua (65% de hidratación), apartas el 6% de la harina (30 g) y cinco veces su peso en líquido (150 g). Cueces esos 30 g de harina con los 150 g de líquido a fuego medio-bajo removiendo sin parar con varillas hasta que espese y alcance los 65 °C. Una vez frío, lo añades al bol de la amasadora junto con los 470 g de harina restantes y los 175 g de líquido que faltaban."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca incorpores el tangzhong caliente a la masa: si supera los 35 °C matará parte de la levadura y debilitará el gluten durante el amasado."
+      }
+    },
+    {
+      "heading": "Cómo preparar el Yudane paso a paso sin fuego directo",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres evitar el cazo y el termómetro, el yudane es todavía más rápido de preparar. Tomas un 20% de la harina total (100 g en una receta de 500 g) y viertes encima exactamente el mismo peso en agua recién hervida (100 g a 100 °C). Remueves enérgicamente con una espátula de silicona hasta formar una bola espesa y pegajosa sin restos secos, la tapas a piel con film y la dejas reposar.",
+        "Al enfriarse durante unas horas en la nevera, las enzimas amilasas de la harina convierten parte de ese almidón gelatinizado en azúcares simples, lo que aporta un dulzor sutil y un dorado más rápido en la corteza sin añadir más azúcar refinado."
+      ],
+      "bullets": [
+        "Corta el bloque de yudane frío en trozos pequeños antes de echarlo a la amasadora para que se integre sin dejar grumos.",
+        "Recuerda restar tanto la harina como el agua del yudane del total de tu receta base.",
+        "En masas con tangzhong o yudane el amasado inicial parece más pegajoso; dale 3–4 minutos antes de corregir con harina."
+      ]
+    },
+    {
+      "heading": "En qué panes funciona mejor y cuándo evitar estas técnicas",
+      "level": 2,
+      "paragraphs": [
+        "La gelatinización previa brilla en panes de molde, Hokkaido shokupan, brioches, roscos, panecillos de leche y masas integrales que tienden a resecarse rápido. También permite subir la hidratación final entre un 5% y un 8% manteniendo una masa manejable en la encimera.",
+        "Por el contrario, no tiene sentido usar tangzhong ni yudane en hogazas rústicas de corteza gruesa y miga abierta tipo chapata o baguette tradicional, donde precisamente se busca una corteza crujiente y seca y una estructura alveolada de paredes finas y algo masticables."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar el tangzhong la noche anterior?",
+      "answer": "Sí. Una vez cocido a 65 °C, pásalo a un bol pequeño, tápalo con film tocando la superficie para que no forme costra y guárdalo en la nevera hasta 48 horas. Sácalo 30 minutos antes de amasar para que no enfríe demasiado la masa."
+    },
+    {
+      "question": "¿Se puede hacer tangzhong con leche entera o bebida vegetal?",
+      "answer": "Perfectamente. Usar leche entera aporta todavía más suavidad y un tono dorado más cálido en la corteza. Solo vigila el fuego porque la leche se pega al fondo del cazo con más facilidad que el agua."
+    },
+    {
+      "question": "¿Qué pasa si el tangzhong hierve y pasa de 65 °C?",
+      "answer": "Si hierve a 95–100 °C se evapora parte del agua y el gel queda demasiado denso y gomoso, perdiendo capacidad para integrarse bien en la red de gluten. Si ocurre, es mejor pesarlo para reponer el agua evaporada o empezar de nuevo, ya que solo son 25–30 g de harina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 211,
+  "slug": "termometros-sonda-infrarrojos-panaderia-casera",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Termómetros de Sonda e Infrarrojos para Agua, Masa y Piedra de Horno",
+  "metaDescription": "Comparamos termómetros sonda instantáneos (ThermoPro, Thermapen) y pistolas infrarrojas para verificar si tu piedra o Baking Steel alcanzó 250 °C.",
+  "primaryKeyword": "termometro sonda infrarrojos panaderia",
+  "secondaryKeywords": [
+    "termometro medir temperatura masa y piedra horno",
+    "thermopro laser horno pan"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): termometro sonda infrarrojos panaderia",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Thermapen ONE",
+    "ThermoPro TP30 Termómetro Infrarrojo"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Termómetros de sonda e infrarrojos",
+    "hydrationOrCapacity": "Rango -50 °C a +550 °C según tipo",
+    "flourOrPower": "Lectura rápida 1–3 segundos",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Control de TDM, cocción y piedra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1582,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En panadería casera necesitas dos tipos de medición térmica: un termómetro de sonda instantánea (como ThermoPro TP19H o Thermapen ONE) para clavar en la masa, el agua y el centro de la miga horneada (93–98 °C), y una pistola infrarroja láser (como ThermoPro TP30) para comprobar a distancia la temperatura real de tu piedra, acero Baking Steel u olla de hierro.",
+  "comparisonTable": {
+    "caption": "Comparativa de termómetros de sonda e infrarrojos recomendados en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de sensor",
+      "Rango de temperatura",
+      "Velocidad de lectura",
+      "Uso panadero principal"
+    ],
+    "rows": [
+      [
+        "ThermoPro TP19H",
+        "Sonda plegable digital",
+        "-50 °C a 300 °C",
+        "2–3 segundos",
+        "Agua, TDM de masa y centro de la miga"
+      ],
+      [
+        "Thermapen ONE",
+        "Sonda profesional termopar",
+        "-49,9 °C a 299,9 °C",
+        "1 segundo (real)",
+        "Precisión profesional de obrador y repostería"
+      ],
+      [
+        "ThermoPro TP30",
+        "Pistola infrarroja láser",
+        "-50 °C a 550 °C",
+        "0,5 segundos sin contacto",
+        "Piedra refractaria, Baking Steel y horno de pizza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro de sonda impermeable calidad-precio",
+      "badge": "💡 Mejor relación calidad-precio",
+      "bestFor": "Panaderos caseros que buscan lectura rápida fiable por menos de 25 €",
+      "categorySpec": "Termómetro digital plegable IP65",
+      "capacityOrSize": "Sonda acero inox fina de 11 cm",
+      "powerOrMaterial": "Pila AAA · Pantalla LCD giratoria 180°",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Lectura estabilizada en 2–3 segundos con precisión ±0,5 °C",
+        "Resistente al agua IP65 (se lava bajo el grifo tras pinchar masa)",
+        "Pantalla retroiluminada que rota automáticamente para zurdos y diestros",
+        "Imán trasero y encendido automático al abrir la sonda"
+      ],
+      "pros": [
+        "Punta fina que no deja agujero visible en hogazas ni brioches",
+        "Imán muy práctico para pegarlo en la puerta de la nevera o campana",
+        "Precio imbatible frente a modelos profesionales"
+      ],
+      "cons": [
+        "Tarda un par de segundos más que el Thermapen ONE",
+        "El plástico del cuerpo es menos robusto ante caídas fuertes"
+      ],
+      "analysis": "El ThermoPro TP19H es la puerta de entrada ideal para dejar de hornear a ojo. Su pantalla retroiluminada se lee sin esfuerzo cuando abres el horno para pinchar una hogaza a 230 °C, y su grado de impermeabilidad IP65 te permite enjuagar la sonda llena de masa pegajosa directamente bajo el grifo sin miedo a estropear la electrónica. Por unos 20 €, cubre con total fiabilidad el cálculo del agua de amasado y el punto de cocción interno.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H instant read thermometer"
+    },
+    {
+      "name": "Thermapen ONE — La referencia profesional de 1 segundo",
+      "badge": "🏆 Máxima precisión y velocidad",
+      "bestFor": "Panaderos exigentes, masa madre y bollería delicada (brioche, panettone)",
+      "categorySpec": "Termómetro termopar profesional fabricado en Reino Unido",
+      "capacityOrSize": "Sonda reducida de respuesta ultrarrápida",
+      "powerOrMaterial": "Carcasa ABS antibacteriana Biomaster · IP67",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Lectura real verificada en 1 segundo exacto",
+        "Certificado de calibración trazable incluido (±0,3 °C)",
+        "Encendido por movimiento (wake-up) y pantalla giratoria 360°",
+        "Sumergible IP67 y garantía de 5 años"
+      ],
+      "pros": [
+        "No pierdes calor del horno esperando la lectura: pinchas, ves el número y cierras",
+        "Indispensable en panettone (92–94 °C) o almíbares donde 2 °C importan",
+        "Construcción robusta que dura más de una década"
+      ],
+      "cons": [
+        "Precio cuatro veces superior al de un ThermoPro",
+        "No mide superficies a distancia (necesita pinchar)"
+      ],
+      "analysis": "Quien ha trabajado con un Thermapen ONE entiende por qué cuesta lo que cuesta. Al abrir el horno para comprobar si un panettone o un roscón ha llegado exactamente a 93 °C, cada segundo con la puerta abierta cuenta. El Thermapen muestra la cifra definitiva prácticamente antes de que acabes de leerla, sin rebotes ni retrasos. Además, su precisión certificada de ±0,3 °C marca la diferencia al ajustar la Temperatura Deseada de la Masa (TDM) en fermentaciones largas.",
+      "queryES": "Thermapen ONE termometro cocina",
+      "queryUS": "Thermapen ONE thermometer"
+    },
+    {
+      "name": "ThermoPro TP30 — Pistola infrarroja láser para piedra y acero",
+      "badge": "🔥 Imprescindible para pizza, piedra y Baking Steel",
+      "bestFor": "Verificar que la base de cocción alcanzó realmente 250–450 °C antes de hornear",
+      "categorySpec": "Pirómetro infrarrojo sin contacto (relación 12:1)",
+      "capacityOrSize": "Puntero láser integrado",
+      "powerOrMaterial": "2 pilas AAA · Rango -50 °C a 550 °C",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Mide superficies sólidas sin contacto en 0,5 segundos",
+        "Rango amplio hasta 550 °C apto para hornos de pizza Ooni o leña",
+        "Emisividad ajustable (0,1 a 1,0) para leer acero, hierro o piedra cerámica",
+        "Pantalla LCD retroiluminada con lectura máxima/mínima"
+      ],
+      "pros": [
+        "Evita quemar la base del pan o dejarla cruda por falta de precalentamiento",
+        "Indica en segundos si la piedra recuperó temperatura entre tanda y tanda",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "No mide la temperatura interna de la masa ni la del aire del horno",
+        "En acero inoxidable muy pulido y brillante la lectura puede variar si no ajustas emisividad"
+      ],
+      "analysis": "Muchas recetas dicen 'precalienta tu piedra 45 minutos a 250 °C', pero dependiendo de tu horno y del grosor de la piedra, a los 45 minutos la superficie puede estar apenas a 215 °C. La pistola ThermoPro TP30 elimina esas conjeturas: apuntas el láser al centro de la piedra, del Baking Steel o del fondo del Dutch Oven y sabes al instante si tienes la energía térmica necesaria para el impulso de horno. Su rango hasta 550 °C la hace también perfecta para hornos portátiles de pizza.",
+      "queryES": "ThermoPro TP30 termometro infrarrojo",
+      "queryUS": "ThermoPro TP30 infrared thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un termómetro de sonda es más útil que el truco de golpear la base",
+      "level": 2,
+      "paragraphs": [
+        "Durante generaciones se ha enseñado que un pan está cocido cuando suena hueco al golpear la base con los nudillos. El problema es que una hogaza muy hidratada (78%–82%) o con mucha harina integral puede sonar hueca a los 32 minutos por la corteza ya formada, mientras su corazón sigue a 88 °C con almidones sin gelatinizar, resultando en una miga pegajosa al cortarla fría.",
+        "Clavar una sonda digital en el centro geométrico de la pieza te da una certeza científica: un pan rústico de masa madre está completamente cocido entre 96 °C y 98 °C; una baguette fina alcanza 94–95 °C; y las masas enriquecidas con huevo, azúcar y mantequilla (brioche, roscón, shokupan) deben sacarse exactamente entre 91 °C y 94 °C para no secarse."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Pincha siempre el pan desde un lateral bajo o desde la base para no dejar un agujero visible en la corteza superior, e introduce la punta de la sonda justo hasta la mitad del grosor de la hogaza."
+      }
+    },
+    {
+      "heading": "Control de la Temperatura Deseada de la Masa (TDM) y agua de amasado",
+      "level": 2,
+      "paragraphs": [
+        "En fermentación con masa madre, dos grados de diferencia en la masa recién amasada cambian en una o dos horas el tiempo de fermentación en bloque. Si la masa sale a 29 °C porque hacía calor en la cocina, fermentará disparada y se debilitará antes de llegar a la nevera; si sale a 19 °C, tardará una eternidad.",
+        "Con el termómetro de sonda mides en 2 segundos la temperatura de la cocina, la de la harina en el paquete y la del agua del grifo, ajustando el agua con hielo o templada para clavar tu TDM objetivo entre 24 °C y 25 °C durante todo el año."
+      ]
+    },
+    {
+      "heading": "Errores comunes al usar pistolas infrarrojas sobre acero u hornos con cristal",
+      "level": 2,
+      "paragraphs": [
+        "Los termómetros infrarrojos leen la radiación térmica de la superficie opaca a la que apuntan, nunca a través de un cristal. Si disparas el láser con la puerta del horno cerrada, estarás midiendo la temperatura del vidrio de la puerta (unos 140 °C), no la de tu piedra interior.",
+        "Asimismo, ten en cuenta la emisividad del material: sobre piedra refractaria mate o hierro fundido oscuro (emisividad ~0,95), la lectura viene calibrada perfecta de fábrica. Sobre acero pulido brillante o papel de aluminio, el láser rebota y marca menos grados de los reales; apunta siempre a una zona oscurecida del Baking Steel o ajusta la emisividad en el TP30 a 0,75–0,80."
+      ]
+    },
+    {
+      "heading": "Cómo comprobar si tu termómetro sigue bien calibrado en casa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los mejores termómetros digitales pueden sufrir un ligero desvío tras años de golpes en el cajón. Puedes verificar su calibración exacta en dos minutos sin herramientas especiales usando los puntos físicos del agua.",
+        "Llena un vaso con abundante hielo picado y un poco de agua fría, remueve 30 segundos y sumerge la punta de la sonda sin tocar el hielo ni el fondo: debe marcar 0,0 °C (±0,5 °C). En agua hirviendo a nivel del mar debe marcar 100,0 °C (resta 1 °C por cada 300 metros de altitud sobre el nivel del mar)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu termómetro panadero",
+    "paragraphs": [
+      "Si solo vas a comprar un instrumento al empezar, elige sin dudar un termómetro de sonda instantánea. Te servirá tanto para clavar la temperatura del agua y de la masa madre como para saber el segundo exacto en que sacar tus hogazas y brioches del horno. El ThermoPro TP19H ofrece el mejor equilibrio entre velocidad (2–3 s), resistencia al agua IP65 y precio contenido.",
+      "Si horneas bollería exigente, panettone o simplemente te gusta trabajar con herramienta profesional que dure diez años leyendo en 1 segundo real, el Thermapen ONE es una inversión redonda. Y si ya horneas pizza o pan rústico sobre piedra refractaria o plancha Baking Steel, añadir una pistola infrarroja como la ThermoPro TP30 por unos 20 € te ahorrará muchísimas bases quemadas o pálidas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el termómetro de sonda ThermoPro TP19H dentro del horno mientras se hornea el pan?",
+      "answer": "No. Los termómetros instantáneos plegables tienen carcasa de plástico y electrónica en el mango que se derretirían dentro del horno. Sirven para abrir la puerta, pinchar 2 segundos y retirar. Si quieres monitorizar sin abrir la puerta, necesitas un termómetro con sonda de cable metálico trenzado."
+    },
+    {
+      "question": "¿Sirve una pistola infrarroja para medir la temperatura del agua o de la masa por dentro?",
+      "answer": "Solo mide la superficie externa. En una masa puede darte una idea aproximada de la piel exterior, pero no sabe si el corazón de la masa está 4 °C más frío tras amasar, ni si el centro del pan alcanzó 96 °C. Por eso ambos dispositivos se complementan."
+    },
+    {
+      "question": "¿A qué temperatura interna debe estar un pan de masa madre para sacarlo del horno?",
+      "answer": "Entre 96 °C y 98 °C para panes rústicos magros de trigo o centeno, y entre 91 °C y 94 °C para panes enriquecidos con leche, huevo, azúcar o mantequilla (molde, brioche, roscón)."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

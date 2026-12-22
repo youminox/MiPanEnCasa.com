@@ -1,0 +1,224 @@
+{
+  "id": 293,
+  "slug": "mockmill-100-vs-komo-fidibus-21",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "Mockmill 100 vs KoMo Fidibus 21: Duelo de Molinos de Piedra Domésticos",
+  "metaDescription": "Comparamos dos referentes alemanes y austriacos de molienda casera: potencia, finura de harina, estética madera vs bioplástico y precio en Amazon.",
+  "primaryKeyword": "mockmill 100 vs komo fidibus 21",
+  "secondaryKeywords": [
+    "comparativa molinos piedra mockmill komo",
+    "que molino cereales comprar"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): mockmill 100 vs komo fidibus 21",
+  "amazonBrandsModels": [
+    "Mockmill 100",
+    "KoMo Fidibus 21"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Molinos de Piedra Domésticos",
+    "hydrationOrCapacity": "100 g/min (ambos)",
+    "flourOrPower": "360 W vs 250 W",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "500 g harina en 5 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1564,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Mockmill 100 y el KoMo Fidibus 21 ofrecen exactamente la misma velocidad de molienda (100 g/min) y piedras de corindón-cerámica de alta precisión diseñadas por Wolfgang Mock. El Mockmill 100 gana en potencia de motor (360 W frente a 250 W), facilidad de limpieza sin herramientas y precio más bajo gracias a su carcasa de bioplástico Arboblend. El KoMo Fidibus 21 gana en estética artesanal de madera maciza de haya y menor ruido acústico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Mockmill 100 vs KoMo Fidibus 21",
+    "headers": [
+      "Característica",
+      "Mockmill 100",
+      "KoMo Fidibus 21"
+    ],
+    "rows": [
+      [
+        "Potencia del motor",
+        "360 W (industrial)",
+        "250 W (industrial)"
+      ],
+      [
+        "Velocidad de molienda (trigo fino)",
+        "~100 g / minuto",
+        "~100 g / minuto"
+      ],
+      [
+        "Diámetro de piedras (corindón-cerámica)",
+        "90 mm",
+        "75 mm"
+      ],
+      [
+        "Material de la carcasa",
+        "Arboblend (bioplástico de lignina reciclable)",
+        "Madera maciza de haya tratada con aceites"
+      ],
+      [
+        "Capacidad de la tolva",
+        "1.100 g de grano",
+        "850 g de grano"
+      ],
+      [
+        "Granos muy duros (maíz, garbanzo, arroz)",
+        "Sí, con soltura por sus 360 W",
+        "Limitado en lotes largos (el motor 250 W sufre más)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mockmill 100 — Potencia de 360 W y Limpieza Sin Herramientas",
+      "badge": "🏆 Mejor relación potencia-precio",
+      "bestFor": "Panaderos prácticos que muelen todo tipo de cereales (incluidos maíz y arroz) y buscan eficiencia",
+      "categorySpec": "Molino de piedra doméstico de corindón-cerámica",
+      "capacityOrSize": "Tolva 1,1 kg / Piedras 90 mm",
+      "powerOrMaterial": "360 W / Carcasa Arboblend",
+      "priceRange": "295 € - 350 €",
+      "keySpecs": [
+        "Muelas de corindón-cerámica de 90 mm autoafilables de altísima durabilidad",
+        "Motor de 360 W capaz de moler maíz seco, espelta, kamut y garbanzos sin atascarse",
+        "Cámara de molienda accesible en 10 segundos sin destornilladores",
+        "Palanca lateral continua para ajustar desde harina extrafina hasta sémola gruesa"
+      ],
+      "pros": [
+        "Mismo rendimiento de harina por minuto pero con un motor mucho más holgado (360 W)",
+        "Tolva amplia de 1,1 kg que admite de golpe todo el grano para una hogaza grande",
+        "Suele costar entre 60 € y 100 € menos que el KoMo equivalente"
+      ],
+      "cons": [
+        "La carcasa de bioplástico Arboblend tiene un aspecto mate funcional, menos cálido que la madera",
+        "Es ligeramente más ruidoso que la caja de madera maciza de KoMo"
+      ],
+      "analysis": "Wolfgang Mock fundó KoMo antes de lanzar su propia marca homónima Mockmill, y esa experiencia se nota en cada detalle funcional del Mockmill 100. Por menos dinero que el Fidibus 21, te llevas piedras más grandes (90 mm frente a 75 mm), una tolva de más de un kilo y un motor de 360 W que no se achica ni cuando decides moler trigo duro, arroz para enharinar bannetons o legumbres secas para panes sin gluten. Abrir la cámara para cepillar las piedras después de moler algo aromático lleva literalmente diez segundos sin herramientas.",
+      "queryES": "Mockmill 100 molino",
+      "queryUS": "Mockmill 100 Grain Mill"
+    },
+    {
+      "name": "KoMo Fidibus 21 — Artesanía en Madera Maciza de Haya",
+      "badge": "🪵 Mejor estética y menor ruido",
+      "bestFor": "Quienes tienen el molino a la vista en la encimera y muelen trigo, centeno o espelta",
+      "categorySpec": "Molino doméstico tradicional de madera",
+      "capacityOrSize": "Tolva 850 g / Piedras 75 mm",
+      "powerOrMaterial": "250 W / Madera maciza de haya",
+      "priceRange": "370 € - 430 €",
+      "keySpecs": [
+        "Cuerpo ensamblado en madera maciza de haya con uniones de cola de milano",
+        "Piedras de corindón-cerámica de 75 mm con ajuste giratorio en la tolva",
+        "Motor silencioso de 250 W fabricado en Europa con 12 años de garantía",
+        "Diseño compacto y atemporal que decora cualquier cocina"
+      ],
+      "pros": [
+        "La madera maciza absorbe mejor las vibraciones y suena algo más grave y agradable",
+        "Acabado artesanal precioso si lo vas a dejar fijo en la encimera",
+        "Limpieza de cámara también sencilla desenroscando la tolva"
+      ],
+      "cons": [
+        "Los 250 W no están pensados para moler maíz duro ni garbanzos en cantidad",
+        "Precio notablemente más elevado por la carpintería exterior"
+      ],
+      "analysis": "El KoMo Fidibus 21 es un clásico europeo de la molienda casera. Si vas a dejar el molino permanentemente sobre una encimera de madera o piedra y te importa la estética artesanal tanto como la harina, su caja de haya maciza con ensambles vistos es una joya. En trigo blando, espelta y centeno entrega una harina fina, fresca y sedosa a unos 100 gramos por minuto. Su única limitación real frente al Mockmill 100 es la potencia: sus 250 W van justos si pretendes moler granos muy duros como maíz palomero o soja.",
+      "queryES": "KoMo Fidibus 21 molino",
+      "queryUS": "KoMo Fidibus 21 Grain Mill"
+    },
+    {
+      "name": "Mockmill 200 — El Hermano Mayor de 600 W para Lotes Grandes",
+      "badge": "⚡ Doble velocidad (200 g/min)",
+      "bestFor": "Familias que muelen más de 2 kg de harina por semana o panes sin gluten duros",
+      "categorySpec": "Molino de piedra de alta velocidad",
+      "capacityOrSize": "Tolva 1,1 kg / Piedras 90 mm",
+      "powerOrMaterial": "600 W / Carcasa Arboblend",
+      "priceRange": "410 € - 470 €",
+      "keySpecs": [
+        "Muele 200 gramos por minuto (1 kg de harina en solo 5 minutos)",
+        "Motor de 600 W sobrado para cualquier cereal o legumbre seca",
+        "Mismo tamaño exterior que el Mockmill 100"
+      ],
+      "pros": [
+        "Reduce a la mitad el tiempo de ruido en la cocina",
+        "Precio similar al KoMo Fidibus 21 pero con más del doble de potencia"
+      ],
+      "cons": [
+        "Más ruidoso en funcionamiento que un molino lento de 250 W",
+        "Calienta un par de grados más la harina si mueles 2 kg seguidos"
+      ],
+      "analysis": "Si ya estás dispuesto a gastar cerca de 400 euros (el precio habitual del KoMo Fidibus 21), merece la pena mirar el Mockmill 200. Por un importe casi idéntico sacrificas la madera maciza a cambio de duplicar la velocidad de molienda (200 g/min) y contar con un motor de 600 W.",
+      "queryES": "Mockmill 200 molino",
+      "queryUS": "Mockmill 200 Grain Mill"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Finura de la harina y temperatura de salida en ambos molinos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Mockmill 100 como el KoMo Fidibus 21 utilizan la misma tecnología de muelas compuestas por corindón (óxido de aluminio) aglutinado en cerámica. Este material es extremadamente duro, no se desgasta con facilidad como la piedra natural de granito blando y permite ajustar la distancia entre muelas con precisión micrométrica.",
+        "En el punto más fino, ambos entregan una harina integral extraordinariamente fina y suave al tacto, sin trozos grandes de salvado que pinchen el gluten al amasar. Al moler a 100 g/min, la harina sale tibia (entre 35 °C y 40 °C), muy por debajo del umbral que dañaría las proteínas o enzimas del germen de trigo, conservando intactos todos los aceites esenciales y vitaminas del grano recién abierto."
+      ]
+    },
+    {
+      "heading": "Granos duros y sin gluten: dónde importan los 360 W frente a 250 W",
+      "level": 2,
+      "paragraphs": [
+        "Si tu plan es moler trigo Triticum aestivum, espelta, kamut o centeno, el motor de 250 W del KoMo Fidibus 21 funciona sin problemas. La diferencia técnica aparece en cuanto amplías tu repertorio hacia el maíz seco, el arroz integral (para hacer tu propia harina de arroz antiadherente para bannetons) o legumbres como el garbanzo.",
+        "Esos granos son mucho más densos y duros que el trigo panificable. El motor de 360 W del Mockmill 100 junto a sus piedras de 90 mm tiene un par de giro superior que tritura arroz y maíz con menor esfuerzo y menor riesgo de que salte el protector térmico."
+      ],
+      "callout": {
+        "label": "Prohibido Moler Oleaginosas",
+        "text": "Ni el Mockmill 100 ni el KoMo Fidibus 21 pueden moler semillas aceitosas puras (lino, sésamo, pipas de girasol, nueces o café) porque la grasa empasta los poros de las piedras de corindón y bloquea el molino."
+      }
+    },
+    {
+      "heading": "Limpieza de la cámara y ajuste del punto cero",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos presumen de apertura sin herramientas, el sistema del Mockmill 100 es ligeramente más rápido en el día a día: basta levantar un par de pestillos y girar la carcasa superior para dejar expuestas las dos piedras y pasar un cepillo. En el KoMo Fidibus 21 debes desenroscar completamente la tolva de madera superior girándola varias vueltas hasta sacarla.",
+        "Ambos permiten recalibrar fácilmente el 'punto cero' (el punto en que las piedras se rozan ligeramente sin grano) tras años de uso o limpiezas profundas, garantizando que siempre muelan igual de fino que el primer día."
+      ]
+    },
+    {
+      "heading": "Bioplástico Arboblend frente a madera maciza de haya",
+      "level": 2,
+      "paragraphs": [
+        "El ahorro de precio del Mockmill 100 proviene de su carcasa de Arboblend, un material alemán compuesto por lignina (subproducto de la industria papelera) y fibras naturales moldeadas por inyección. Es muy rígido, fácil de limpiar con un paño húmedo y reciclable, aunque estéticamente parece un plástico mate color crema.",
+        "El KoMo Fidibus 21 apuesta por la ebanistería clásica: madera maciza de haya tratada con aceites vegetales orgánicos. Además de lucir precioso en la cocina, la densidad de la madera amortigua un par de decibelios el zumbido agudo del motor y el golpeteo de los granos en la tolva."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué molino elegir según tu cocina y presupuesto",
+    "paragraphs": [
+      "Elige el Mockmill 100 si buscas la mejor relación rendimiento-precio: por unos 70-90 € menos obtienes un motor más potente (360 W), muelas más grandes (90 mm), mayor tolva (1,1 kg) y capacidad para moler arroz, maíz y granos duros sin sufrir.",
+      "Elige el KoMo Fidibus 21 si el molino va a estar siempre a la vista en una cocina donde prima la estética cálida de la madera maciza, valoras unos decibelios menos de ruido y vas a moler exclusivamente trigo, centeno, espelta y avena."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede hacer harina blanca refinada con estos molinos?",
+      "answer": "Los molinos de piedra producen harina 100 % integral porque muelen todo el grano completo (endospermo, salvado y germen). Si quieres una harina semi-integral más ligera (tipo T80), solo tienes que pasar la harina recién molida por un tamiz de malla fina (malla 40 o 50) para retirar el salvado más grueso."
+    },
+    {
+      "question": "¿Cuánto duran las piedras de corindón-cerámica?",
+      "answer": "En uso doméstico (moliendo 2 a 4 kg de grano por semana) las muelas de ambos modelos duran prácticamente toda la vida, con una vida útil estimada de varias toneladas de cereal."
+    },
+    {
+      "question": "¿Puedo moler harina sin gluten en un molino donde antes molí trigo?",
+      "answer": "No si es para una persona celíaca. Aunque cepilles las piedras, siempre quedan microtrazas de gluten en los poros de las muelas y en el conducto de salida. Para celiaquía se requiere un molino dedicado exclusivamente a granos sin gluten."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 215,
+  "slug": "amasadoras-planetarias-bascula-integrada-temporizador",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Amasadoras Planetarias con Báscula Integrada y Temporizador",
+  "metaDescription": "Comparamos las amasadoras con báscula directa en el bol disponibles en Amazon (Kenwood Titanium Chef Baker y Bosch OptiMUM) para pesar sin ensuciar.",
+  "primaryKeyword": "amasadora con bascula integrada",
+  "secondaryKeywords": [
+    "batidora amasadora con peso y temporizador",
+    "kenwood easyweigh bosch optimum"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): amasadora con bascula integrada",
+  "amazonBrandsModels": [
+    "Kenwood Titanium Chef Baker KVC85",
+    "Bosch OptiMUM Serie 8",
+    "Kenwood Cooking Chef XL"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadora planetaria con báscula",
+    "hydrationOrCapacity": "Boles 5 L – 7 L · Precisión 1 g",
+    "flourOrPower": "1.200 W – 1.500 W · Temporizador digital",
+    "skillLevel": "Todos los niveles / Flujo rápido",
+    "bakingTime": "Amasado programado 5–12 min"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las amasadoras planetarias con báscula integrada (como Kenwood Titanium Chef Baker y Bosch OptiMUM) permiten pesar la harina, el agua, la sal y la mantequilla directamente dentro del bol con precisión de 1 gramo mientras la máquina está montada. Sumado al temporizador de parada automática, agilizan el flujo de trabajo y evitan ensuciar cuencos auxiliares.",
+  "comparisonTable": {
+    "caption": "Comparativa de amasadoras planetarias con báscula integrada en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia motor",
+      "Capacidad del bol",
+      "Precisión de báscula",
+      "Temporizador digital"
+    ],
+    "rows": [
+      [
+        "Kenwood Titanium Chef Baker KVC85 / KVL85",
+        "1.200 W",
+        "5 L (+ 3,5 L incluido) / 7 L en XL",
+        "1 g (hasta 6 kg) EasyWeigh",
+        "Sí (cuenta arriba y abajo)"
+      ],
+      [
+        "Bosch OptiMUM Serie 8 (MUM9BX5S61)",
+        "1.500 W",
+        "5,5 L acero inox",
+        "1 g integrada + SensorControl",
+        "Sí (SensorControl + reloj)"
+      ],
+      [
+        "Kenwood Cooking Chef XL (KCL95)",
+        "1.500 W (+ inducción)",
+        "6,7 L acero inox",
+        "1 g integrada EasyWeigh",
+        "Sí (pantalla táctil + control °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kenwood Titanium Chef Baker (KVC85 / KVL85) — Báscula EasyWeigh y doble bol",
+      "badge": "🏆 Mejor equilibrio para panaderos caseros",
+      "bestFor": "Pesar ingredientes directo en el bol con precisión de 1 g y amasar 1–1,5 kg de masa",
+      "categorySpec": "Batidora amasadora planetaria con báscula integrada",
+      "capacityOrSize": "5 L + bol encajable 3,5 L (versión XL: 7 L + 5 L)",
+      "powerOrMaterial": "1.200 W · Cuerpo metálico fundido",
+      "priceRange": "460 € – 580 €",
+      "keySpecs": [
+        "Báscula integrada EasyWeigh que pesa incluso con el brazo levantado",
+        "Dos boles de acero inoxidable que encajan uno dentro del otro (DuoBowl)",
+        "Temporizador digital en pantalla integrado en el dial lateral",
+        "Gancho amasador en espiral robusto de acero inox"
+      ],
+      "pros": [
+        "Pesa con fiabilidad de 1 g desde el bol o sobre la parte superior de la máquina",
+        "El temporizador permite programar 8 minutos de amasado y desentenderse",
+        "Chasis metálico sólido con buena disipación del motor de 1.200 W"
+      ],
+      "cons": [
+        "Con masas muy duras al 55% el cabezal superior puede cabecear levemente",
+        "No pesa fracciones de 0,1 g para microdosis de levadura seca"
+      ],
+      "analysis": "La Kenwood Titanium Chef Baker ha sido diseñada pensando en la ergonomía real de quien amasa todas las semanas. Su sistema EasyWeigh no solo pesa dentro del bol con la tapa puesta o el cabezal levantado, sino que también funciona colocando un platito encima de la salida de accesorios superior. Combinada con su temporizador digital, puedes pesar 600 g de harina, tarar, verter 420 g de agua, tarar y programar 6 minutos exactos sin haber tocado una báscula externa.",
+      "queryES": "Kenwood Titanium Chef Baker KVC85",
+      "queryUS": "Kenwood Titanium Chef Baker mixer"
+    },
+    {
+      "name": "Bosch OptiMUM Serie 8 (MUM9BX5S61) — Potencia bruta de 1.500 W",
+      "badge": "💪 Mejor motor para masas pesadas y brioche",
+      "bestFor": "Masas densas, panes integrales y usuarios que buscan sensores automáticos",
+      "categorySpec": "Robot amasador planetario de aluminio fundido",
+      "capacityOrSize": "Bol de 5,5 litros con dos asas",
+      "powerOrMaterial": "1.500 W · Carcasa completa de aluminio fundido",
+      "priceRange": "590 € – 720 €",
+      "keySpecs": [
+        "Báscula digital integrada con lectura en pantalla superior",
+        "Motor de 1.500 W con movimiento planetario 3D en tres ejes",
+        "Temporizador programable y modos automáticos SensorControl",
+        "Recogecables automático y diseño muy estable"
+      ],
+      "pros": [
+        "Los 1.500 W reales mueven masas de panadería sin perder revoluciones",
+        "Carcasa muy rígida que vibra menos que modelos de gama media",
+        "Bol ancho con asas cómodas para volcar la masa"
+      ],
+      "cons": [
+        "Precio elevado cercano al de amasadoras espirales especializadas",
+        "Los sensores automáticos están más pensados para claras/masas de bizcocho que para pan"
+      ],
+      "analysis": "La Bosch OptiMUM Serie 8 es la gama alta alemana en formato planetario. A diferencia de las series MUM5 de plástico, aquí todo el chasis es de aluminio fundido y el motor de 1.500 W entrega una fuerza constante incluso cuando amasas 1,2 kg de masa de roscón fría con mantequilla. Su báscula integrada es rápida y cómoda, y el temporizador te permite controlar con precisión los intervalos de autólisis y amasado.",
+      "queryES": "Bosch OptiMUM Serie 8 amasadora",
+      "queryUS": "Bosch OptiMUM kitchen machine"
+    },
+    {
+      "name": "Kenwood Cooking Chef XL — Báscula, temporizador e inducción de 20–180 °C",
+      "badge": "🌡️ Control térmico único para fermentar y escaldar",
+      "bestFor": "Panaderos avanzados que hacen tangzhong, choux, merengue suizo y fermentación",
+      "categorySpec": "Amasadora planetaria con inducción térmica integrada",
+      "capacityOrSize": "Bol de 6,7 litros",
+      "powerOrMaterial": "1.500 W motor + inducción 20 °C a 180 °C",
+      "priceRange": "950 € – 1.150 €",
+      "keySpecs": [
+        "Báscula integrada de 1 g + pantalla táctil a color",
+        "Placa de inducción en la base del bol capaz de fermentar a 28 °C exactos",
+        "Permite cocinar roux tangzhong para shokupan en el mismo bol antes de amasar",
+        "Temporizador de larga duración y conectividad con recetas guiadas"
+      ],
+      "pros": [
+        "Sustituye a la cámara de fermentación manteniendo el bol a 27–30 °C en invierno",
+        "Prepara tangzhong o escalda harinas de centeno a 65–80 °C sin ensuciar cazos",
+        "Gran capacidad de 6,7 L para doble tanda de pan"
+      ],
+      "cons": [
+        "Precio muy alto reservado a entusiastas intensivos",
+        "La pantalla táctil es más sensible a manos mojadas que un dial físico"
+      ],
+      "analysis": "La Kenwood Cooking Chef XL lleva el concepto de todo en uno a un nivel casi de laboratorio. Además de integrar báscula de 1 gramo y temporizador, su base de inducción calienta el bol con precisión de grado: puedes cocer un tangzhong a 65 °C en 3 minutos, dejar que baje a 28 °C, pesar el resto de harina y leche encima sin sacar nada, amasar con el temporizador y dejar la masa fermentando dentro del mismo bol a 28 °C constantes.",
+      "queryES": "Kenwood Cooking Chef XL KCL95",
+      "queryUS": "Kenwood Cooking Chef XL"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ventajas reales de la báscula integrada frente a la báscula de encimera",
+      "level": 2,
+      "paragraphs": [
+        "Quien no ha usado una amasadora con báscula integrada suele pensar que es un capricho prescindible, hasta que prueba a hacer un pan de masa madre o un brioche con siete ingredientes. En lugar de mover un bol pesado de 1,5 kg de la báscula a la amasadora —o pesar harina, agua, leche en polvo, azúcar y mantequilla en cinco cuencos distintos—, pones el bol en su sitio y vas vertiendo y tarando sin moverte.",
+        "Además, en masas donde incorporas agua extra poco a poco (bassinage) o mantequilla en dados, puedes ver exactamente cuántos gramos llevas añadidos sin detener el flujo de trabajo ni manchar la báscula de precisión."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para cantidades inferiores a 5 g (como 2 g de levadura seca o 0,5 g de malta), sigue usando una microbáscula de 0,1 g aparte; las básculas integradas en amasadoras tienen una sensibilidad de 1 g y suelen ignorar cambios menores a 1–2 g."
+      }
+    },
+    {
+      "heading": "Cómo calibrar y cuidar las células de carga de tu amasadora",
+      "level": 2,
+      "paragraphs": [
+        "Las amasadoras con báscula integrada alojan sensores de peso (células de carga) en las patas de goma de la base. Para que la lectura sea exacta al gramo, la máquina debe estar apoyada sobre una superficie completamente plana, rígida y limpia, sin cables metidos debajo de las patas ni trapos de cocina.",
+        "Evita apoyar peso con las manos sobre el cabezal mientras pesas, y nunca golpees el bol con fuerza sobre la base ni arrastres la máquina cargada sobre la encimera sin levantarla: los golpes laterales bruscos pueden descalibrar los sensores con los años."
+      ]
+    },
+    {
+      "heading": "La importancia del temporizador de parada automática en el amasado",
+      "level": 2,
+      "paragraphs": [
+        "El sobre-amasado existe: si te entretienes atendiendo otra cosa mientras el gancho trabaja una masa de trigo blanca durante 18 minutos seguidos, puedes oxidar en exceso los carotenoides (dejando la miga insípida y demasiado blanca) y calentar la masa por encima de 28 °C.",
+        "Contar con un temporizador de cuenta atrás integrado en la amasadora te permite programar exactamente 4 minutos de mezclado inicial, parar 20 minutos para autólisis y programar otros 6 minutos de desarrollo de gluten sabiendo que el motor se detendrá al segundo exacto aunque salgas de la cocina."
+      ]
+    },
+    {
+      "heading": "Qué capacidad de bol elegir: 5 litros frente a 6,7–7 litros",
+      "level": 2,
+      "paragraphs": [
+        "Un bol de 5 a 5,5 litros (como el KVC85 o la Bosch OptiMUM) es el tamaño óptimo para quien hornea una hogaza de 800–1.000 g cada vez, o unas 6 bolas de pizza medianas. Su ventaja es que también bate con soltura pequeñas cantidades (2 claras o 300 g de harina).",
+        "Da el salto a los 6,7–7 litros (KVL85 XL o Cooking Chef XL) solo si sueles amasar dos hogazas grandes simultáneamente (1,2 kg de harina seca, unos 2 kg de masa final) o si haces tandas familiares de roscón y brioche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica para elegir tu amasadora con báscula y temporizador",
+    "paragraphs": [
+      "Si buscas la mejor relación entre prestaciones panaderas, precisión de báscula y precio razonable, la Kenwood Titanium Chef Baker (en tamaño de 5 L o 7 L según tu volumen habitual) es la ganadora clara gracias al sistema EasyWeigh y al detalle práctico de traer dos boles encajables.",
+      "Si prefieres una carcasa de aluminio fundido más pesada con 1.500 W de potencia bruta para masas densas y frecuentes, la Bosch OptiMUM Serie 8 ofrece un par motor sobresaliente. Por último, si te apasiona la panadería técnica (tangzhong, fermentación controlada en invierno, cremas pasteleras y chocolate atemperado) y el presupuesto no es barrera, la Kenwood Cooking Chef XL reúne báscula, temporizador e inducción precisa en un solo aparato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La báscula integrada de la Kenwood sigue funcionando si el motor está en marcha?",
+      "answer": "No se recomienda pesar con el motor girando por la vibración mecánica del gancho, pero sí puedes pausar el dial un segundo, añadir agua o mantequilla viendo los gramos exactos en pantalla y reanudar el amasado."
+    },
+    {
+      "question": "¿Puedo usar la báscula para pesar ingredientes para otra receta sin usar el bol?",
+      "answer": "Sí, en la gama Kenwood Chef Baker puedes colocar cualquier recipiente sobre el propio bol o directamente sobre la tapa superior de la máquina, pulsar el botón de tara y pesar al instante."
+    },
+    {
+      "question": "¿Qué tal amasan estas planetarias masas hidratadas al 75%–80%?",
+      "answer": "Lo hacen bastante bien hasta el 75% si añades el agua progresivamente tras formar una base firme al 65%. Por encima del 80% de hidratación, cualquier planetaria sufre más que una espiral y te conviene terminar el desarrollo con pliegues en bol."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

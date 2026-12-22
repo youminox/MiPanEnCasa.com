@@ -1,0 +1,201 @@
+{
+  "id": 134,
+  "slug": "prefermentos-poolish-biga-esponja-pate-fermentee",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Prefermentos en Panadería: Poolish, Biga, Esponja y Pâte Fermentée",
+  "metaDescription": "Tabla comparativa de hidratación, dosis de levadura y perfil aromático de los cuatro prefermentos clásicos para lograr sabor de obrador sin masa madre.",
+  "primaryKeyword": "prefermentos panaderia poolish biga esponja",
+  "secondaryKeywords": [
+    "diferencia poolish y biga italiana",
+    "como hacer pate fermentee"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: prefermentos panaderia poolish biga esponja",
+  "amazonBrandsModels": [
+    "Cambro CamSquare 4 Qt",
+    "Lesaffre Saf-Instant Roja"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Prefermentos Clásicos",
+    "hydrationOrCapacity": "45% a 100% hidratación",
+    "flourOrPower": "0,1% – 0,5% levadura",
+    "skillLevel": "Intermedio",
+    "bakingTime": "12 – 18 h maduración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los prefermentos permiten conseguir aromas complejos, cortezas finas y mayor conservación sin mantener masa madre viva. El poolish (100% hidratación) aporta extensibilidad para baguettes; la biga (45%–50%) da fuerza tenaz para chapatas; la esponja suaviza masas dulces y la pâte fermentée es simplemente un trozo de masa de pan del día anterior.",
+  "products": [
+    {
+      "name": "Cambro CamSquare 4 Qt (3,8 L) — Cubeta Graduada con Tapa",
+      "badge": "🏆 Ideal para madurar biga o poolish",
+      "bestFor": "Fermentar prefermentos de 12–16 horas controlando su expansión exacta",
+      "categorySpec": "Contenedor graduado de policarbonato",
+      "capacityOrSize": "3,8 litros",
+      "powerOrMaterial": "Policarbonato transparente libre de BPA",
+      "priceRange": "18€ – 25€",
+      "keySpecs": [
+        "Escala graduada para verificar que el poolish ha triplicado antes de usar",
+        "Tapa ajustada que evita que la biga seca forme costra dura",
+        "Resistente al frío de nevera para maduraciones de 24–48 horas"
+      ],
+      "pros": [
+        "Fácil de limpiar incluso con restos pegajosos de poolish líquido",
+        "Forma cuadrada que aprovecha mejor el espacio de la nevera",
+        "Indestructible frente a golpes"
+      ],
+      "cons": [
+        "A veces la tapa se vende aparte según el vendedor",
+        "Demasiado grande si solo haces micro-lotes de 100 g de prefermento"
+      ],
+      "analysis": "Para que un poolish o una biga aporten el aroma láctico y avellanado que buscas, deben usarse justo en su punto de madurez (cuando la cúpula empieza a aplanarse ligeramente). La transparencia y escala de la cubeta Cambro CamSquare te permiten comprobar la red de burbujas en el fondo y en las paredes sin destapar el recipiente.",
+      "queryES": "Cambro CamSquare 4 Qt cubeta",
+      "queryUS": "Cambro CamSquare 4 Qt"
+    },
+    {
+      "name": "Lesaffre Saf-Instant Roja (500 g) — Levadura Seca de Obrador",
+      "badge": "🥖 Máxima regularidad en micro-dosis",
+      "bestFor": "Medir dosis mínimas de 0,5 g a 1 g con precisión en prefermentos largos",
+      "categorySpec": "Levadura instantánea profesional",
+      "capacityOrSize": "Paquete 500 g al vacío",
+      "powerOrMaterial": "Saccharomyces cerevisiae seca",
+      "priceRange": "7€ – 11€",
+      "keySpecs": [
+        "Se mezcla directo con la harina sin hidratación previa",
+        "Estabilidad altísima durante meses guardada en tarro hermético en frío",
+        "Fuerza constante ideal para bigas secas y poolish nocturnos"
+      ],
+      "pros": [
+        "Permite dosificar cantidades minúsculas (0,1%–0,2%) con fiabilidad total",
+        "No pierde actividad de una semana a otra como la levadura fresca",
+        "Precio imbatible por gramo"
+      ],
+      "cons": [
+        "El paquete de 500 g requiere trasvasarlo a un bote cerrado tras abrirlo",
+        "Para masas muy dulces (>15% azúcar) rinde mejor la versión Saf-Instant Oro"
+      ],
+      "analysis": "El éxito de un prefermento de 14 horas depende de usar poquísima levadura (a menudo 0,5 gramos o una pizca). La Saf-Instant Roja ofrece una actividad homogénea gránulo a gránulo que evita sorpresas de sobrefermentación nocturna.",
+      "queryES": "Saf Instant Roja levadura 500g",
+      "queryUS": "Saf Instant Yeast Red"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es un prefermento y por qué transforma el sabor del pan",
+      "level": 2,
+      "paragraphs": [
+        "Un prefermento es una porción de la harina total de la receta que se mezcla con agua y una cantidad minúscula de levadura horas antes del amasado definitivo. Al darle entre 12 y 18 horas de ventaja, las enzimas de la harina descomponen almidones en azúcares simples y las levaduras y bacterias lácticas ambientales producen ácidos orgánicos suaves y ésteres aromáticos.",
+        "Cuando incorporas ese prefermento maduro a la masa final, obtienes tres beneficios inmediatos frente a un pan directo: una miga mucho más aromática (con notas de cereal tostado y mantequilla), una corteza más fina y crujiente con mejor caramelización y un pan que se mantiene tierno dos o tres días más sin endurecerse."
+      ]
+    },
+    {
+      "heading": "Tabla comparativa de los cuatro prefermentos clásicos",
+      "level": 2,
+      "paragraphs": [
+        "Cada tradición panadera desarrolló un prefermento distinto adaptado a su harina y al tipo de alveolado buscado. Esta tabla resume sus proporciones exactas."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos de Poolish, Biga, Esponja y Pâte Fermentée",
+        "headers": [
+          "Prefermento",
+          "Hidratación",
+          "Sal",
+          "Levadura seca (sobre harina del pref.)",
+          "Tiempo y temp. maduración"
+        ],
+        "rows": [
+          [
+            "Poolish (Francés/Polaco)",
+            "100% (1:1)",
+            "0%",
+            "0,1% – 0,3%",
+            "12 – 16 h a 20–22 °C"
+          ],
+          [
+            "Biga (Italiana)",
+            "45% – 50%",
+            "0%",
+            "0,3% – 0,5%",
+            "14 – 18 h a 16–18 °C (o 24 h frío)"
+          ],
+          [
+            "Esponja (Sponge)",
+            "60% – 65%",
+            "0%",
+            "0,8% – 1,5%",
+            "2 – 4 h a 25–27 °C"
+          ],
+          [
+            "Pâte Fermentée (Masa vieja)",
+            "62% – 65%",
+            "2%",
+            "0,5% – 1%",
+            "12 – 48 h en nevera a 4 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Poolish vs. Biga: extensibilidad contra tenacidad",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre el poolish líquido y la biga italiana seca no es solo la comodidad al mezclar, sino la reología que transmiten a la masa final. El poolish (partes iguales de agua y harina) genera un medio muy fluido y poco ácido que aporta gran extensibilidad. Es el prefermento perfecto para baguettes, barras rústicas y pizzas de corteza fina que necesitan estirarse con facilidad sin encogerse.",
+        "La biga (apenas un 45%–50% de agua) queda como migas sueltas o una bola muy dura que apenas se hidrata del todo. Durante su fermentación fresca genera mayor proporción de ácido acético y fortalece enormemente la tenacidad del gluten. Por eso los panaderos italianos la usan para levantar masas muy hidratadas (80%+ de agua) como la chapata o el panettone rápido."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si vas a usar una biga dura en amasadora planetaria, trocéala en pedazos pequeños con las manos o una rasqueta y remójala cinco minutos con el agua de la receta final antes de añadir la harina; evitarás que queden grumos duros sin integrar."
+      }
+    },
+    {
+      "heading": "Esponja y Pâte Fermentée: los comodines de la panadería rápida",
+      "level": 2,
+      "paragraphs": [
+        "No siempre tienes 16 horas de margen para preparar un poolish nocturno. Ahí entran en juego la esponja y la masa vieja, dos recursos rápidos e igualmente efectivos."
+      ],
+      "bullets": [
+        "Esponja (Sponge): se usa sobre todo en masas enriquecidas (pan de molde, brioche, roscón, donuts). Permite que la levadura arranque con fuerza antes de enfrentarse al azúcar y la mantequilla que frenarían su crecimiento.",
+        "Pâte Fermentée (Masa vieja): es literalmente guardar un trozo de 150–250 g de la masa de pan que hiciste ayer (ya con su sal) en un táper en la nevera. Añade fuerza instantánea, sabor láctico y cero cálculos complicados.",
+        "Regla de uso: en la mayoría de recetas, el prefermento suele representar entre el 20% y el 40% de la harina total de la fórmula."
+      ]
+    },
+    {
+      "heading": "Cómo saber cuándo está listo un prefermento (y qué pasa si te pasas)",
+      "level": 2,
+      "paragraphs": [
+        "El poolish está en su punto óptimo cuando ha triplicado su volumen y su superficie está llena de burbujas finas que empiezan a aplanarse o hundirse levemente en el centro. Si lo usas demasiado pronto, no habrá desarrollado aroma; si lo dejas pasar cinco horas de más y se hunde por completo con olor avinagrado fuerte, habrá perdido capacidad de empuje y debilitará el gluten final.",
+        "La biga madura cuando duplica o triplica su tamaño en trozos irregulares y al abrirla por dentro ves una malla fibrosa con aroma dulce y afrutado, parecido al yogur o la manzana madura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un prefermento de levadura como si fuera masa madre y guardarlo indefinidamente?",
+      "answer": "No indefinidamente como una masa madre estable, aunque sí puedes guardar un trozo de pâte fermentée en la nevera hasta 48–72 horas (o congelarlo hasta un mes) para usarlo en tu siguiente pan."
+    },
+    {
+      "question": "¿Cuánta sal lleva un poolish o una biga?",
+      "answer": "Ninguna. Tanto el poolish como la biga y la esponja se hacen sin sal para no frenar el metabolismo de la mínima dosis de levadura. Solo la pâte fermentée lleva su 2% de sal porque proviene de una masa de pan completa."
+    },
+    {
+      "question": "¿Qué ocurre si hace mucho calor en mi cocina por la noche al hacer un poolish?",
+      "answer": "Si tu cocina supera los 25 °C en verano, reduce la levadura seca a la mitad (apenas una pizca de 0,2 g para 200 g de harina) o mete el poolish en la nevera a las 2 horas de mezclarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 228,
+  "slug": "receta-roles-canela-cinnamon-rolls-tangzhong",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Roles de Canela (Cinnamon Rolls) con Tangzhong y Fermentación Nocturna",
+  "metaDescription": "Consigue rollos de canela esponjosos recién horneados al desayuno preparando la masa escaldada la tarde anterior y dejándola levar en frío.",
+  "primaryKeyword": "receta roles de canela tangzhong",
+  "secondaryKeywords": [
+    "cinnamon rolls fermentacion nocturna",
+    "rollos canela ultra tiernos"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta roles de canela tangzhong",
+  "amazonBrandsModels": [
+    "KitchenAid Artisan 5KSM175PS",
+    "USA Pan Bandeja Cuadrada"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Cinnamon Rolls con Tangzhong",
+    "hydrationOrCapacity": "72% hidratación efectiva",
+    "flourOrPower": "Harina de fuerza + roux escaldado",
+    "skillLevel": "Intermedio",
+    "bakingTime": "22 – 25 min a 180 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tangzhong (escaldar un 7% de la harina con cinco veces su peso en leche a 65 °C) gelatiniza el almidón y atrapa humedad adicional dentro de la masa, logrando roles de canela que se mantienen tiernos y jugosos hasta tres días. Formarlos por la tarde y fermentarlos en nevera durante la noche permite hornearlos recién hechos en 25 minutos.",
+  "products": [
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — Amasadora Planetaria 4,8 L",
+      "badge": "🏆 Ideal para Masas Enriquecidas",
+      "bestFor": "Emulsionar mantequilla y tangzhong en masas dulces sin esfuerzo",
+      "categorySpec": "Amasadora de cabezal inclinable 300 W",
+      "capacityOrSize": "Bol de acero inoxidable de 4,8 L",
+      "powerOrMaterial": "Transmisión directa metálica | 10 velocidades",
+      "priceRange": "460 € – 560 €",
+      "keySpecs": [
+        "Transmisión directa silenciosa de gran estabilidad",
+        "Bol de 4,8 L perfecto para tandas de 9 a 12 roles",
+        "Incluye gancho amasador, pala plana y varillas para el glaseado",
+        "Control preciso a velocidad 2 para integrar mantequilla pomada"
+      ],
+      "pros": [
+        "Integra el tangzhong pegajoso y la mantequilla sin recalentar la masa",
+        "Las varillas montan el glaseado de queso crema en dos minutos",
+        "Construcción metálica pesada que no se mueve sobre la encimera"
+      ],
+      "cons": [
+        "Precio elevado si solo se usa de forma muy esporádica",
+        "Con el gancho estándar conviene bajar la masa de los bordes una vez"
+      ],
+      "analysis": "Las masas con tangzhong y mantequilla son inicialmente muy blandas y pegajosas, lo que vuelve bastante tedioso el amasado manual en mesa. La KitchenAid Artisan 5KSM175PS brilla precisamente en este tipo de bollería enriquecida: su transmisión directa mantiene un giro constante en velocidad 2 durante los 10 minutos necesarios para desarrollar una membrana elástica limpia, y luego aprovechas el mismo bol con las varillas para batir el frosting de queso crema mientras los rollos se templan.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan 5Qt stand mixer"
+    },
+    {
+      "name": "USA Pan Bandeja Cuadrada 23x23 cm — Acero Aluminizado Antiadherente",
+      "badge": "🧁 Horneado Uniforme Sin Pegarse",
+      "bestFor": "Hornear 9 roles juntos con laterales altos y base dorada uniforme",
+      "categorySpec": "Molde cuadrado de acero aluminizado",
+      "capacityOrSize": "23 x 23 x 5,7 cm (9 x 9 pulgadas)",
+      "powerOrMaterial": "Acero aluminizado corrugado + silicona Americoat",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Paredes rectas que obligan a los roles a subir hacia arriba",
+        "Superficie corrugada que favorece la circulación de calor",
+        "Recubrimiento Americoat libre de PTFE y PFOA",
+        "Resiste el caramelo de azúcar moreno y mantequilla sin pegarse"
+      ],
+      "pros": [
+        "El caramelo del relleno no se suelda al fondo al enfriar",
+        "Distribución térmica muy superior al vidrio o la cerámica gruesa",
+        "Limpieza en segundos con agua templada"
+      ],
+      "cons": [
+        "No admite estropajos abrasivos ni lavavajillas",
+        "Para 12 piezas requiere el formato rectangular de 33x23 cm"
+      ],
+      "analysis": "Cuando horneas roles de canela, la mezcla de mantequilla y azúcar moreno del relleno inevitablemente gotea hacia el fondo de la bandeja. En moldes de cerámica gruesa, el centro tarda demasiado en cocerse y los bordes se resecan; en acero aluminizado de calidad como el USA Pan de 23x23 cm, el calor penetra rápido y parejo, caramelizando ligeramente la base mientras los 9 rollos se abrazan y crecen tiernos hacia arriba.",
+      "queryES": "USA Pan bandeja cuadrada 23x23",
+      "queryUS": "USA Pan 9x9 square cake pan"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula exacta con tangzhong para 9 roles grandes",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula divide una parte pequeña de la harina y la leche para cocinar el tangzhong previo. El resto de los ingredientes se amasan una vez que esa papilla espesa ha bajado de temperatura para no dañar la levadura."
+      ],
+      "table": {
+        "caption": "Ingredientes desglosados para el tangzhong, la masa, el relleno y el glaseado",
+        "headers": [
+          "Componente",
+          "Ingrediente",
+          "Cantidad",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Tangzhong",
+            "Harina de fuerza",
+            "25 g",
+            "Se cuece primero con leche y agua"
+          ],
+          [
+            "Tangzhong",
+            "Leche entera + agua",
+            "65 g leche + 60 g agua",
+            "Llevar a 65 °C removiendo hasta espesar"
+          ],
+          [
+            "Masa base",
+            "Harina de fuerza (12–13% prot.)",
+            "350 g",
+            "Reserva 15 g por si el huevo es grande"
+          ],
+          [
+            "Masa base",
+            "Leche entera fría",
+            "110 g",
+            "Enfría el conjunto al mezclar"
+          ],
+          [
+            "Masa base",
+            "Huevo M + 1 yema",
+            "1 huevo + 1 yema (~70 g)",
+            "Aporta estructura y miga amarilla"
+          ],
+          [
+            "Masa base",
+            "Azúcar blanco",
+            "45 g",
+            "Dulzor equilibrado en la masa"
+          ],
+          [
+            "Masa base",
+            "Mantequilla sin sal pomada",
+            "55 g",
+            "Integrar al final del amasado"
+          ],
+          [
+            "Masa base",
+            "Sal / Levadura seca",
+            "6 g sal / 6 g levadura",
+            "Usa Saf-Instant Oro si la prefieres"
+          ],
+          [
+            "Relleno",
+            "Azúcar moreno + canela + mantequilla",
+            "100 g + 12 g + 55 g",
+            "Mezclar en pasta untable con pizca de sal"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Cómo preparar el tangzhong al punto exacto de 65 °C",
+      "level": 2,
+      "paragraphs": [
+        "Bate con varillas en un cazo pequeño los 25 g de harina con los 65 g de leche y los 60 g de agua hasta disolver cualquier grumo. Ponlo a fuego medio-bajo sin dejar de remover con una espátula de silicona. En apenas 2 o 3 minutos notarás que la mezcla pasa de líquido blanco a una crema brillante y espesa que deja surcos visibles al pasar la cuchara (alrededor de 65 °C).",
+        "Retíralo inmediatamente del fuego, pásalo a un bol frío, cúbrelo a piel con film para que no haga costra y déjalo templar por debajo de 30 °C antes de añadirlo a la amasadora. Si lo incorporas caliente, matarás la levadura y reblandecerás demasiado el gluten."
+      ],
+      "callout": {
+        "label": "Ciencia de Obrador",
+        "text": "Al gelatinizarse el almidón a 65 °C, absorbe hasta el doble de agua que en crudo y la retiene durante el horneado, evitando la retrogradación rápida que endurece la bollería al día siguiente."
+      }
+    },
+    {
+      "heading": "Amasado, fermentación en bloque y formado limpio con hilo",
+      "level": 2,
+      "paragraphs": [
+        "Amasa la harina, la leche fría, el huevo, la yema, el azúcar, la sal, la levadura y el tangzhong ya templado durante 5 minutos a velocidad baja-media. Cuando la masa se despegue de los laterales, añade los 55 g de mantequilla blanda en tres tandas y amasa otros 6–8 minutos hasta superar la prueba de la membrana sin que se rompa.",
+        "Deja fermentar en bol tapado unos 60–75 minutos a 24 °C hasta que doble volumen. Luego estira la masa en un rectángulo de 40 x 30 cm sobre encimera ligeramente enharinada, extiende la pasta de mantequilla, azúcar moreno y canela dejando 1,5 cm libres en uno de los bordes largos, enrolla con firmeza sin apretar en exceso y sella la unión pellizcando suavemente."
+      ],
+      "bullets": [
+        "Corta las 9 porciones con hilo dental sin sabor o hilo de cocina pasando el hilo por debajo del cilindro y cruzando los extremos arriba: obtendrás discos redondos perfectos sin aplastar las espirales.",
+        "Coloca los 9 rollos en la bandeja cuadrada ligeramente engrasada dejando 1,5 cm de separación entre piezas para la expansión."
+      ]
+    },
+    {
+      "heading": "Fermentación nocturna en nevera y horneado al desayuno",
+      "level": 2,
+      "paragraphs": [
+        "Una vez colocados los rollos en la bandeja, tápalos bien con film transparente o una bolsa grande cerrada para que no se resequen y mételos directamente en la nevera a 4 °C durante 8 a 14 horas. El frío frena la levadura pero mantiene activas las enzimas que generan aromas lácteos y a caramelo.",
+        "A la mañana siguiente, saca la bandeja de la nevera y déjala templar y terminar de subir en un lugar cálido (24–26 °C) durante 45 a 60 minutos, hasta que los rollos se toquen entre sí y tiemblen ligeramente al mover el molde. Precalienta el horno a 180 °C calor arriba y abajo (sin aire o 170 °C con ventilador) y hornea de 22 a 25 minutos hasta que el centro alcance 90–92 °C y la superficie luzca dorada."
+      ]
+    },
+    {
+      "heading": "El truco de la nata caliente y el glaseado de queso crema",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas la textura ultra jugosa de las mejores pastelerías americanas, vierte 60 ml de nata líquida templada (o leche evaporada) por encima de los rollos justo antes de meter la bandeja al horno. La masa la absorberá durante la cocción creando una base tierna casi fundente.",
+        "Mientras se templan 10 minutos tras salir del horno, bate 100 g de queso crema frío con 35 g de mantequilla pomada, 75 g de azúcar glas y unas gotas de extracto de vainilla. Extiende la mitad del glaseado cuando aún están tibios para que se filtre entre las capas de canela y reserva el resto para servir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hornearlos el mismo día sin fermentación nocturna?",
+      "answer": "Sí. Tras cortarlos y colocarlos en el molde, tápalos a temperatura ambiente (24 °C) durante 45–55 minutos hasta que dupliquen volumen y hornea directamente a 180 °C."
+    },
+    {
+      "question": "¿Qué pasa si la masa queda demasiado pegajosa al añadir el tangzhong?",
+      "answer": "Es normal durante los primeros minutos de mezcla. Evita añadir harina extra antes de tiempo; espera a que la máquina amase 5 minutos y añadas la mantequilla. Si al terminar sigue pegada al fondo del bol, añade 10–15 g de harina de fuerza."
+    },
+    {
+      "question": "¿Se pueden congelar ya formados antes de hornear?",
+      "answer": "Sí. Congélalos crudos en la bandeja tapados herméticamente hasta 3 semanas. Para hornearlos, pásalos a la nevera la noche anterior y por la mañana déjalos levar 60–90 minutos a temperatura ambiente antes de meterlos al horno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

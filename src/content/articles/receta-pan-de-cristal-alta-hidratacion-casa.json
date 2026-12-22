@@ -1,0 +1,203 @@
+{
+  "id": 220,
+  "slug": "receta-pan-de-cristal-alta-hidratacion-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Pan de Cristal Español (90%–100% Hidratación): Cómo Manejarlo en Casa",
+  "metaDescription": "Técnica de doble hidratación (bassinage), harina de gran fuerza y horneado sobre plancha de acero Baking Steel para una corteza fina como vidrio.",
+  "primaryKeyword": "receta pan de cristal casero",
+  "secondaryKeywords": [
+    "pan 90 100 hidratacion alveolos gigantes",
+    "como hornear pan cristal acero"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan de cristal casero",
+  "amazonBrandsModels": [
+    "Caputo Manitoba Oro",
+    "Baking Steel Original 6 mm"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan de cristal (90%–100% agua)",
+    "hydrationOrCapacity": "90% – 100% doble hidratación",
+    "flourOrPower": "Harina Manitoba W360+ (14,5% prot.)",
+    "skillLevel": "Avanzado",
+    "bakingTime": "20–24 min a 245 °C sobre acero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan de cristal español (90%–100% de hidratación) requiere harina de gran fuerza W360+ (como Manitoba) e incorporar el agua mediante doble hidratación (bassinage): amasa primero al 70% hasta desarrollar una malla firme y añade el 20%–30% restante a hilo fino. Hornea sin formar sobre plancha de acero Baking Steel con abundante vapor inicial.",
+  "products": [
+    {
+      "name": "Caputo Manitoba Oro — Harina de gran fuerza W360–W380",
+      "badge": "🏆 Harina obligatoria para llegar al 95%–100% de agua",
+      "bestFor": "Absorber casi su propio peso en agua manteniendo una membrana elástica",
+      "categorySpec": "Harina italiana Tipo 0 de gran fuerza",
+      "capacityOrSize": "1 kg / 5 kg",
+      "powerOrMaterial": "14,5% proteína · Fuerza W360–W380",
+      "priceRange": "4 € – 6 € / kg",
+      "keySpecs": [
+        "Capacidad de absorción muy superior a harinas panaderas convencionales",
+        "Gluteninas resistentes que soportan la tensión del bassinage extremo",
+        "Permite alveolado gigante sin que las paredes colapsen",
+        "Molienda fina y limpia sin aditivos"
+      ],
+      "pros": [
+        "Evita que una masa al 95% se quede como una papilla líquida",
+        "Aporta corteza finísima y crujiente al hornear a alta temperatura",
+        "Fácil de conseguir online en packs de 1 o 5 kg"
+      ],
+      "cons": [
+        "Exige respetar la autólisis y el bassinage lento para no romper el gluten"
+      ],
+      "analysis": "Intentar hacer pan de cristal al 95% de hidratación con una harina normal de supermercado (10%–11% proteína) es físicamente imposible: la masa nunca se despegará del bol y se escurrirá plana en el horno. La Caputo Manitoba Oro proporciona la densidad proteica W360+ necesaria para atrapar ese volumen brutal de agua y transformarlo en cavernas de aire con paredes finas como papel de fumar.",
+      "queryES": "Caputo Manitoba Oro harina",
+      "queryUS": "Caputo Manitoba Oro flour"
+    },
+    {
+      "name": "Baking Steel Original 6 mm — Plancha de acero al carbono para pan de cristal",
+      "badge": "🔥 Impulso térmico inmediato desde la base",
+      "bestFor": "Evaporar al instante la humedad de masas al 95% logrando corteza vidriosa",
+      "categorySpec": "Plancha térmica de acero al carbono de 6 mm",
+      "capacityOrSize": "40 x 35 x 0,6 cm",
+      "powerOrMaterial": "Acero al carbono precurado",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Conductividad térmica 18 veces mayor que la piedra cerámica",
+        "Inyecta calor masivo en la base durante los primeros 3 minutos clave",
+        "Superficie lisa ideal para deslizar masas muy blandas con pala",
+        "Garantía de por vida"
+      ],
+      "pros": [
+        "Hace subir las piezas de pan de cristal incluso sin formar",
+        "Consigue el chasquido cristalino característico de la corteza fina",
+        "No se agrieta con el vapor intenso del horno"
+      ],
+      "cons": [
+        "Requiere 45–50 minutos de precalentamiento previo a 250 °C"
+      ],
+      "analysis": "El pan de cristal no tiene tensión de formado ni va en molde: es prácticamente un cojín de aire y agua que se deposita sobre la superficie caliente. Si esa superficie es una bandeja fina o una piedra tibia, el pan se aplasta antes de empezar a subir. Sobre una Baking Steel de 6 mm a 250 °C con vapor, el agua superficial hierve en segundos convirtiendo cada pieza en un globo hueco de corteza crujiente.",
+      "queryES": "Baking Steel 6mm plancha acero",
+      "queryUS": "Baking Steel Original 1/4 inch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del pan de cristal: doble hidratación (bassinage) sin prisas",
+      "level": 2,
+      "paragraphs": [
+        "Si mezclas de golpe 100 g de harina con 95 g de agua, las partículas de harina flotan aisladas en el agua y las proteínas no logran enlazarse para formar gluten; obtendrás una crema líquida imposible de amasar. La técnica profesional para superar el 85% de hidratación se llama bassinage (doble hidratación).",
+        "Consiste en hidratar primero la harina con solo un 70% de agua (donde el gluten se desarrolla firme y rápido en 5–6 minutos) y, solo cuando la masa está completamente lisa, elástica y despegada de las paredes, ir añadiendo el 20%–25% de agua fría restante cucharada a cucharada dejando que la masa la beba por completo antes de echar la siguiente."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Utiliza agua muy fría (8–10 °C) para la segunda tanda del bassinage; el amasado prolongado genera fricción térmica y mantener la masa por debajo de 24 °C es vital para que el gluten no se relaje en exceso."
+      }
+    },
+    {
+      "heading": "Fórmula en porcentaje panadero para 4 piezas de pan de cristal (92% hidratación)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de lanzarte al 100% directo, esta fórmula al 92% ofrece el auténtico alveolado gigante y corteza de vidrio siendo manejable tanto en amasadora como a mano con técnica de cubeta:"
+      ],
+      "table": {
+        "caption": "Fórmula de pan de cristal español al 92% de hidratación (base 500 g harina)",
+        "headers": [
+          "Ingrediente",
+          "Peso exacto",
+          "% Panadero",
+          "Momento de incorporación"
+        ],
+        "rows": [
+          [
+            "Harina Caputo Manitoba Oro (W360+)",
+            "500 g",
+            "100%",
+            "Inicio (autólisis 45 min)"
+          ],
+          [
+            "Agua 1.ª fase (temperatura ambiente)",
+            "350 g",
+            "70%",
+            "Inicio con la harina"
+          ],
+          [
+            "Agua 2.ª fase fría (bassinage)",
+            "110 g",
+            "22% (92% total)",
+            "A hilo tras desarrollar el gluten"
+          ],
+          [
+            "Sal fina",
+            "10 g",
+            "2%",
+            "Al empezar a añadir el agua 2"
+          ],
+          [
+            "Levadura seca instantánea (o 100 g masa madre)",
+            "2,5 g",
+            "0,5%",
+            "Tras la autólisis al iniciar amasado"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Fermentación en cubeta aceitada y series de pliegues en bobina (coil folds)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez absorbida toda el agua del bassinage, la masa parecerá una gelatina temblorosa y brillante que supera la prueba de la membrana sin romperse. Vuelca la masa en una cubeta rectangular transparente ligeramente aceitada (nunca enharinada) y realiza 3 o 4 series de pliegues en bobina (coil folds) cada 30 minutos con las manos húmedas.",
+        "Cada serie de coil folds consiste en meter las manos mojadas bajo el centro de la masa, levantarla suavemente hasta que se despegue de la cubeta y dejar que los extremos se plieguen por debajo. Tras el último pliegue, deja fermentar sin tocar hasta que duplique su volumen y muestre grandes burbujas en los bordes (unas 2–3 horas totales a 24 °C)."
+      ]
+    },
+    {
+      "heading": "División sin formado sobre papel y sémola: prohibido amasar o bolear",
+      "level": 2,
+      "paragraphs": [
+        "El pan de cristal no se bolea ni se forma como una hogaza normal; si lo aprietas, expulsarás las burbujas gigantes que lo caracterizan. Espolvorea generosamente la encimera con una mezcla de harina normal y sémola fina, vuelca la cubeta boca abajo y deja que el rectángulo de masa caiga suavemente por gravedad.",
+        "Sin tocar la superficie superior, sigue estos pasos:"
+      ],
+      "bullets": [
+        "Espolvorea harina por encima del rectángulo de masa para que no se pegue a la rasqueta.",
+        "Corta con una rasqueta metálica bien afilada en 4 rectángulos alargados (aprox. 20 x 9 cm) con movimientos limpios y verticales, sin arrastrar.",
+        "Desliza las manos enharinadas bajo cada pieza, pásalas con cuidado sobre un papel de horno espolvoreado con sémola manteniendo su forma rectangular y deja reposar 25 minutos tapadas antes de hornear."
+      ]
+    },
+    {
+      "heading": "Horneado a 245–250 °C con vapor intenso y secado final",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta tu horno a 250 °C durante 45 minutos con la Baking Steel (o piedra gruesa) en el centro y una bandeja con rocas volcánicas debajo. Desliza las piezas con el papel directamente sobre el acero ardiente, vierte 180 ml de agua hirviendo abajo y hornea 12 minutos con vapor.",
+        "Pasados 12 minutos, retira el papel de debajo de las piezas (ya habrán cuajado), abre la puerta un segundo para soltar el vapor, baja a 225 °C y termina 10–12 minutos más hasta lograr una corteza dorada muy fina y sonora. Deja enfriar 40 minutos en rejilla antes de abrir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer pan de cristal amasando a mano sin amasadora?",
+      "answer": "Sí, mediante autólisis de 1 hora al 70% de agua y 4 o 5 series de amasado francés (Bertinet) intercalando el resto del agua con reposos de 10 minutos entre cada tanda, aunque requiere bastante destreza con masas húmedas."
+    },
+    {
+      "question": "¿Por qué mi pan de cristal salió con miga húmeda y sin agujeros grandes?",
+      "answer": "Suele ocurrir por tres motivos: usar una harina con poca fuerza que no retuvo el agua, desgasificar la masa al cortarla tras la fermentación, o falta de golpe de calor inicial en la base (hornear sobre bandeja fina fría en lugar de acero o piedra precalentada)."
+    },
+    {
+      "question": "¿Se puede hacer pan de cristal 100% con masa madre?",
+      "answer": "Sí, sustituyendo la levadura por un 20% (100 g) de masa madre muy activa al 100% de hidratación (descontando 50 g de harina y 50 g de agua de la fórmula total). Vigila bien que la acidez no degrade el gluten antes del horneado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 168,
+  "slug": "receta-brioche-frances-mantequilla-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Brioche Francés Clásico con Mantequilla: Técnica en Frío y Membrana",
+  "metaDescription": "Secretos de obrador para incorporar un 40%–50% de mantequilla fría sin cortar la masa, fermentación nocturna y horneado dorado a 94 °C internos.",
+  "primaryKeyword": "receta brioche frances casero",
+  "secondaryKeywords": [
+    "como integrar mantequilla en brioche",
+    "brioche larga fermentacion frio"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta brioche frances casero",
+  "amazonBrandsModels": [
+    "KitchenAid Artisan 5KSM175PS",
+    "Caputo Manitoba Oro"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Bollería Fermentada / Brioche Francés",
+    "hydrationOrCapacity": "50% huevo + 15% leche + 45% mantequilla",
+    "flourOrPower": "Harina de gran fuerza (W 340–380, >14% prot.)",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "28 - 35 min a 175 °C (94 °C internos)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1407,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir un brioche francés clásico con miga filante y que no se corte, debes amasar primero harina de gran fuerza (W 350+), huevos fríos, leche, azúcar y levadura hasta superar la prueba de la membrana; solo entonces incorpora un 45% de mantequilla fría en dados (a 12–14 °C) poco a poco sin superar los 25 °C de temperatura de masa, fermenta en frío toda la noche y hornea a 175 °C hasta 94 °C internos.",
+  "products": [
+    {
+      "name": "Caputo Manitoba Oro — Harina italiana de gran fuerza (14,5% proteína)",
+      "badge": "🌾 Imprescindible para Brioche",
+      "bestFor": "Soportar cargas altas de mantequilla (45%–50%) y huevo sin perder estructura",
+      "categorySpec": "Harina Tipo 0 de gran fuerza W 370–390",
+      "capacityOrSize": "Paquetes de 1 kg (packs de 2 o 5 kg en Amazon)",
+      "powerOrMaterial": "Trigo blando seleccionado de alta elasticidad",
+      "priceRange": "4€ - 6€ / kg",
+      "keySpecs": [
+        "Fuerza W 370–390 y ~14,5% de proteína",
+        "Elasticidad P/L equilibrada (~0,50–0,60)",
+        "Absorbe líquidos y grasas pesadas sin deshacerse",
+        "Ideal para brioche, roscón de reyes y panettone"
+      ],
+      "pros": [
+        "Desarrolla una membrana fina y resistente en menos tiempo",
+        "Mantiene el volumen del brioche alto tras fermentar 14 horas en nevera",
+        "Muy fácil de conseguir en Amazon con envío rápido"
+      ],
+      "cons": [
+        "Demasiado tenaz si se usa al 100% para pan rústico de corteza fina",
+        "Precio por kilo superior a la harina de fuerza estándar"
+      ],
+      "analysis": "Intentar hacer un brioche con un 45% o 50% de mantequilla usando harina panadera normal (11% de proteína) termina casi siempre en una masa grasienta, pesada y incapaz de sostener su propio peso en el horno. La Caputo Manitoba Oro aporta la red proteica de alta tenacidad necesaria para envolver los glóbulos de grasa y lograr esa miga que se deshilacha en hebras largas al abrir el bollo.",
+      "queryES": "Caputo Manitoba Oro harina fuerza",
+      "queryUS": "Caputo Manitoba Oro flour"
+    },
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — Amasadora planetaria para masas enriquecidas",
+      "badge": "⚙️ Precisión en Amasado Largo",
+      "bestFor": "Integrar mantequilla en dados durante 15 minutos sin fatiga manual",
+      "categorySpec": "Transmisión directa metálica con bol de 4,8 L",
+      "capacityOrSize": "4,8 litros (óptimo para 500–600 g de harina en brioche)",
+      "powerOrMaterial": "300 W transmisión directa / Cuerpo zinc fundido",
+      "priceRange": "490€ - 620€",
+      "keySpecs": [
+        "Movimiento planetario de 59 puntos de contacto",
+        "Gancho amasador en C recubierto de nailon",
+        "Cabezal estable para masas blandas y pegajosas",
+        "10 velocidades con arranque lento"
+      ],
+      "pros": [
+        "La masa blanda del brioche es su terreno natural (no sobrecarga el motor)",
+        "Control muy fino de la velocidad baja para emulsionar la mantequilla",
+        "Bol de acero inoxidable fácil de enfriar si la cocina está cálida"
+      ],
+      "cons": [
+        "En tandas de 500 g de harina, al principio la masa se pega al fondo y requiere rasqueta",
+        "Precio elevado frente a opciones como Bosch MUM5"
+      ],
+      "analysis": "Aunque las masas de pan muy secas ponen a prueba a cualquier planetaria de cabezal basculante, el brioche francés es una masa blanda y elástica donde la KitchenAid Artisan 5KSM175PS brilla. Su velocidad 2 mantiene una cadencia constante ideal para emulsionar la mantequilla cubo a cubo sin generar calor excesivo por fricción.",
+      "queryES": "KitchenAid Artisan 5KSM175PS amasadora",
+      "queryUS": "KitchenAid Artisan stand mixer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de obrador para 2 brioches de molde (o 12 bollos)",
+      "level": 2,
+      "paragraphs": [
+        "Esta fórmula sigue el estándar clásico francés ('brioche demi-mousseline' con 45% de mantequilla sobre el peso de la harina). Al no llevar agua libre —toda la hidratación procede de los huevos y un pequeño porcentaje de leche entera fría—, obtenemos una miga extraordinariamente tierna, amarilla y aromática que aguanta varios días fresca.",
+        "Usa levadura seca instantánea osmotolerante (como Saf-Instant Oro) o levadura fresca prensada en dosis ligeramente más alta que en un pan magro, ya que el azúcar (12%) y la grasa ralentizan la actividad de las levaduras."
+      ],
+      "table": {
+        "caption": "Fórmula de brioche francés clásico (base 500 g de harina de gran fuerza)",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "Porcentaje panadero",
+          "Temperatura recomendada"
+        ],
+        "rows": [
+          [
+            "Harina de gran fuerza (Manitoba / W 350+)",
+            "500 g",
+            "100%",
+            "Ambiente o ligeramente fría (18–20 °C)"
+          ],
+          [
+            "Huevos enteros batidos (~5 huevos M)",
+            "250 g",
+            "50%",
+            "Recién sacados de nevera (4–6 °C)"
+          ],
+          [
+            "Leche entera",
+            "75 g",
+            "15%",
+            "Fría de nevera (4–6 °C)"
+          ],
+          [
+            "Azúcar blanco fino",
+            "60 g",
+            "12%",
+            "Ambiente"
+          ],
+          [
+            "Sal marina fina",
+            "10 g",
+            "2%",
+            "Ambiente"
+          ],
+          [
+            "Levadura fresca (o 7 g seca instantánea)",
+            "20 g",
+            "4% (1,4% seca)",
+            "Fría / ambiente"
+          ],
+          [
+            "Mantequilla 82% M.G. en dados",
+            "225 g",
+            "45%",
+            "Plástica pero fría (12–14 °C, no derretida)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Primera fase: desarrollar el gluten ANTES de añadir la mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo al preparar brioche es echar la mantequilla desde el minuto uno junto con la harina. La grasa recubre las partículas proteicas de la harina formando una película hidrófoba que impide que se hidraten y se enlacen entre sí, dando como resultado un bizcocho denso en lugar de un pan elástico.",
+        "Mezcla primero la harina, los huevos fríos, la leche fría, el azúcar, la sal y la levadura a velocidad baja (1–2) durante 3 minutos hasta integrar. Sube a velocidad media-baja durante 6–8 minutos hasta que la masa se despegue de las paredes del bol, forme una bola brillante y supere la prueba de la membrana: al estirar un trozo con los dedos húmedos, debe formarse una tela fina traslúcida sin romperse."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si en verano tu cocina supera los 25 °C, mete el bol con la masa 15 minutos al congelador antes de empezar a añadir la mantequilla. Si la masa supera los 26 °C, la mantequilla se fundirá en aceite y destruirá la emulsión."
+      }
+    },
+    {
+      "heading": "Cómo incorporar la mantequilla fría sin cortar la emulsión",
+      "level": 2,
+      "paragraphs": [
+        "Corta los 225 g de mantequilla en dados de 1,5 cm; debe ceder ligeramente al apretar con el dedo pero seguir fría y firme (12–14 °C), nunca pomada líquida ni dura como una piedra de nevera. Con la amasadora a velocidad baja-media, añade dos o tres dados de mantequilla.",
+        "Espera a que esos dados se absorban casi por completo en la masa antes de echar los siguientes (tardarás unos 6 a 8 minutos en total para los 225 g). Al principio parecerá que la masa resbala y se deshace en jirones; no subas demasiado la velocidad ni añadas harina. Sigue amasando otros 3–4 minutos tras el último dado hasta que la masa vuelva a sonar 'plac-plac' contra el bol, quede completamente lisa, satinada y se despegue limpia."
+      ]
+    },
+    {
+      "heading": "Fermentación en bloque, retardo en frío y formado sin tensión excesiva",
+      "level": 2,
+      "paragraphs": [
+        "Deja reposar la masa tapada 45–60 minutos a temperatura ambiente (23–24 °C) hasta que arranque ligeramente la fermentación, haz un pliegue suave, aplástala formando un rectángulo envuelto en film y llévala a la nevera a 4 °C entre 10 y 16 horas.",
+        "Este frío nocturno cumple una doble misión: multiplica los aromas lácteos y fermentativos y solidifica la mantequilla dentro de la masa, transformando una masa blanda y pegajosa en una plastilina fría facilísima de dividir, bolear o trenzar sin necesidad de añadir harina extra en la mesa."
+      ],
+      "bullets": [
+        "Divide la masa fría de la nevera rápidamente en porciones iguales (por ejemplo 3 bolas de 190 g por cada molde de plumcake).",
+        "Bolea con suavidad y colócalas en el molde engrasado con mantequilla.",
+        "Fermenta tapado a 25–27 °C durante 90–120 minutos hasta que duplique volumen y al presionar suavemente con un dedo la huella vuelva muy despacio."
+      ]
+    },
+    {
+      "heading": "Pincelado, horneado a 175 °C y punto exacto a 94 °C internos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de hornear, pincela con delicadeza la superficie usando huevo batido con una pizca de sal y una cucharada de leche (sin encharcar los bordes del molde para que no se pegue). Si quieres el aspecto clásico de pastelería francesa, deja secar el primer pincelado 5 minutos y aplica una segunda capa fina.",
+        "Hornea en horno precalentado a 175 °C (calor arriba y abajo, sin ventilador) durante 28 a 34 minutos para piezas grandes en molde (15–18 minutos para bollos individuales). Como el azúcar y el huevo oscurecen rápido, si ves que la cúpula toma demasiado color a los 20 minutos, cubre suavemente con papel de aluminio. Retira del horno cuando el centro marque 93–94 °C en un termómetro de sonda, desmolda a los 5 minutos y enfría por completo sobre rejilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi masa de brioche quedó líquida o grasienta al añadir la mantequilla?",
+      "answer": "Ocurre por dos motivos: o bien la masa se calentó por encima de 26 °C durante el amasado y fundió la mantequilla, o no desarrollaste suficiente gluten antes de añadirla. Mete la masa en el frigorífico 30 minutos para enfriar la grasa y retoma el amasado despacio."
+    },
+    {
+      "question": "¿Puedo hacer brioche sin amasadora eléctrica?",
+      "answer": "Sí, pero es exigente físicamente. Tendrás que alternar tandas cortas de amasado francés (Bertinet) de 4 minutos con reposos de 10 minutos en nevera para que la masa no se caliente con el calor de tus manos al integrar la mantequilla."
+    },
+    {
+      "question": "¿Cuánto aguanta fresco el brioche casero?",
+      "answer": "Bien envuelto en bolsa hermética o panera cerrada una vez frío, se mantiene tierno entre 4 y 5 días gracias al alto contenido en grasa y huevo. También congela de maravilla ya rebanado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 82,
+  "slug": "por-que-pan-no-abre-grena-revienta-lados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Por Qué mi Pan No Abre por la Greña y Revienta por los Lados o Abajo",
+  "metaDescription": "Identifica si el fallo viene de un greñado poco profundo, falta de vapor en los primeros 10 minutos o tensión mal sellada en la costura inferior.",
+  "primaryKeyword": "por que el pan revienta por los lados",
+  "secondaryKeywords": [
+    "pan no abre por la grena",
+    "falta vapor o corte superficial"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: por que el pan revienta por los lados",
+  "amazonBrandsModels": [
+    "Wire Monkey UFO Lame Madera",
+    "Lodge Combo Cooker LCC3"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Diagnóstico de greña y expansión",
+    "hydrationOrCapacity": "Corte en 30-45° y vapor 15 min",
+    "flourOrPower": "Horneado inicial 240-250 °C",
+    "skillLevel": "Intermedio",
+    "bakingTime": "Primeros 12 min de horno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1358,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un pan no abre por la greña y revienta por los lados o la base, el gas interno busca la vía de menor resistencia porque la corteza superior se selló demasiado rápido o el corte fue superficial. Se corrige generando vapor denso en los primeros 12 minutos, greñando a 1 cm de profundidad con ángulo de 35° y sellando bien la costura inferior.",
+  "products": [
+    {
+      "name": "Wire Monkey UFO Lame Madera — Precisión de corte en ángulo sin enganches",
+      "badge": "🏆 Mejor control de greña",
+      "bestFor": "Lograr cortes limpios en ángulo de 30-45° sin arrastrar la piel de la masa",
+      "categorySpec": "Cuchilla greñadora circular de nogal",
+      "capacityOrSize": "5 cm diámetro / Cuchillas doble filo estándar",
+      "powerOrMaterial": "Madera de nogal + latón",
+      "priceRange": "28 € - 36 €",
+      "keySpecs": [
+        "Diseño compacto que acerca los dedos al punto exacto de corte",
+        "Compatible con cualquier cuchilla de afeitar doble filo estándar",
+        "Permite guardar la cuchilla oculta dentro del disco por seguridad",
+        "Ligera curvatura natural de la hoja al montar"
+      ],
+      "pros": [
+        "Mucho más preciso en batards curvos que un cuchillo de cocina o mango largo",
+        "Inclina la hoja a 35-45° de forma natural para sacar oreja",
+        "Cuchillas económicas reemplazables cuando pierden filo"
+      ],
+      "cons": [
+        "Exige secar bien tras lavar para no hinchar la madera",
+        "Precio superior a una cuchilla plástica básica"
+      ],
+      "analysis": "Un cuchillo de cocina, por afilado que esté, suele aplastar y desgarrar la masa en lugar de abrir una incisión limpia. La Wire Monkey UFO permite apoyar la muñeca con seguridad y trazar un corte decidido de 8-12 mm de profundidad en ángulo inclinado, guiando la expansión hacia arriba en lugar de hacia los laterales.",
+      "queryES": "Wire Monkey UFO Lame panaderia",
+      "queryUS": "Wire Monkey UFO Bread Lame"
+    },
+    {
+      "name": "Lodge Combo Cooker LCC3 — Vapor atrapado para evitar sellado prematuro",
+      "badge": "💨 Vapor garantizado",
+      "bestFor": "Evitar que la cúpula se endurezca antes de que el pan termine de crecer",
+      "categorySpec": "Olla 2 en 1 de hierro fundido",
+      "capacityOrSize": "26 cm / 3,0 litros",
+      "powerOrMaterial": "Hierro fundido pre-curado",
+      "priceRange": "75 € - 105 €",
+      "keySpecs": [
+        "Encierra el propio vapor de la masa durante los primeros 20 minutos",
+        "Base baja para greñar y tapar sin riesgo de quemaduras",
+        "Inercia térmica de 5,6 kg para empuje vertical potente",
+        "Compatible con todo tipo de hornos domésticos"
+      ],
+      "pros": [
+        "Elimina el problema de los hornos domésticos que expulsan el vapor",
+        "Mantiene la piel de la greña húmeda y elástica durante toda la expansión",
+        "Cero fugas por los bordes si el formado tiene buena tensión"
+      ],
+      "cons": [
+        "Peso elevado de 5,6 kg al manipular caliente",
+        "Limita el tamaño de la pieza a 26 cm de diámetro"
+      ],
+      "analysis": "Si tu pan revienta por los lados horneando sobre bandeja abierta, el culpable casi siempre es la sequedad del horno doméstico ventilado. Al pasar a una campana cerrada como la Lodge Combo Cooker LCC3, el vapor retenido mantiene la greña blanda el tiempo suficiente para que el gas empuje hacia arriba.",
+      "queryES": "Lodge Combo Cooker LCC3",
+      "queryUS": "Lodge Cast Iron Combo Cooker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el pan busca escapar por los laterales o la base",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros 10 a 12 minutos dentro del horno —la fase llamada oven spring o empuje inicial—, las levaduras aceleran su actividad antes de morir a los 55 °C, mientras el agua y el etanol internos se transforman en vapor expandiendo las burbujas de la miga. La masa necesita duplicar prácticamente su volumen en ese breve lapso.",
+        "La greña existe para darle a esa presión interna una válvula de escape controlada en la parte superior. Si por cualquier motivo la piel del corte se seca y coagula antes de tiempo, o si el corte no atravesó la capa externa tensa, la presión acumulada busca el punto más débil del pan: casi siempre el ángulo inferior donde la corteza tarda más en formarse o una costura mal sellada en el formado."
+      ]
+    },
+    {
+      "heading": "Tabla de diagnóstico: dónde revienta tu pan y cuál es la causa",
+      "level": 2,
+      "paragraphs": [
+        "Observar exactamente por dónde ha reventado la hogaza tras sacarla del horno te da la pista definitiva para corregirlo en la siguiente hornada."
+      ],
+      "table": {
+        "caption": "Mapa de síntomas de reventón lateral o inferior y su solución",
+        "headers": [
+          "Síntoma visible en el pan",
+          "Causa probable",
+          "Ajuste técnico necesario"
+        ],
+        "rows": [
+          [
+            "La greña apenas abre (queda cicatriz estrecha) y revienta un lateral",
+            "Falta de vapor inicial: la corteza superior se selló en los primeros 3 minutos",
+            "Hornear en olla tapada o usar bandeja con lava/agua hirviendo y apagar ventilador"
+          ],
+          [
+            "Revienta justo por la base creando un «pie» o faldón ancho",
+            "Costura inferior mal pellizcada en el formado o masa poco fermentada (subfermentada)",
+            "Sellar bien el cierre tras meter al banneton y alargar 30-45 min el levado"
+          ],
+          [
+            "La greña abre en zigzag o se desgarra sin oreja",
+            "Corte demasiado superficial (<5 mm) o cuchilla roma/vertical en vez de inclinada",
+            "Cortar de una pasada firme a 1 cm de profundidad con ángulo de 30-45°"
+          ],
+          [
+            "Explota de forma caótica por varios lados con miga densa abajo",
+            "Masa fría poco fermentada (subfermentación severa) con mucha fuerza residual",
+            "Completar la fermentación en bloque hasta ver +50-75 % de volumen antes de formar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Los 4 culpables más frecuentes y cómo corregirlos uno a uno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la falta de vapor y un corte tímido son los sospechosos habituales, muchas veces se combinan errores previos ocurridos horas antes de encender el horno. Revisa estos cuatro puntos en orden:"
+      ],
+      "bullets": [
+        "Falta de vapor en horno abierto: los hornos modernos con ventilador expulsan la humedad hacia fuera. Apaga la función aire/convección los primeros 15 minutos, pon solo calor arriba y abajo y genera vapor real o usa olla.",
+        "Corte demasiado tímido: por miedo a desinflar la masa, muchos principiantes apenas arañan la superficie (2-3 mm). Una hogaza de masa madre fría aguanta perfectamente un corte decidido de 8 a 12 mm de profundidad.",
+        "Exceso de harina seca en la costura inferior: al formar el batard o la boule, si atrapas harina cruda entre los pliegues del cierre, la masa no se pega y se abrirá por abajo en el horno.",
+        "Subfermentación: una masa a la que le faltó tiempo de fermentado conserva demasiados azúcares y fuerza de empuje descontrolado; tiende a explotar por la base en forma de volcán."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si horneas sobre piedra o acero sin olla, pulveriza agua sobre la masa justo antes de cerrarle la puerta y apaga el ventilador del horno los primeros 15 minutos. Si el aire circula, seca la greña antes de que el pan suba."
+      }
+    },
+    {
+      "heading": "Cómo greñar correctamente según el tipo de masa",
+      "level": 2,
+      "paragraphs": [
+        "No todas las masas se cortan igual. Una masa fría recién sacada de la nevera (4-6 °C) tras una fermentación nocturna presenta una piel firme y fácil de cortar con la cuchilla inclinada a 35° respecto a la superficie, buscando esa clásica «oreja» levantada.",
+        "Por el contrario, si fermentas a temperatura ambiente y la masa está tibia o muy hidratada (>78 %), el corte inclinado suele pegarse sobre sí mismo. En ese escenario funciona mejor un corte más vertical (75-80°), rápido y limpio, o meter el banneton 20 minutos en el congelador antes de volcar para endurecer ligeramente la piel exterior."
+      ]
+    },
+    {
+      "heading": "Relación entre exceso de calor inferior y grietas en la suela",
+      "level": 2,
+      "paragraphs": [
+        "A veces la greña superior está bien hecha y hay vapor suficiente, pero el pan sigue rajándose por la línea del suelo. Esto ocurre cuando la piedra de hornear o la base del horno está demasiado fría respecto al techo (la base tarda en sellar y cede ante la presión) o, al revés, cuando apoyas la masa directamente sobre una resistencia inferior encendida al máximo que cuece el centro demasiado rápido.",
+        "Precalentar correctamente la superficie de cocción durante 45 minutos y situar la bandeja o cocotte en el tercio medio-bajo equilibra el empuje térmico desde el primer minuto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi pan en olla de hierro también revienta por los lados?",
+      "answer": "Si ocurre dentro de una olla tapada (donde sí hay vapor), las causas suelen ser dos: o la masa estaba subfermentada y explotó con fuerza excesiva, o la costura inferior quedó mal sellada y la greña superior fue demasiado superficial."
+    },
+    {
+      "question": "¿A qué profundidad debo hacer la greña?",
+      "answer": "Entre 8 y 12 milímetros (alrededor de 1 cm) en una hogaza estándar de 800-900 g, manteniendo la cuchilla inclinada unos 30-45 grados para que la solapa pueda levantarse."
+    },
+    {
+      "question": "¿Ayuda enfriar la masa en la nevera antes de greñar?",
+      "answer": "Muchísimo. Pasar la masa formada de 4 °C directamente a la olla o piedra hace que mantenga su forma rígida mientras haces un corte limpio y sin desgarros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

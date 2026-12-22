@@ -1,0 +1,210 @@
+{
+  "id": 230,
+  "slug": "receta-pan-gallego-artesanal-mona-alta-hidratacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Pan Gallego Artesanal con Moña: Fórmula de Alta Hidratación y Formado",
+  "metaDescription": "Prepara en casa un auténtico pan gallego de corteza crujiente y miga alveolada combinando harina panificable, agua al 80%, masa madre y horneado prolongado.",
+  "primaryKeyword": "receta pan gallego artesanal casero",
+  "secondaryKeywords": [
+    "como formar bola con mona pan gallego",
+    "corteza gruesa miga humeda pan gallego"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: receta pan gallego artesanal casero",
+  "amazonBrandsModels": [
+    "Lodge Double Dutch Oven L8DD3",
+    "Emile Henry Bread Cloche"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Pan Gallego IGP / Artesanal",
+    "hydrationOrCapacity": "78% – 82% hidratación",
+    "flourOrPower": "Trigo panificable + trigo país/espelta",
+    "skillLevel": "Intermedio / Avanzado",
+    "bakingTime": "50 – 55 min de cocción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan gallego auténtico se distingue por su hidratación cercana al 80%, una mezcla de harina panificable con un 15–25% de trigo gallego (o espelta/T80), fermentación con masa madre y una cocción prolongada que genera una corteza oscura, gruesa y crujiente junto a una miga crema muy húmeda, elástica y con grandes alveolos irregulares.",
+  "products": [
+    {
+      "name": "Lodge Double Dutch Oven L8DD3 — Olla de Hierro Fundido 4,7 L",
+      "badge": "🏆 Mejor Vapor y Corteza Gruesa",
+      "bestFor": "Reproducir el calor radiante y el vapor denso de un horno de leña gallego",
+      "categorySpec": "Olla de hierro fundido con tapa-sartén",
+      "capacityOrSize": "4,7 litros | 26 cm de diámetro",
+      "powerOrMaterial": "Hierro fundido precurado de alta inercia",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Tapa profunda que deja espacio para que crezca la moña superior",
+        "Retención térmica extrema para cocciones de 50–55 minutos",
+        "Base estable apta para cargar hogazas blandas al 80%",
+        "Asas laterales cómodas para guantes térmicos"
+      ],
+      "pros": [
+        "Sella el vapor propio de la masa hidratada al 80% con total eficacia",
+        "Permite destapar a los 22 minutos y lograr una corteza gruesa y tostada",
+        "Durabilidad prácticamente infinita"
+      ],
+      "cons": [
+        "Peso considerable al manipularla a 250 °C",
+        "La altura total es algo justa si la moña sube muchísimo"
+      ],
+      "analysis": "Un pan gallego al 80% de hidratación necesita un golpe de calor inicial brutal para no desparramarse hacia los lados y formar esa miga húmeda con grandes cavidades. La Lodge Double Dutch Oven L8DD3 concentra la radiación infrarroja del hierro sobre la masa y retiene todo el vapor que libera el agua abundante de la fórmula, logrando en un horno doméstico de cocina una corteza crujiente y un alveolado brillante difíciles de conseguir en bandeja abierta.",
+      "queryES": "Lodge Double Dutch Oven L8DD3",
+      "queryUS": "Lodge 5 Quart Double Dutch Oven"
+    },
+    {
+      "name": "Emile Henry Bread Cloche — Campana Cerámica para Hogazas Rústicas",
+      "badge": "🏺 Alternativa Ligera de Cerámica",
+      "bestFor": "Quienes prefieren manipular una campana más ligera con estética de obrador",
+      "categorySpec": "Horno cloche de cerámica refractaria",
+      "capacityOrSize": "Base 28,5 cm | Tapa abovedada alta",
+      "powerOrMaterial": "Cerámica vitrificada Flame® resistente hasta 270 °C",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Cúpula alta diseñada específicamente para bolas con moña",
+        "Pesa casi la mitad que una olla de hierro fundido",
+        "Base plana con estrías que facilita el despegado",
+        "Apta para lavavajillas y resistente a choques térmicos moderados"
+      ],
+      "pros": [
+        "Muy cómoda de levantar al destapar a mitad de cocción",
+        "Su bóveda alta nunca aplasta la moña ni la oreja del pan",
+        "Distribuye un calor suave que evita quemar la base"
+      ],
+      "cons": [
+        "Precio superior al de una olla de hierro fundido",
+        "Requiere cuidado frente a golpes en la encimera"
+      ],
+      "analysis": "Si hay un pan que agradece la cúpula alta de la Emile Henry Bread Cloche es la clásica bola gallega con moña. Su bóveda abovedada deja espacio vertical de sobra para que el nudo superior se expanda hacia arriba sin rozar el techo, mientras que la cerámica refractaria regula la humedad interna generando una corteza fina al principio que luego se tuesta gruesa y crujiente al retirar la campana.",
+      "queryES": "Emile Henry Bread Cloche pan",
+      "queryUS": "Emile Henry Bread Cloche"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de pan gallego al 80% de hidratación (1 hogaza de 950 g)",
+      "level": 2,
+      "paragraphs": [
+        "Tradicionalmente se utiliza harina de trigo del país (variedades como Callobre o Caaveiro), de fuerza media pero con un sabor dulce y cereal inconfundible. Si no dispones de trigo gallego molido a la piedra, la mejor aproximación técnica es combinar un 80% de harina panificable blanca de fuerza media (W 200–240) con un 20% de harina T80 o espelta semi-integral."
+      ],
+      "table": {
+        "caption": "Fórmula en gramos y porcentaje panadero para una bola gallega",
+        "headers": [
+          "Ingrediente",
+          "Peso (g)",
+          "Porcentaje panadero",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Harina panificable (11,5–12% prot.)",
+            "400 g",
+            "80%",
+            "Aporta elasticidad para retener agua"
+          ],
+          [
+            "Harina trigo gallego / T80 / espelta",
+            "100 g",
+            "20%",
+            "Sabor rústico y color crema en miga"
+          ],
+          [
+            "Agua (en dos tiempos: 360 g + 40 g)",
+            "400 g",
+            "80%",
+            "Reserva el último 8% para el bassinage"
+          ],
+          [
+            "Masa madre activa (100% hidr.)",
+            "100 g",
+            "20%",
+            "Refrescada 4–5 h antes"
+          ],
+          [
+            "Levadura fresca (opcional apoyo)",
+            "1 g",
+            "0,2%",
+            "Opcional en inviernos fríos"
+          ],
+          [
+            "Sal marina fina",
+            "10 g",
+            "2%",
+            "Añadir junto al agua de reserva"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Autólisis y bassinage: el secreto para domar el 80% de agua",
+      "level": 2,
+      "paragraphs": [
+        "Echar todo el agua de golpe sobre una harina española estándar suele provocar una sopa inmanejable. La técnica profesional del bassinage consiste en mezclar primero las harinas con 360 g de agua (72% de hidratación) y dejar reposar en autólisis durante 45 a 60 minutos para que el gluten se forme sin resistencia.",
+        "Pasado ese tiempo, añade la masa madre y amasa 3 minutos. Incorpora entonces la sal y los 40 g de agua restantes poco a poco, dejando que la masa absorba cada chorrito antes de añadir el siguiente. Verás cómo la masa pasa de deshacerse a quedar brillante, sedosa y muy elástica, despegándose del bol con unos minutos de amasado francés o en máquina."
+      ],
+      "callout": {
+        "label": "Dato de Obrador",
+        "text": "Si tu harina no es muy fuerte y notas que tras la autólisis ya está al límite, quédate en 380 g de agua total (76%). Más vale una masa tensa al 76% que un charco sin estructura al 80%."
+      }
+    },
+    {
+      "heading": "Fermentación en bloque con pliegues y formado de la moña",
+      "level": 2,
+      "paragraphs": [
+        "Traslada la masa a una cubeta ligeramente aceitada a 24–25 °C y realiza 3 series de pliegues (stretch & fold o coil folds) separadas por 35 minutos. Deja terminar la fermentación en bloque hasta que aumente un 60–70% su volumen y aparezcan burbujas en los bordes (unas 3,5 a 4 horas en total)."
+      ],
+      "bullets": [
+        "Para la bola tradicional con moña: vuelca la masa sobre la mesa con harina, forma una bola suave llevando los bordes al centro y deja reposar 15 minutos.",
+        "Toma aproximadamente un 15% de la masa (o estira un extremo lateral al bolear), forma una bolita pequeña o un pellizco alargado y colócalo encima del centro presionando suavemente con los nudillos húmedos para que se suelde.",
+        "Otra técnica clásica es formar un bolo alargado, retorcer un tercio de la masa sobre sí mismo creando un nudo superior y dejarlo reposar en banneton con el nudo hacia abajo (al volcarlo quedará arriba)."
+      ]
+    },
+    {
+      "heading": "Fermentación final y horneado largo en olla o piedra",
+      "level": 2,
+      "paragraphs": [
+        "Puedes hornear el pan el mismo día tras 75–90 minutos de segunda fermentación a temperatura ambiente, o meter el banneton en la nevera a 4 °C durante 12 a 15 horas para potenciar el aroma ácido-láctico y facilitar el volcado de una masa tan blanda.",
+        "Precalienta el horno y la olla de hierro fundido a 250 °C durante al menos 45 minutos. Vuelca la pieza sobre un bread sling o papel de horno (sin necesidad de greñar si lleva moña tradicional, ya que abrirá de forma natural por la unión del nudo), introduce en la olla, tapa y hornea 22 minutos a 245 °C. Pasado ese tiempo, retira la tapa, baja el horno a 210 °C y hornea otros 28 a 32 minutos hasta lograr una corteza castaño oscuro y un sonido hueco firme al golpear la base."
+      ]
+    },
+    {
+      "heading": "Reposo en rejilla para estabilizar la miga gelatinizada",
+      "level": 2,
+      "paragraphs": [
+        "Una hogaza con un 80% de hidratación guarda una enorme cantidad de vapor interno al salir del horno. Si la cortas caliente o templada, ese vapor escapa de golpe y la miga se queda pegajosa y apelmazada en el cuchillo.",
+        "Déjala enfriar sobre una rejilla metálica en un lugar seco durante un mínimo de 3 horas (idealmente 4 horas). Escucharás cómo la corteza cruje y se agrieta levemente al contraerse, mientras la miga termina de asentarse en esa textura elástica, brillante y jugosa que permite conservar el pan tierno durante cinco días envuelto en un paño de lino."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio hacer la moña o puedo greñar con cuchilla?",
+      "answer": "La moña es la seña estética tradicional de las bolas gallegas y actúa como punto natural de ruptura para el vapor. Si prefieres hacer un batard ovalado o una boule greñada con cuchilla a 45°, el sabor y la miga serán igualmente auténticos."
+    },
+    {
+      "question": "¿Por qué mi pan gallego sale ancho y con poca altura?",
+      "answer": "En masas al 80% de hidratación suele deberse a dos causas: pasarse de fermentación en bloque (el gluten se debilita) o no haber generado suficiente tensión con los pliegues iniciales. Reduce un 5% el agua en el siguiente intento o aplica un cuarto pliegue."
+    },
+    {
+      "question": "¿Puedo hacerlo solo con levadura de panadero si no tengo masa madre?",
+      "answer": "Sí, prepara un prefermento tipo poolish la noche anterior con 100 g de harina, 100 g de agua y una pizca minúscula (0,5 g) de levadura seca. Al día siguiente úsalo en lugar de los 100 g de masa madre más 2 g de levadura extra en la masa final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

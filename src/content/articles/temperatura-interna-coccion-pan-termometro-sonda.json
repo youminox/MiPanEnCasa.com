@@ -1,0 +1,192 @@
+{
+  "id": 42,
+  "slug": "temperatura-interna-coccion-pan-termometro-sonda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-ollas-y-coccion",
+  "title": "Temperatura Interna del Pan con Termómetro Sonda: Tabla Exacta por Tipo",
+  "metaDescription": "Deja de adivinar dando golpes en la base: tabla exacta de grados internos (88–94 °C en brioche frente a 98–99 °C en hogazas de masa madre y centeno).",
+  "primaryKeyword": "temperatura interna coccion pan termometro",
+  "secondaryKeywords": [
+    "a cuantos grados esta hecho el pan",
+    "96 98 grados miga pan"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: temperatura interna coccion pan termometro",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "Thermapen ONE"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Control de Cocción",
+    "hydrationOrCapacity": "88 °C – 99 °C internos",
+    "flourOrPower": "Sonda lectura rápida",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "2 – 3 seg de medición"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pan está completamente cocido por dentro cuando su centro geométrico alcanza entre 88 °C y 99 °C según la receta: los panes enriquecidos y brioches se retiran a 88–93 °C para mantener ternura, el pan blanco diario a 94–95 °C, y las hogazas de masa madre de alta hidratación o con centeno entre 97 °C y 99 °C para evitar una miga gomosa.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro digital de lectura instantánea",
+      "badge": "🌡️ Mejor relación calidad-precio",
+      "bestFor": "Comprobar en 2 segundos la temperatura del corazón del pan, del agua del amasado y del centro de la masa tras fermentar.",
+      "categorySpec": "Termómetro sonda plegable impermeable",
+      "capacityOrSize": "Rango -50 °C a 300 °C · Lectura 2-3 s",
+      "powerOrMaterial": "Punta fina de acero inoxidable · Pantalla giratoria",
+      "priceRange": "22 € – 29 €",
+      "keySpecs": [
+        "Punta cónica fina que apenas deja marca al pinchar la base de la hogaza",
+        "Precisión de ±0,5 °C",
+        "Función de bloqueo de lectura (Hold) para leer fuera del horno"
+      ],
+      "pros": [
+        "Económico, rápido y resistente a salpicaduras (IP65)",
+        "La pantalla rota 180° según la mano con la que pinches el pan"
+      ],
+      "cons": [
+        "Tarda un segundo más que un Thermapen profesional"
+      ],
+      "analysis": "El método tradicional de dar golpecitos en la base del pan falla con frecuencia en hogazas de alta hidratación o en panes con mucha mantequilla. El ThermoPro TP19H elimina todas las dudas por menos de 30 euros: pinchas desde un lateral o desde la base hasta el centro exacto de la miga y en dos segundos sabes si le faltan cinco minutos de horno o si ya está en sus 97 °C.",
+      "queryES": "ThermoPro TP19H termometro",
+      "queryUS": "ThermoPro TP19H Digital Thermometer"
+    },
+    {
+      "name": "Thermapen ONE — Termómetro profesional de obrador en 1 segundo",
+      "badge": "⚡ Precisión absoluta",
+      "bestFor": "Panaderos exigentes que buscan lectura en 1 segundo real con calibración certificada de por vida.",
+      "categorySpec": "Termómetro termopar de grado laboratorio",
+      "capacityOrSize": "Lectura en 1 segundo · ±0,3 °C",
+      "powerOrMaterial": "Carcasa antimicrobiana impermeable · Sonda plegable",
+      "priceRange": "85 € – 105 €",
+      "keySpecs": [
+        "Respuesta térmica de 1 segundo real al insertar la sonda",
+        "Precisión de ±0,3 °C con certificado individual de calibración",
+        "Pila AAA estándar con autonomía de hasta 2.000 horas"
+      ],
+      "pros": [
+        "Casi instantáneo: evita tener la puerta del horno abierta más de 3 segundos",
+        "Construcción británica muy robusta para uso intensivo diario"
+      ],
+      "cons": [
+        "Precio muy superior al de sondas domésticas como ThermoPro"
+      ],
+      "analysis": "Cuando horneas panes enriquecidos como panettone o brioche, pasarse de 92 °C a 96 °C en tres minutos convierte un bollo jugoso en un pan seco. El Thermapen ONE mide el corazón en un segundo real mientras mantienes la mano dentro del horno, permitiéndote clavar el punto exacto de cocción antes de que la grasa se reseque.",
+      "queryES": "Thermapen ONE termometro",
+      "queryUS": "Thermapen ONE Instant Read Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el sonido hueco de la base ya no basta",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se enseñó que el pan está hecho cuando lo volteas, golpeas la base con los nudillos y suena a tambor hueco. Aunque ese truco funciona razonablemente en barras blancas clásicas o panes de molde sencillos, falla estrepitosamente en dos escenarios muy comunes hoy en día: las hogazas de masa madre al 78 % de hidratación y los panes enriquecidos.",
+        "Una hogaza muy hidratada puede sonar perfectamente hueca porque tiene grandes bolsas de aire arriba, mientras su núcleo inferior sigue a 89 °C con el almidón sin gelatinizar del todo, dejándote una franja gomosa al cortar. Y al revés: un brioche de mantequilla nunca suena hueco aunque ya esté pasado de cocción. El termómetro de sonda mide la química real de la miga, no la acústica de la corteza."
+      ]
+    },
+    {
+      "heading": "Tabla exacta de temperatura interna por tipo de pan",
+      "level": 2,
+      "paragraphs": [
+        "Cada familia de panes tiene un punto óptimo distinto según su proporción de agua, azúcar, grasa y harina integral. Utiliza esta tabla como referencia directa junto a tu horno:"
+      ],
+      "table": {
+        "caption": "Temperatura interna objetivo en el centro de la miga al retirar del horno",
+        "headers": [
+          "Tipo de pan",
+          "Temperatura objetivo",
+          "Razón técnica"
+        ],
+        "rows": [
+          [
+            "Brioche, roscón, panettone, challah",
+            "88 °C – 92 °C",
+            "Mantequilla y huevo cuajan antes; pasar de 93 °C reseca la miga"
+          ],
+          [
+            "Pan de molde blanco / hamburguesa",
+            "92 °C – 94 °C",
+            "Miga tierna y elástica que no se desmiga al rebanar"
+          ],
+          [
+            "Pan blanco rústico / baguettes (levadura)",
+            "94 °C – 96 °C",
+            "Gelatinización completa del almidón con corteza ligera"
+          ],
+          [
+            "Hogaza de masa madre (72 %–82 % agua)",
+            "96 °C – 98 °C",
+            "Evaporación suficiente para evitar miga húmeda o gomosa"
+          ],
+          [
+            "Pan integral 100 % o alto centeno",
+            "98 °C – 99 °C",
+            "El salvado y el centeno retienen mucha agua y exigen cocción total"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Dónde y cómo pinchar el pan sin estropear la corteza",
+      "level": 2,
+      "paragraphs": [
+        "No pinches nunca el pan por la parte superior ni a través de la greña: romperías la estética de la corteza y la sonda podría chocar con una burbuja de aire grande bajo la costra dando una lectura falsa de aire caliente.",
+        "Saca la pieza un segundo con el guante, gírala ligeramente e introduce la sonda en diagonal por la base inferior o por un costado bajo, avanzando hasta que la punta quede justo en el centro geométrico de la hogaza. Si ves que la lectura sube muy rápido y marca 102 °C, estás midiendo la corteza o una cámara de vapor; mueve la punta 2 cm hacia el centro real de la miga y espera dos segundos a que estabilice."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Si tu corteza ya está muy oscura pero el centro marca apenas 91 °C en una hogaza de masa madre, baja el horno a 180 °C, apaga el gratinador superior o cubre el pan suavemente con papel de aluminio durante 8 minutos hasta alcanzar los 96-97 °C."
+      }
+    },
+    {
+      "heading": "Qué pasa si el pan ya marca 97 °C pero la corteza sigue pálida",
+      "level": 2,
+      "paragraphs": [
+        "El agua en el interior de la miga nunca supera los 100 °C a presión atmosférica mientras siga habiendo humedad libre. Por eso, si tu hogaza ya alcanzó los 96-97 °C internos, la cocción estructural está completada.",
+        "Si ves que la corteza sigue demasiado clara a esa temperatura, puedes darle 4 o 5 minutos finales a 230 °C o con el ventilador encendido para forzar la reacción de Maillard exterior sin miedo a secar en exceso el corazón, aunque conviene revisar por qué tardó en dorarse (normalmente exceso de fermentación en bloque o temperatura real del horno más baja de lo indicado)."
+      ]
+    },
+    {
+      "heading": "Otros dos usos clave del termómetro sonda en panadería",
+      "level": 2,
+      "paragraphs": [
+        "Tu sonda digital no trabaja solo al final del horneado. Amortizarás su compra desde la primera semana si la usas también antes de meter el pan al horno:"
+      ],
+      "bullets": [
+        "Temperatura del agua de amasado: clave para controlar la temperatura final de la masa (24 °C – 26 °C) según la regla de la temperatura base.",
+        "Temperatura de la masa en fermentación en bloque: medir si tu masa está a 21 °C o a 27 °C te explica por qué un día fermenta en 3 horas y otro en 6 horas.",
+        "Comprobar el aceite o la leche en masas dulces: evita quemar la levadura fresca añadiendo líquidos por encima de 40 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pan sigue cocinándose por dentro después de sacarlo del horno?",
+      "answer": "La temperatura del centro apenas sube 1 °C por inercia térmica, pero durante la primera hora sobre la rejilla ocurre la retrogradación de los almidones y la redistribución de la humedad. Por eso debes sacarlo a su temperatura objetivo y no cortarlo jamás hasta que esté frío."
+    },
+    {
+      "question": "¿Puedo usar un termómetro de horno de cable largo dejado dentro durante toda la cocción?",
+      "answer": "Sí, especialmente en panes grandes de molde o panettones delicados, donde programar una alarma a 90 °C evita abrir la puerta del horno. En hogazas artesanales con vapor inicial, la sonda de lectura instantánea al final es más cómoda para no estorbar la tapa de la olla."
+    },
+    {
+      "question": "¿Por qué mi termómetro marcó 98 °C y aun así la miga salió algo húmeda?",
+      "answer": "Si el centro alcanzó 98 °C pero la miga se siente pegajosa, el problema casi nunca es falta de cocción sino corte en caliente antes de enfriarse, exceso de centeno sin reposo de 24 horas o una masa madre demasiado ácida que degradó el almidón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-hierro-fundido-pan-masa-madre",
+    "mejores-hornos-electricos-sobremesa-pan-casero",
+    "lodge-combo-cooker-lcc3-analisis",
+    "challenger-bread-pan-analisis"
+  ]
+}

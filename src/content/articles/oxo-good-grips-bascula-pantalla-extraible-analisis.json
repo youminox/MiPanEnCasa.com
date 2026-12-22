@@ -1,0 +1,255 @@
+{
+  "id": 91,
+  "slug": "oxo-good-grips-bascula-pantalla-extraible-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "utensilios-basculas-y-molinos",
+  "title": "OXO Good Grips (5 kg): Análisis de su Pantalla Extraíble para Boles Grandes",
+  "metaDescription": "Por qué la pantalla desplegable de la OXO Good Grips resuelve el problema de tapar los dígitos con boles de amasado: precisión, pilas y comparativa.",
+  "primaryKeyword": "oxo good grips bascula cocina",
+  "secondaryKeywords": [
+    "balanza oxo pantalla extraible 5 kg opiniones",
+    "bascula acero inox boles grandes"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): oxo good grips bascula cocina",
+  "amazonBrandsModels": [
+    "OXO Good Grips Pull-Out 5 kg",
+    "My Weigh KD-8000",
+    "Tanita KD-321"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Báscula Pantalla Extraíble",
+    "hydrationOrCapacity": "5 kg (resolución 1 g)",
+    "flourOrPower": "4 pilas AAA · Acero inox",
+    "skillLevel": "Todos los niveles",
+    "bakingTime": "Lectura instantánea"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1691,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La báscula OXO Good Grips de 5 kg con pantalla extraíble (Pull-Out Display) soluciona uno de los fallos más molestos al hacer pan: que un bol ancho de amasado o una olla tapen los números digitales. Su plataforma de acero inoxidable desmontable soporta hasta 5 kg en incrementos de 1 gramo, responde rápido al verter agua o harina y se guarda ocupando mínimo espacio.",
+  "comparisonTable": {
+    "caption": "Comparativa de la OXO Good Grips 5 kg frente a básculas de panadería de referencia",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Precisión",
+      "Pantalla con boles grandes",
+      "Alimentación",
+      "Limpieza"
+    ],
+    "rows": [
+      [
+        "OXO Good Grips Pull-Out 5 kg",
+        "5000 g",
+        "1 g",
+        "Extraíble hacia delante (excelente)",
+        "4 pilas AAA",
+        "Plato inox extraíble"
+      ],
+      [
+        "My Weigh KD-8000",
+        "8000 g",
+        "1 g",
+        "Cuerpo inclinado alto (muy buena)",
+        "Adaptador AC o 3 pilas AA",
+        "Protector plástico desmontable"
+      ],
+      [
+        "Tanita KD-321",
+        "3000 g",
+        "0,1 g (hasta 300 g) / 0,5 g / 1 g",
+        "Estándar fija (se tapa con boles muy anchos)",
+        "2 pilas AA",
+        "Plato inox desmontable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips 5 kg Pull-Out — Báscula con Pantalla Extraíble",
+      "badge": "🏆 Analizada",
+      "bestFor": "Panaderos domésticos que usan boles grandes de acero, cubetas o boles de amasadora sobre la báscula",
+      "categorySpec": "Báscula digital de precisión de 5 kg",
+      "capacityOrSize": "5000 g (pasos de 1 g)",
+      "powerOrMaterial": "Acero inoxidable antihuellas + plástico ABS · 4 pilas AAA",
+      "priceRange": "48 € - 65 €",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada que se desliza hacia fuera para evitar sombras de boles",
+        "Plato superior de acero inoxidable desmontable para lavado bajo el grifo",
+        "Indicador de capacidad restante en barra lateral",
+        "Botón de tara (Zero) grande y fácil de pulsar incluso con el nudillo"
+      ],
+      "pros": [
+        "Visibilidad perfecta incluso con un bol de 30 cm de diámetro o una cubeta Cambro",
+        "Respuesta rápida sin retardo molesto al añadir harina o agua poco a poco",
+        "Diseño compacto y plano fácil de guardar en vertical en un cajón"
+      ],
+      "cons": [
+        "No mide décimas de gramo (para 1-2 g de levadura seca va justo en 1 g)",
+        "El autoapagado de unos minutos puede saltar si tardas mucho entre ingredientes"
+      ],
+      "analysis": "Quien pesa ingredientes directamente dentro del bol de una amasadora KitchenAid, Kenwood o una cubeta ancha sabe lo incómodo que es agacharse para intentar leer la pantalla de una báscula plana convencional. La OXO Good Grips resuelve ese problema con una idea mecánica brillante: tiras de la pantalla frontal hacia fuera unos centímetros mediante un carril suave y los dígitos quedan totalmente despejados y retroiluminados. En panadería práctica, su capacidad de 5 kg cubre sin apuros el peso del bol más dos kilos de masa. La plataforma de acero se levanta con un giro para limpiarla si cae harina o masa madre pegajosa, evitando que los restos entren en la electrónica. Su único límite está en las microdosis: como escala en pasos de 1 gramo (y las primeras lecturas hasta 2-3 g pueden tener ligera inercia), conviene combinarla con una minibáscula de 0,1 g si haces fórmulas con 1,5 g de levadura seca.",
+      "queryES": "OXO Good Grips bascula cocina 5 kg",
+      "queryUS": "OXO Good Grips 11 lb food scale pull out display"
+    },
+    {
+      "name": "My Weigh KD-8000 — Alternativa de obrador con 8 kg de capacidad",
+      "badge": "🏋️ Mayor capacidad",
+      "bestFor": "Tandas dobles de pan, uso intensivo diario y función de porcentaje panadero",
+      "categorySpec": "Báscula de mesa de alta capacidad",
+      "capacityOrSize": "8000 g (pasos de 1 g)",
+      "powerOrMaterial": "Plataforma acero inox · Pilas AA o cable corriente",
+      "priceRange": "45 € - 60 €",
+      "keySpecs": [
+        "Capacidad hasta 8 kg ideal para ollas o boles muy pesados",
+        "Modo directo de porcentaje panadero integrado",
+        "Protector transparente sobre pantalla y botones contra harina",
+        "Autoapagado desactivable para trabajar sin prisas"
+      ],
+      "pros": [
+        "Soporta hasta 8 kilos y no se apaga sola si desactivas el temporizador",
+        "Puede funcionar enchufada a la corriente sin gastar pilas"
+      ],
+      "cons": [
+        "Es voluminosa y no cabe en cualquier cajón estrecho",
+        "Estética industrial menos integrada en cocinas pequeñas"
+      ],
+      "analysis": "La My Weigh KD-8000 es la alternativa clásica si priorizas capacidad bruta y cero apagados automáticos frente a estética compacta. Sus 8 kg permiten pesar sin miedo dentro de ollas de barro o boles de cerámica pesada, y la pantalla inclinada suele verse bien, aunque si usas una bandeja muy ancha la pantalla extraíble de la OXO sigue siendo más cómoda.",
+      "queryES": "My Weigh KD-8000 bascula panadero",
+      "queryUS": "My Weigh KD-8000 scale"
+    },
+    {
+      "name": "Tanita KD-321 — Alternativa de alta precisión (0,1 g)",
+      "badge": "🔬 Precisión 0,1 g",
+      "bestFor": "Quienes quieren pesar desde 0,5 g de levadura seca hasta 3 kg de harina en un solo equipo",
+      "categorySpec": "Báscula de precisión multirrango",
+      "capacityOrSize": "3000 g (0,1 g hasta 300 g; 0,5 g hasta 1500 g; 1 g hasta 3000 g)",
+      "powerOrMaterial": "Acero inox + cuerpo ABS · 2 pilas AA",
+      "priceRange": "45 € - 60 €",
+      "keySpecs": [
+        "Resolución de 0,1 g en el tramo inicial (0 a 300 g)",
+        "Modo específico para medir agua y leche en mililitros",
+        "Plataforma de acero inoxidable extraíble"
+      ],
+      "pros": [
+        "Precisión quirúrgica para levadura instantánea, sal y mejorantes",
+        "Cuerpo compacto y marca japonesa muy fiable en calibración"
+      ],
+      "cons": [
+        "Límite de 3 kg: se queda corta con boles de amasadora pesados + masa",
+        "Pantalla fija que queda tapada por recipientes anchos"
+      ],
+      "analysis": "La Tanita KD-321 brilla donde la OXO se queda en 1 gramo: al pesar 1,8 gramos de levadura seca o 9,5 gramos de sal en panes pequeños. Sin embargo, su límite total de 3 kg se agota rápido en cuanto apoyas un bol de acero de 900 g con una receta de dos hogazas. Para tandas grandes y boles anchos, la OXO Good Grips es mucho más práctica.",
+      "queryES": "Tanita KD-321 bascula precision",
+      "queryUS": "Tanita KD-321 digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué la pantalla extraíble marca la diferencia al amasar pan",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las básculas domésticas planas comparten el mismo error de diseño: la plataforma de pesado y la pantalla LCD están en el mismo plano horizontal con apenas dos centímetros de separación. En cuanto apoyas encima un bol de 28 cm de diámetro para mezclar 800 g de harina o una cubeta de fermentación cuadrada, el propio recipiente proyecta sombra y tapa los números.",
+        "La OXO Good Grips resuelve esto con un módulo frontal retráctil que se desliza hacia el usuario unos 6 centímetros. De ese modo, incluso con el bol de acero de una amasadora planetaria o una bandeja grande encima, sigues leyendo la cifra con total claridad sin tener que inclinarte ni mover el bol de sitio."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Cuando uses boles muy grandes, extrae la pantalla antes de tarar a cero para no introducir vibraciones ni alterar la lectura inicial al tirar del cajetín."
+      }
+    },
+    {
+      "heading": "Precisión real, tiempo de respuesta y límite de los 5 kg",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula panadera no solo debe ser exacta en peso estático, sino tener baja latencia al ir añadiendo agua o harina poco a poco. Algunas básculas baratas congelan el dígito y saltan de golpe 4 o 5 gramos cuando ya te has pasado de la hidratación prevista. La célula de carga de la OXO responde con fluidez gramo a gramo al verter agua en hilo fino.",
+        "Su techo de 5000 gramos resulta suficiente para el 95 % de las elaboraciones caseras (hasta tres hogazas medianas dentro de un bol ligero). También incluye una pequeña barra vertical en el lateral de la pantalla que te muestra visualmente cuánta capacidad de carga te queda disponible antes de alcanzar el tope de sobrecarga."
+      ],
+      "table": {
+        "caption": "Comprobación práctica de la OXO Good Grips 5 kg en tareas de panadería",
+        "headers": [
+          "Tarea de pesado",
+          "Comportamiento OXO 5 kg",
+          "Valoración"
+        ],
+        "rows": [
+          [
+            "Pesar 500-1500 g harina en bol grande",
+            "Lectura clara con pantalla extraída",
+            "Sobresaliente"
+          ],
+          [
+            "Añadir agua poco a poco (bassinage)",
+            "Actualización ágil gramo a gramo",
+            "Muy buena"
+          ],
+          [
+            "Dividir piezas de masa (porcionado)",
+            "Respuesta rápida al apoyar y retirar",
+            "Muy buena"
+          ],
+          [
+            "Pesar 1-2 g de levadura seca instantánea",
+            "Resolución mínima de 1 g (menos precisa < 3 g)",
+            "Correcta / mejor con minibáscula"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Limpieza, construcción del plato de acero y consumo de pilas",
+      "level": 2,
+      "paragraphs": [
+        "En una cocina donde hay harina flotando y salpicaduras de masa madre, los botones físicos con ranuras profundas acaban atascándose. La OXO emplea una botonera sellada suave al tacto y un plato superior de acero inoxidable que se retira girándolo ligeramente para lavarlo aparte y secarlo en segundos.",
+        "Funciona con 4 pilas AAA (incluidas normalmente en la caja) y ofrece retroiluminación blanca legible incluso con poca luz. Como apunte práctico, si sueles dejar el bol encima mientras buscas otro ingrediente en la despensa, recuerda que se apaga automáticamente tras unos minutos de inactividad; conviene tener siempre a mano una libreta o la fórmula calculada para no perder la cuenta si se apaga a mitad de receta."
+      ],
+      "bullets": [
+        "Mide siempre en gramos (g) y evita las conversiones internas a onzas o mililitros líquidos para mantener la precisión panadera.",
+        "Apoya la báscula sobre una encimera totalmente plana y sin migas debajo de las patas de goma.",
+        "No guardes objetos pesados apilados encima de la plataforma en el cajón para no fatigar el sensor de carga."
+      ]
+    },
+    {
+      "heading": "La versión de 5 kg frente a la OXO de 10 kg (22 lb)",
+      "level": 2,
+      "paragraphs": [
+        "OXO comercializa una hermana mayor prácticamente idéntica en diseño pero con capacidad de hasta 10 kg (22 lb). ¿Cuál conviene elegir? La versión de 5 kg es más que suficiente para boles de plástico, acero o cristal y tandas de hasta 2-3 kg de masa. Solo tiene sentido pagar el sobreprecio de la versión de 10 kg si trabajas habitualmente con recipientes muy pesados de gres o hierro fundido encima de la báscula, o si amasas lotes de más de 4 kilos de masa de golpe."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿qué báscula elegir según tu forma de hacer pan?",
+    "paragraphs": [
+      "Si buscas una única báscula principal limpia, bonita para dejar sobre la encimera o guardar en cualquier cajón, y tu mayor frustración actual es no ver los números cuando apoyas un bol grande de amasado, la OXO Good Grips Pull-Out de 5 kg es probablemente la compra más ergonómica del mercado doméstico.",
+      "Solo la complementaríamos (por unos 12-15 euros adicionales) con una pequeña báscula de bolsillo de 0,01 g o 0,1 g si horneas panes con fermentaciones largas de levadura seca donde necesites pesar exactamente 0,8 g o 1,5 g de levadura y 9 g de sal con precisión absoluta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La báscula OXO Good Grips de 5 kg sirve para pesar levadura en décimas de gramo?",
+      "answer": "No. Su resolución es de 1 gramo en 1 gramo. Para recetas con cantidades muy pequeñas de levadura seca (1-2 gramos) o sal en piezas individuales, funciona mejor usar una minibáscula de 0,1 g como complemento."
+    },
+    {
+      "question": "¿Se puede meter el plato de acero inoxidable en el lavavajillas?",
+      "answer": "Se recomienda lavarlo a mano con agua tibia y jabón para conservar el acabado cepillado del acero inoxidable y evitar deformaciones en las pestañas plásticas de anclaje."
+    },
+    {
+      "question": "¿Tiene función de porcentaje panadero como la My Weigh KD-8000?",
+      "answer": "No, la OXO Good Grips pesa en gramos, kilogramos, onzas y libras con función tara estándar, sin cálculo automático de porcentaje panadero."
+    }
+  ],
+  "relatedSlugs": [
+    "porcentaje-panadero-hidratacion-real-como-calcular",
+    "temperatura-deseada-masa-tdm-factor-base-formula",
+    "arte-fisica-grenado-pan-angulo-cuchilla-oreja",
+    "como-moler-grano-casa-tamizar-harina-semi-integral"
+  ]
+}

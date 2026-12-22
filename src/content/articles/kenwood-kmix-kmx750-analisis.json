@@ -1,0 +1,260 @@
+{
+  "id": 95,
+  "slug": "kenwood-kmix-kmx750-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "amasadoras-y-amasado",
+  "title": "Kenwood kMix KMX750 (1000 W): Análisis de Cuerpo Metálico y Bol 5 L",
+  "metaDescription": "Análisis técnico de la Kenwood kMix KMX750: construcción metálica, bol de 5 litros, control electrónico de velocidad y rendimiento con hogazas.",
+  "primaryKeyword": "kenwood kmix kmx750",
+  "secondaryKeywords": [
+    "amasadora kenwood kmix 5 litros opiniones",
+    "kenwood kmx750 pan casero",
+    "kmix vs kitchenaid"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): kenwood kmix kmx750",
+  "amazonBrandsModels": [
+    "Kenwood kMix KMX750",
+    "KitchenAid Artisan 5KSM175PS",
+    "Kenwood Titanium Chef Baker"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Amasadora Planetaria 1000 W",
+    "hydrationOrCapacity": "Bol 5 L (hasta 1 kg harina)",
+    "flourOrPower": "1000 W · Cuerpo metálico",
+    "skillLevel": "Principiante a Intermedio",
+    "bakingTime": "6 - 10 min de amasado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1748,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Kenwood kMix KMX750 es una amasadora planetaria de cuerpo íntegramente metálico, motor de 1000 W y bol de acero inoxidable de 5 litros con asa ergonómica. Se posiciona como rival directa de la KitchenAid Artisan por diseño y robustez, pero a un precio habitualmente más bajo, destacando por su arranque suave electrónico y su gancho en espiral muy eficaz para masas de pan casero.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Kenwood kMix KMX750 frente a KitchenAid Artisan y Kenwood Chef Baker",
+    "headers": [
+      "Modelo",
+      "Potencia",
+      "Capacidad del bol",
+      "Tipo de gancho",
+      "Cuerpo",
+      "Báscula integrada"
+    ],
+    "rows": [
+      [
+        "Kenwood kMix KMX750",
+        "1000 W",
+        "5,0 L (con asa)",
+        "Espiral en aluminio/inox según lote",
+        "Metal fundido",
+        "No"
+      ],
+      [
+        "KitchenAid Artisan 5KSM175PS",
+        "300 W (transmisión directa)",
+        "4,8 L + 3,0 L",
+        "En forma de C revestido",
+        "Zinc fundido",
+        "No"
+      ],
+      [
+        "Kenwood Titanium Chef Baker",
+        "1200 W",
+        "5,0 L + 3,5 L",
+        "Espiral acero inoxidable",
+        "Metal fundido",
+        "Sí (EasyWeigh)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kenwood kMix KMX750 — Cuerpo Metálico y Estética Icónica",
+      "badge": "🏆 Analizada",
+      "bestFor": "Quienes buscan una planetaria metálica duradera para 1 o 2 hogazas semanales sin pagar el sobrecoste de KitchenAid",
+      "categorySpec": "Amasadora planetaria de gama media-alta",
+      "capacityOrSize": "Bol 5,0 L (hasta ~900 g - 1 kg de harina panadera)",
+      "powerOrMaterial": "1000 W · Carcasa completa de metal fundido",
+      "priceRange": "280 € - 370 €",
+      "keySpecs": [
+        "Control electrónico de 6 velocidades + función Fold (mezclado suave)",
+        "Bol de acero inoxidable pulido de 5 L con asa lateral cómoda",
+        "Toma frontal de accesorios compatible con picadora y laminadora de pasta",
+        "Arranque progresivo que evita que la harina salga volando al encender"
+      ],
+      "pros": [
+        "Construcción muy sólida de 9,1 kg que apenas vibra con masas de pan",
+        "Gancho en espiral que empuja la masa hacia abajo mejor que los ganchos en C",
+        "Excelente relación calidad-precio frente a su competencia americana"
+      ],
+      "cons": [
+        "Los accesorios de serie (gancho, batidor K y varillas) son de aluminio fundido revestido, no aptos para lavavajillas",
+        "La toma de accesorios frontal tiene menos variedad que la gama Chef de Kenwood"
+      ],
+      "analysis": "La Kenwood kMix KMX750 nació claramente para competir cara a cara con la estética de la KitchenAid Artisan, pero aportando la ingeniería práctica de Kenwood. En encimera impresiona por sus líneas limpias, su dial lateral cómodo y sus más de nueve kilos de metal fundido. Para hacer pan casero tiene dos ventajas claras en el uso diario: la primera es su gancho de amasado con geometría en espiral suave, que recoge la masa del fondo y la repliega sin que trepe tan rápido hacia el eje; la segunda es el bol de 5 litros con asa grande y pared ligeramente más alta, que contiene mejor la harina al inicio. Con 800 gramos de harina al 68 % de hidratación trabaja con soltura en velocidad 1 y 2. Solo hay que tener presente un detalle importante de mantenimiento: al no ser accesorios de acero inoxidable macizo en la mayoría de ediciones KMX750, lavar el gancho o el batidor K en el lavavajillas oscurece y daña el recubrimiento.",
+      "queryES": "Kenwood kMix KMX750 amasadora",
+      "queryUS": "Kenwood kMix KMX750 stand mixer"
+    },
+    {
+      "name": "KitchenAid Artisan 5KSM175PS — Alternativa clásica de transmisión directa",
+      "badge": "🎨 Icono de diseño",
+      "bestFor": "Quienes priorizan el ecosistema gigante de accesorios y repuestos universales",
+      "categorySpec": "Amasadora planetaria de transmisión directa",
+      "capacityOrSize": "4,8 L + 3,0 L acero inox",
+      "powerOrMaterial": "300 W AC transmisión directa · Metal fundido",
+      "priceRange": "480 € - 600 €",
+      "keySpecs": [
+        "Motor de 300 W con engranajes directos muy eficiente en par bajo",
+        "Incluye dos boles (4,8 L y 3 L) y tapa antisalpicaduras",
+        "Más de 15 accesorios frontales oficiales disponibles en todo el mundo"
+      ],
+      "pros": [
+        "Durabilidad legendaria y facilidad total para encontrar repuestos o ganchos compatibles",
+        "Acabado esmaltado disponible en decenas de colores"
+      ],
+      "cons": [
+        "Sensiblemente más cara que la Kenwood kMix",
+        "Su gancho en forma de C obliga a parar más veces en masas hidratadas"
+      ],
+      "analysis": "La eternamente comparada KitchenAid Artisan cuesta entre 150 y 220 euros más que la Kenwood kMix KMX750. En panadería pura, la Kenwood ofrece un bol ligeramente más capaz (5 L frente a 4,8 L), un gancho en espiral más efectivo y un arranque electrónico muy suave. KitchenAid gana por el segundo bol incluido en la versión 175, su estética atemporal y un mercado gigantesco de accesorios de terceros.",
+      "queryES": "KitchenAid Artisan 5KSM175PS",
+      "queryUS": "KitchenAid Artisan 5KSM175PS"
+    },
+    {
+      "name": "Kenwood Titanium Chef Baker — Alternativa superior con báscula",
+      "badge": "⚖️ Gama superior",
+      "bestFor": "Quienes quieren 1200 W, doble bol, accesorios de acero inox y báscula integrada",
+      "categorySpec": "Amasadora planetaria profesional doméstica",
+      "capacityOrSize": "5,0 L + 3,5 L",
+      "powerOrMaterial": "1200 W · Metal fundido",
+      "priceRange": "500 € - 650 €",
+      "keySpecs": [
+        "Báscula EasyWeigh integrada con pantalla digital",
+        "Accesorios de acero inoxidable aptos para lavavajillas",
+        "Doble toma de accesorios (alta y baja velocidad)"
+      ],
+      "pros": [
+        "Mayor potencia sostenida y accesorios en acero inoxidable",
+        "Báscula integrada muy práctica para pesar dentro del bol"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la kMix KMX750"
+      ],
+      "analysis": "Dentro de la propia casa Kenwood, la Titanium Chef Baker es el paso lógico si quieres más potencia (1200 W), báscula integrada y ganchos de acero inoxidable macizo. Si tu presupuesto ronda los 300-350 euros, la kMix KMX750 te da prácticamente la misma estabilidad metálica y capacidad de 5 litros por mucho menos dinero.",
+      "queryES": "Kenwood Titanium Chef Baker",
+      "queryUS": "Kenwood Titanium Chef Baker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Control electrónico de velocidad y función Fold en panadería",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los aciertos de la Kenwood kMix KMX750 es su regulador electrónico progresivo de 6 velocidades. Al girar el dial desde cero hacia el número 1, el motor no pega un latigazo brusco sino que acelera con suavidad durante el primer segundo, evitando que la harina seca salga despedida fuera del bol antes de hidratarse.",
+        "Además, incluye la posición Fold (representada con un icono de giro intermitente), pensada originalmente para incorporar claras montadas o harina en bizcochos con movimientos lentos cada pocos segundos. En panadería también resulta útil para integrar pasas, nueces o aceitunas al final de un amasado sin triturarlos contra la pared del bol."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Para pan diario en la kMix KMX750, usa velocidad 1 durante 2 minutos para integrar y velocidad 2 durante 5-7 minutos para desarrollar el gluten. Evita pasar de velocidad 3 con masas de levadura."
+      }
+    },
+    {
+      "heading": "Rendimiento con hogazas, brioche y masas de pizza",
+      "level": 2,
+      "paragraphs": [
+        "Con un bol de 5 litros reales y un motor de 1000 W, la kMix KMX750 se mueve muy cómoda con tandas de entre 500 g y 900 g de harina (lo que equivale a una hogaza grande de kilo y medio o cuatro bases de pizza napolitana). Si subes a 1,1 kg de harina con poca hidratación (por debajo del 58 %), notarás que el cabezal empieza a cabecear ligeramente y conviene dividir el amasado en dos tandas.",
+        "En masas enriquecidas como brioche o roscón de Reyes con un 30-40 % de mantequilla, el gancho en espiral integrado hace un trabajo muy limpio, incorporando los dados de mantequilla fría de forma progresiva sin recalentar excesivamente el conjunto si mantienes la máquina en velocidad 2."
+      ],
+      "table": {
+        "caption": "Capacidad práctica de la Kenwood kMix KMX750 según receta",
+        "headers": [
+          "Tipo de masa",
+          "Harina recomendada",
+          "Tiempo orientativo",
+          "Comportamiento del cabezal"
+        ],
+        "rows": [
+          [
+            "Pan blanco / hogaza (65-72 % agua)",
+            "500 - 950 g",
+            "6 - 9 min (Vel. 1-2)",
+            "Muy estable, apenas vibra"
+          ],
+          [
+            "Masa de pizza (62-65 % agua)",
+            "600 - 900 g",
+            "7 - 8 min (Vel. 1-2)",
+            "Recoge bien del fondo del bol"
+          ],
+          [
+            "Brioche / Roscón con mantequilla",
+            "500 - 750 g",
+            "10 - 12 min (en 2 tandas)",
+            "Estable, vigilar temperatura < 25 °C"
+          ],
+          [
+            "Pan integral denso / centeno",
+            "500 - 750 g",
+            "4 - 6 min (Vel. 1)",
+            "No forzar por encima de 800 g"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Ergonomía del bol de 5 L, tapa antisalpicaduras y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "El bol de acero inoxidable de 5 litros es uno de los puntos más cómodos de la máquina: cuenta con un asa lateral amplia y redondeada que permite volcar masas húmedas con una sola mano mientras sujetas la rasqueta con la otra. La tapa antisalpicaduras encaja sobre el collarín superior y dispone de una abertura generosa para ir añadiendo agua en bassinage o aceite sin detener el gancho.",
+        "Como advertencia importante de cuidado: mientras el bol es de acero inoxidable apto para lavavajillas, los tres accesorios incluidos de serie (gancho amasador, batidor K y varillas) suelen venir en aleación de aluminio fundido con acabado protector. Lávalos siempre a mano con agua tibia y jabón neutro; el detergente alcalino del lavavajillas los vuelve grises y suelta polvo oscuro al tocarlos."
+      ],
+      "bullets": [
+        "Ajusta la altura del batidor K y del gancho con la llave incluida si notas que queda harina sin mezclar en el fondo.",
+        "Al bajar el cabezal abatible, asegúrate de que la palanca trasera hace clic firme antes de girar el dial.",
+        "Aprovecha las pausas de 5 minutos en masas de alta hidratación para dejar que el gluten se relaje sin forzar el motor."
+      ]
+    },
+    {
+      "heading": "Sistema de seguridad, nivel de ruido y disponibilidad de accesorios",
+      "level": 2,
+      "paragraphs": [
+        "La kMix incorpora un bloqueo de seguridad automático que detiene el motor al instante si levantas el cabezal durante el funcionamiento, un detalle básico pero bien implementado. En acústica resulta algo más silenciosa en velocidades bajas que las Kenwood Chef antiguas, aunque en velocidades altas de batido (5 y 6) se deja notar.",
+        "En cuanto a expansión, la toma frontal de baja velocidad acepta accesorios clásicos como la picadora de carne o el rodillo de pasta fresca, aunque no dispone de la toma superior de alta velocidad para vaso batidor que sí montan las gamas Chef y Titanium."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿Kenwood kMix KMX750 o ahorrar para una Chef?",
+    "paragraphs": [
+      "La Kenwood kMix KMX750 es una de las mejores compras en relación calidad-precio dentro de las amasadoras planetarias metálicas por debajo de 350 euros. Si quieres dejarla fija a la vista en la encimera por su diseño limpio, amasar hogazas de hasta un kilo de harina cada semana y hacer masas de pizza, brioche o bizcochos con total fiabilidad, cumple de sobra.",
+      "Solo te recomendaríamos gastar más en una Kenwood Titanium Chef Baker o una Bosch OptiMUM Serie 8 si necesitas báscula integrada, accesorios 100 % de acero inoxidable aptos para lavavajillas o amasas con frecuencia tandas grandes de más de 1,2 kg de harina por vez."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los accesorios de la Kenwood kMix KMX750 son de acero inoxidable?",
+      "answer": "El bol de 5 litros sí es de acero inoxidable, pero en las versiones estándar los accesorios (gancho, batidor K y varillas) son de aluminio fundido revestido o aleación metálica ligera. No deben meterse en el lavavajillas para evitar que se oxiden o ennegrezcan."
+    },
+    {
+      "question": "¿Cuántos gramos de harina admite para hacer pan sin sufrir?",
+      "answer": "El rango ideal de trabajo para masas de pan hidratadas está entre 450 g y 900 g de harina (hasta unos 1,5 kg de masa total). En masas integrales muy secas es mejor no pasar de 750 g de harina."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Kenwood kMix KMX750 y KMX754?",
+      "answer": "La mecánica interna de 1000 W y el bol de 5 L son idénticos; la diferencia suele radicar únicamente en el acabado del color o en si incluye bol de cristal (en algunas referencias KMX754) frente al bol de acero inoxidable con asa de la KMX750."
+    }
+  ],
+  "relatedSlugs": [
+    "autolisis-vs-fermentolisis-en-panaderia",
+    "amasado-frances-bertinet-masas-humedas",
+    "pliegues-stretch-fold-vs-coil-folds-laminado",
+    "prueba-de-la-membrana-windowpane-test-gluten"
+  ]
+}

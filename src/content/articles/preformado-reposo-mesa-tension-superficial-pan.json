@@ -1,0 +1,200 @@
+{
+  "id": 208,
+  "slug": "preformado-reposo-mesa-tension-superficial-pan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "masa-madre-fermentacion-y-moldes",
+  "title": "Preformado, Reposo en Mesa (Bench Rest) y Tensión Superficial del Pan",
+  "metaDescription": "Cómo bolear sin rasgar la piel exterior y calcular los 20–30 minutos de relajación para que la masa se deje formar firme sin desparramarse.",
+  "primaryKeyword": "preformado reposo mesa bench rest pan",
+  "secondaryKeywords": [
+    "como dar tension superficial hogaza",
+    "cuanto dura bench rest"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: preformado reposo mesa bench rest pan",
+  "amazonBrandsModels": [
+    "OXO Good Grips Rasqueta Acero Inox",
+    "De Buyer Rasqueta Flexible Cornet"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Preformado y bench rest",
+    "hydrationOrCapacity": "Masas 65% – 82% hidratación",
+    "flourOrPower": "Tensión superficial sin desgarro",
+    "skillLevel": "Básico / Intermedio",
+    "bakingTime": "20–30 min reposo en mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El preformado consiste en dar una forma preliminar suave (generalmente redonda) tras dividir la masa fermentada en bloque para organizar su estructura y crear tensión superficial. A continuación, el reposo en mesa (bench rest) de 20 a 30 minutos permite que el gluten se relaje lo justo para que el formado final quede firme, alto y sin desgarros en la piel.",
+  "products": [
+    {
+      "name": "OXO Good Grips Rasqueta de Acero Inoxidable — Cortadora y recogedora de mesa",
+      "badge": "🏆 Imprescindible para preformar sin harina extra",
+      "bestFor": "Dividir bloques de masa y tensionar bolas con una mano en encimera limpia",
+      "categorySpec": "Rasqueta metálica rígida con regla grabada",
+      "capacityOrSize": "Hoja de 15 cm en acero inoxidable",
+      "powerOrMaterial": "Acero inox + mango antideslizante Santoprene",
+      "priceRange": "14 € – 19 €",
+      "keySpecs": [
+        "Borde recto biselado para cortes limpios sin arrastrar el gluten",
+        "Marcas de medición en centímetros y pulgadas",
+        "Mango grueso ergonómico que no resbala con manos enharinadas",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Permite arrastrar y redondear masas al 80% sin añadir harina en la base",
+        "Corta porciones exactas al dividir un bloque para dos hogazas",
+        "Prácticamente indestructible"
+      ],
+      "cons": [
+        "Demasiado rígida para rebañar boles curvos (ahí se usa la flexible)",
+        "No debe usarse directamente sobre encimeras delicadas de madera blanda presionando fuerte"
+      ],
+      "analysis": "Aprender a preformar masas húmedas con una rasqueta metálica como la OXO Good Grips cambia por completo tu manejo en mesa. En lugar de enharinar la encimera en exceso —lo que impide que la base se agarre para crear tensión—, deslizas la hoja plana bajo el borde de la masa y la giras en círculos cortos. El borde biselado mete la masa hacia abajo creando una esfera tensa y brillante en apenas cuatro movimientos.",
+      "queryES": "OXO Good Grips rasqueta panaderia acero",
+      "queryUS": "OXO Good Grips bench scraper"
+    },
+    {
+      "name": "De Buyer Rasqueta Flexible Cornet — Espátula semicircular de polipropileno",
+      "badge": "💡 Complemento ideal para sacar la masa del bol",
+      "bestFor": "Volcar el bloque fermentado desde la cubeta sin desgasificarlo",
+      "categorySpec": "Rasqueta curva flexible de obrador",
+      "capacityOrSize": "14 x 9,5 cm",
+      "powerOrMaterial": "Polipropileno alimentario flexible",
+      "priceRange": "5 € – 8 €",
+      "keySpecs": [
+        "Perfil curvo que se adapta a cualquier bol o cubeta redondeada",
+        "Flexibilidad justa para despegar masa pegajosa sin cortar las burbujas",
+        "Peso pluma y borde fino muy preciso",
+        "Resistente a lavavajillas y uso intensivo"
+      ],
+      "pros": [
+        "Saca la masa de la fermentación en bloque intacta, conservando el gas",
+        "Precio mínimo para una herramienta que dura años",
+        "Muy útil también para limpiar restos secos de la mesa"
+      ],
+      "cons": [
+        "No sirve para cortar masas firmes ni para dar tensión fuerte como la metálica"
+      ],
+      "analysis": "El preformado empieza incluso antes de tocar la encimera: si arrancas la masa del bol tirando con los dedos, rompes la estructura alveolar que tardaste 4 horas en construir. La rasqueta flexible De Buyer se desliza entre la pared del recipiente y la masa fermentada, permitiendo que caiga sobre la mesa por su propio peso sin desgarros.",
+      "queryES": "De Buyer rasqueta flexible panaderia",
+      "queryUS": "De Buyer bowl scraper"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Para qué sirve exactamente el preformado (y cuándo puedes saltártelo)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vuelcas una masa recién fermentada sobre la mesa y la divides en dos o tres piezas, cada porción tiene bordes irregulares, ángulos cortados y distintas tensiones internas. Si intentas enrollarla directamente hacia su forma definitiva, la pieza quedará asimétrica, con huecos de aire mal repartidos y una costura débil que se abrirá por el lateral en el horno.",
+        "El preformado ordena esas fibras de gluten en una esfera homogénea con una ligera piel exterior tensa. Solo podrías omitir este paso si haces una única hogaza pequeña en bol muy redondo y la masa ya tiene mucha fuerza natural; en cuanto dividas un bloque o trabajes masas al 75%–80% de hidratación, el preformado es obligatorio."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Trabaja el preformado sobre una encimera casi desnuda (sin harina debajo o con una nube mínima). La masa necesita un punto de agarre contra la mesa para que, al arrastrarla hacia ti, la piel superior se estire y se tense."
+      }
+    },
+    {
+      "heading": "Cómo bolear en 10 segundos sin desgarrar la piel del gluten",
+      "level": 2,
+      "paragraphs": [
+        "El error más común de los principiantes es insistir demasiado tiempo redondeando la bola hasta que la superficie se vuelve rugosa, traslúcida y se rompe dejando ver la miga interior. Si rompes la piel en el preformado, el formado final nunca sellará bien y el pan saldrá plano.",
+        "Para lograr una tensión limpia en cuatro movimientos:"
+      ],
+      "bullets": [
+        "Espolvorea apenas una pizca de harina sobre la cara superior de la porción (no debajo) para que no se pegue a tus manos ni a la rasqueta.",
+        "Coloca la rasqueta metálica en ángulo de 45° detrás de la masa y deslízala hacia ti en un arco corto, girando la pieza unos 90°.",
+        "Repite el movimiento de giro y arrastre 3 o 4 veces con la mano libre ahuecada acompañando suavemente el lateral.",
+        "Detente en el instante en que la bola forme una cúpula lisa y mantenga cierta altura; no busques perfección estética todavía."
+      ]
+    },
+    {
+      "heading": "Cuánto debe durar el bench rest según fuerza de harina e hidratación",
+      "level": 2,
+      "paragraphs": [
+        "Justo después de preformar, el gluten está tenso y elástico: si intentaras doblar y enrollar la masa de inmediato, rebotaría hacia atrás como un elástico o se rasgaría por el lomo. El reposo en mesa (bench rest) permite que las cadenas proteicas se relajen y la pieza vuelva a asentarse ligeramente.",
+        "No todas las masas necesitan los mismos minutos de descanso. Ajusta el temporizador según esta tabla técnica:"
+      ],
+      "table": {
+        "caption": "Duración óptima del reposo en mesa (bench rest) según tipo de masa",
+        "headers": [
+          "Tipo de masa",
+          "Duración del bench rest",
+          "Señal visual de punto óptimo",
+          "Riesgo si te pasas de tiempo"
+        ],
+        "rows": [
+          [
+            "Harina fuerte W280+, hidratación 65%–70%",
+            "25 – 35 minutos",
+            "La bola se aplana un 20% y cede al presionar con un dedo",
+            "Se pega a la mesa y pierde fuerza en verano"
+          ],
+          [
+            "Masa madre estándar 75% hidratación",
+            "20 – 25 minutos",
+            "Bordes relajados sin extenderse en charco",
+            "Sobrefermentación si la cocina supera 25 °C"
+          ],
+          [
+            "Alta hidratación 80%–85% (chapata / país)",
+            "15 – 20 minutos",
+            "Superficie mate y ligeramente abombada",
+            "Se desparrama demasiado y cuesta despegarla"
+          ],
+          [
+            "Masas con centeno (>30%) o integrales",
+            "10 – 15 minutos",
+            "Apenas relajación; el centeno tiene poca elasticidad",
+            "Se agrieta y pierde cohesión al enrollar"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "¿Tapar o destapar la masa durante el reposo en mesa?",
+      "level": 2,
+      "paragraphs": [
+        "Esta duda divide a muchos panaderos, pero la respuesta depende de la humedad de tu cocina y del tipo de piel que busques. En cocinas muy secas (calefacción en invierno o aire acondicionado) o con corrientes de aire, dejar las bolas destapadas 30 minutos formará una costra dura y seca que luego creará vetas crudas dentro de la miga al enrollar.",
+        "Si notas aire seco, cubre las bolas holgadamente con un paño limpio ligeramente húmedo o un bol grande invertido. En ambientes húmedos normales (55%–65% HR), dejarlas destapadas los primeros 10 minutos ayuda a que la piel exterior se seque microscópicamente, facilitando que luego no se pegue al banetón."
+      ]
+    },
+    {
+      "heading": "Cómo saber si te faltó o te sobró tensión antes del formado definitivo",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar el bench rest, observa la silueta de la masa desde el lateral. Si la bola sigue muy alta, apretada y al intentar estirarla con los dedos se encoge con rabia, necesita 10 minutos más de reposo antes de pasar al formado final de boule o batard.",
+        "Por el contrario, si al cabo de 20 minutos la masa se ha extendido completamente plana como una tortita sin cuerpo, es señal de que la fermentación en bloque estuvo algo pasada o el preformado fue demasiado tímido. En ese caso, no la dejes reposar más y haz un formado firme con doble plegado en carta y cosido (stitching) inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer un segundo preformado si la primera bola quedó muy floja?",
+      "answer": "Sí, si al pasar 15 minutos ves que la masa se ha esparcido demasiado y sigue blanda, puedes volver a recogerla con la rasqueta en una bola tensa y darle otros 15 minutos de reposo. Eso suele ocurrir con masas muy hidratadas que necesitaban un último pliegue de fuerza."
+    },
+    {
+      "question": "¿Cuánta harina debo echar sobre la mesa para el bench rest?",
+      "answer": "Lo mínimo imprescindible, o directamente nada sobre la encimera de piedra/acero y solo un ligero espolvoreado por encima de la bola. Si llenas la base de harina, al enrollar luego la pieza atraparás bolsas de harina cruda dentro de la miga."
+    },
+    {
+      "question": "¿El preformado aplica también para baguettes y barras?",
+      "answer": "Sí, y es aún más importante. Para baguettes se suele hacer un preformado en cilindro corto o rectángulo flojo (en lugar de bola) durante 20 minutos, para que al estirar la barra longitudinalmente no oponga resistencia elástica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bannetons-cestas-fermentacion-masa-madre",
+    "mejores-moldes-para-pan-casero-pullman",
+    "brod-taylor-fermentadora-plegable-fp-205-analisis",
+    "cambro-camsquare-cubeta-fermentacion-bloque-analisis"
+  ]
+}

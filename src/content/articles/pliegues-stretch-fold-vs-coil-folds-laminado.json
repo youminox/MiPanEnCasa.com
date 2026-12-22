@@ -1,0 +1,188 @@
+{
+  "id": 38,
+  "slug": "pliegues-stretch-fold-vs-coil-folds-laminado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Pliegues Stretch & Fold vs Coil Folds vs Laminado: Cuándo Aplicar Cada Uno",
+  "metaDescription": "Comparativa técnica de los tres métodos de plegado durante la fermentación en bloque para construir tensión interna sin desgasificar los alveolos.",
+  "primaryKeyword": "pliegues stretch and fold vs coil fold",
+  "secondaryKeywords": [
+    "como hacer pliegues masa madre",
+    "laminado masa alta hidratacion"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: pliegues stretch and fold vs coil fold",
+  "amazonBrandsModels": [
+    "Cambro CamSquare 6 Qt con Tapa",
+    "Bulka Banneton Pulpa Madera Ovalado"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Plegado en Bloque",
+    "hydrationOrCapacity": "68 % – 85 % hidratación",
+    "flourOrPower": "3 – 4 series / 30 min",
+    "skillLevel": "Intermedio",
+    "bakingTime": "Primeras 2 horas de bloque"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El stretch & fold (estirar y doblar) aporta estructura rápida al inicio de la fermentación en masas del 65 %–75 %; el coil fold (pliegue en bobina) trata la masa con extrema delicadeza a partir de la mitad del bloque sin desgasificar alveolos, ideal para hidrataciones del 75 %–85 %; y el laminado es un estirado fino único sobre la mesa para dar máxima fuerza o añadir inclusiones.",
+  "products": [
+    {
+      "name": "Cambro CamSquare 6 Qt (5,7 L) con Tapa — Cubeta rectangular para pliegues",
+      "badge": "📐 Geometría perfecta para coil fold",
+      "bestFor": "Ejecutar coil folds y stretch & folds dentro del mismo recipiente con espacio suficiente para las manos húmedas.",
+      "categorySpec": "Contenedor graduado cuadrado de policarbonato",
+      "capacityOrSize": "5,7 litros (21 cm x 21 cm)",
+      "powerOrMaterial": "Policarbonato transparente · Escala en litros",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Base plana y ancha que permite deslizar ambas manos bajo la masa en los coil folds",
+        "Paredes rectas graduadas para medir exactamente un 40 % o 60 % de subida",
+        "Tapa ajustada que mantiene la superficie húmeda y elástica entre pliegues"
+      ],
+      "pros": [
+        "Evita tener que volcar la masa sobre la encimera cada 30 minutos",
+        "La masa se despega limpia con las manos húmedas"
+      ],
+      "cons": [
+        "Para hacer laminado completo sí hay que sacar la masa a la encimera"
+      ],
+      "analysis": "Hacer un coil fold en un bol estrecho y hondo es incómodo porque no caben las manos por los costados. La cubeta cuadrada Cambro CamSquare de 6 Qt ofrece la anchura justa para introducir los dedos por debajo del centro de la masa, levantarla y dejar que se enrolle sobre sí misma. Además, al ser transparente, ves al instante cómo la red de gluten se vuelve más lisa con cada serie.",
+      "queryES": "Cambro CamSquare 6 Qt tapa",
+      "queryUS": "Cambro 6 Qt Square Container"
+    },
+    {
+      "name": "Bulka Banneton de Pulpa de Madera Ovalado — Cesta de fermentación final",
+      "badge": "🥖 Soporte tras los pliegues",
+      "bestFor": "Sostener hogazas de alta hidratación en el reposo en frío después de construir tensión mediante pliegues.",
+      "categorySpec": "Banneton rígido de pulpa de madera prensada",
+      "capacityOrSize": "Para masas de 750 g a 1000 g (28 cm)",
+      "powerOrMaterial": "Pulpa de madera natural transpirable",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Absorbe el exceso de humedad superficial creando una piel fina fácil de greñar",
+        "Mantiene la forma ovalada (batard) de masas muy hidratadas tras coil folds",
+        "No requiere funda de lino para uso estándar con harina de arroz"
+      ],
+      "pros": [
+        "Mucho más higiénico y estable térmicamente que el ratán económico",
+        "La hogaza sale limpia sin pegarse si se espolvorea harina de arroz"
+      ],
+      "cons": [
+        "No se puede lavar sumergido en agua; solo cepillado en seco"
+      ],
+      "analysis": "De nada sirve construir una tensión impecable con tres rondas de coil folds y un laminado si al final vuelcas la masa en un bol liso donde se aplasta contra el fondo. El banneton Bulka de pulpa de madera recoge la pieza formada, absorbe justo la humedad justa del exterior durante la noche en nevera y te devuelve una hogaza firme lista para entrar al horno.",
+      "queryES": "Bulka banneton pulpa madera",
+      "queryUS": "Wood Pulp Banneton Basket"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los pliegues sustituyen al amasado largo",
+      "level": 2,
+      "paragraphs": [
+        "En la panadería artesanal moderna de alta hidratación y masa madre, los pliegues durante las primeras dos horas de la fermentación en bloque han reemplazado en gran medida al amasado intensivo. En lugar de castigar la masa con diez minutos de fricción que oxida los carotenoides (dejando una miga blanca sin sabor), los pliegues alinean las cadenas de gluten de forma progresiva aprovechando el tiempo y la hidratación.",
+        "Cada serie de pliegues cumple dos funciones simultáneas: estira y organiza la malla proteica para dar tenacidad vertical al pan, e iguala la temperatura interna de la masa repartiendo las levaduras hacia zonas con alimento fresco."
+      ]
+    },
+    {
+      "heading": "Stretch & Fold: fuerza rápida en los primeros compases",
+      "level": 2,
+      "paragraphs": [
+        "El stretch & fold clásico (estirar y doblar) se realiza directamente dentro del bol o cubeta con los dedos ligeramente humedecidos en agua para que no se peguen. Agarras un extremo de la masa, lo estiras hacia arriba hasta notar resistencia sin que se desgarre y lo pliegas sobre el centro. Giras el bol 90 grados y repites en los cuatro puntos cardinales.",
+        "Es un método algo más enérgico que ejerce bastante tracción sobre la masa. Por eso funciona de maravilla en las dos primeras series (a los 30 y 60 minutos de empezar el bloque), cuando la masa aún tiene poco gas acumulado y necesita construir esqueleto rápidamente."
+      ]
+    },
+    {
+      "heading": "Coil Folds: suavidad máxima para masas aireadas y muy húmedas",
+      "level": 2,
+      "paragraphs": [
+        "El coil fold (pliegue en bobina) consiste en deslizar ambas manos húmedas por debajo del centro de la masa, levantarla suavemente hasta que uno de los extremos se despegue del fondo del recipiente y volver a posarla permitiendo que se doble debajo de sí misma como un rollo. Luego giras el recipiente 90 grados y repites el gesto por el otro eje.",
+        "Al trabajar por gravedad en lugar de tirar de los bordes, el coil fold no comprime ni revienta las burbujas de fermentación que ya se están formando. Es el rey absoluto para masas del 75 % al 85 % de hidratación y para la tercera y cuarta serie de pliegues en cualquier pan de masa madre."
+      ],
+      "table": {
+        "caption": "Cuándo aplicar Stretch & Fold, Coil Fold o Laminado",
+        "headers": [
+          "Técnica",
+          "Hidratación ideal",
+          "Momento del bloque",
+          "Impacto en el gas interno"
+        ],
+        "rows": [
+          [
+            "Stretch & Fold",
+            "62 % – 75 %",
+            "Minutos 30 y 60 (inicio del bloque)",
+            "Medio: compacta un poco pero estructura rápido"
+          ],
+          [
+            "Coil Fold",
+            "72 % – 85 %",
+            "Minutos 60, 90, 120 y 150",
+            "Mínimo: respeta al máximo los alveolos creados"
+          ],
+          [
+            "Laminado",
+            "70 % – 82 %",
+            "Una sola vez al minuto 30-45 tras autólisis",
+            "Bajo si es temprano; permite añadir semillas o queso"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "El laminado: cuándo estirar la masa como una sábana",
+      "level": 2,
+      "paragraphs": [
+        "El laminado consiste en humedecer ligeramente la encimera con un pulverizador de agua, volcar la masa tras la autólisis o primer reposo e ir estirándola desde el centro hacia afuera con las manos mojadas hasta formar un rectángulo fino y casi translúcido sin romperla. Después se dobla en tríptico como una carta, primero a lo ancho y luego a lo largo, formando un paquete compacto.",
+        "Esta técnica alinea millones de fibras de gluten en un solo movimiento y equivale prácticamente a dos rondas de pliegues tradicionales. Además, es el momento perfecto para repartir aceitunas, nueces, semillas hidratadas o queso rallado por toda la superficie antes de doblar, logrando una distribución homogénea sin rasgar la masa en el formado final."
+      ],
+      "callout": {
+        "label": "Consejo de Obrador",
+        "text": "Deja siempre reposar la masa 30 minutos entre cada serie de pliegues. Si intentas hacer dos series seguidas a los 10 minutos, el gluten estará tenso y se rasgará al levantarlo."
+      }
+    },
+    {
+      "heading": "Cómo saber cuántas series necesita tu masa hoy",
+      "level": 2,
+      "paragraphs": [
+        "No apliques siempre 4 series por costumbre automática. Las harinas cambian según el lote, la temperatura de tu cocina y el porcentaje de integral. Aprende a leer la masa con estos cuatro indicadores:"
+      ],
+      "bullets": [
+        "Si al hacer un coil fold la masa se estira mucho y cae como un chicle blando, necesita al menos otra serie de pliegues en 30 minutos.",
+        "Si al levantarla por el centro se mantiene compacta formando un bloque abombado que apenas se descuelga, el gluten ya tiene suficiente tensión: para ahí.",
+        "Detén siempre todos los pliegues al menos 90 minutos antes de terminar la fermentación en bloque para que la masa termine de gasificar tranquila.",
+        "En días calurosos (más de 26 °C), espacia los pliegues cada 20 minutos en lugar de cada 30 para llegar a tiempo antes de que la masa doble demasiado rápido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo combinar laminado y coil folds en la misma receta?",
+      "answer": "Sí, es una de las mejores combinaciones para hogazas al 78 %–80 % de hidratación. Haz un laminado único a los 40 minutos de mezclar la sal y después realiza 2 o 3 rondas de coil folds cada 30 minutos. Conseguirás una estructura altísima y una miga muy abierta."
+    },
+    {
+      "question": "¿Me mojo las manos con agua o con aceite para hacer los pliegues?",
+      "answer": "Usa siempre agua. El aceite lubrica los bordes de la masa y puede impedir que las capas dobladas se vuelvan a fusionar entre sí, dejando líneas o túneles huecos en la miga final. Un bol pequeño con agua al lado de la cubeta es suficiente."
+    },
+    {
+      "question": "¿Qué pasa si se me olvida una ronda de pliegues y ya han pasado dos horas?",
+      "answer": "Si la masa ya ha subido más del 30 % y está muy aireada, haz un único coil fold muy suave si la ves demasiado caída por los bordes; si ya mantiene buena cúpula en la cubeta, déjala tranquila hasta el preformado para no expulsar el gas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}

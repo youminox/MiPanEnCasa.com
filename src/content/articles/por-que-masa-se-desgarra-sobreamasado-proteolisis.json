@@ -1,0 +1,194 @@
+{
+  "id": 114,
+  "slug": "por-que-masa-se-desgarra-sobreamasado-proteolisis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "amasadoras-y-amasado",
+  "title": "Por Qué la Masa se Desgarra al Estirarla: Sobreamasado y Proteólisis",
+  "metaDescription": "Detecta los signos de rotura del gluten por exceso de máquina o acidez enzimática en la masa madre y aprende cómo rescatar el lote antes de hornear.",
+  "primaryKeyword": "masa de pan se desgarra sobreamasado",
+  "secondaryKeywords": [
+    "red de gluten rota pan",
+    "proteolisis masa madre acida"
+  ],
+  "searchIntentSummary": "Intención informativa/guía práctica: masa de pan se desgarra sobreamasado",
+  "amazonBrandsModels": [
+    "ThermoPro TP19H",
+    "USA Pan Pullman Loaf Pan"
+  ],
+  "bakerySpecBadge": {
+    "equipmentOrTopic": "Diagnóstico de gluten",
+    "hydrationOrCapacity": "Masa < 26 °C / pH > 4.2",
+    "flourOrPower": "Amasado y enzimas proteasas",
+    "skillLevel": "Intermedio",
+    "bakingTime": "Control en bloque"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una masa de pan se desgarra al estirarla sin formar membrana translúcida, suele deberse a dos causas opuestas al subamasado: el sobreamasado mecánico en amasadora (que cizalla los enlaces disulfuro y recalienta la masa) o la proteólisis enzimática provocada por una masa madre demasiado ácida que digiere el gluten durante fermentaciones largas.",
+  "products": [
+    {
+      "name": "ThermoPro TP19H — Termómetro Digital de Lectura Rápida",
+      "badge": "🌡️ Control térmico de la masa",
+      "bestFor": "Detectar si la amasadora está recalentando la masa por encima de 26 °C",
+      "categorySpec": "Termómetro de sonda instantánea",
+      "capacityOrSize": "Lectura en 2-3 segundos (-50 °C a 300 °C)",
+      "powerOrMaterial": "Resistente al agua IP65 / Cuerpo magnético",
+      "priceRange": "18 € - 24 €",
+      "keySpecs": [
+        "Precisión de ±0.5 °C en rango panadero",
+        "Pantalla retroiluminada giratoria 180 grados",
+        "Sonda fina de acero inoxidable abatible",
+        "Imán trasero y bloqueo de lectura"
+      ],
+      "pros": [
+        "Permite parar la amasadora antes de que la fricción supere los 26 °C",
+        "Sirve también para medir la Temperatura Deseada de la Masa (TDM) y cocción interna",
+        "Muy rápido y lavable bajo el grifo"
+      ],
+      "cons": [
+        "La pila AAA no viene siempre incluida según lote",
+        "No es sumergible de forma prolongada"
+      ],
+      "analysis": "En amasado mecánico, el salto entre una malla de gluten perfecta y una masa rota por sobreamasado viene casi siempre acompañado de un pico de temperatura por fricción. Medir la temperatura del corazón de la masa a mitad del amasado con una sonda rápida como la ThermoPro TP19H te avisa en dos segundos si estás rozando los 27-28 °C, permitiéndote detener la máquina y evitar que la red proteica colapse.",
+      "queryES": "ThermoPro TP19H termometro cocina",
+      "queryUS": "ThermoPro TP19H digital meat thermometer"
+    },
+    {
+      "name": "USA Pan Pullman Loaf Pan — Molde Rectangular con Tapa",
+      "badge": "🛟 Salvavidas para masas débiles",
+      "bestFor": "Hornear masas con gluten degradado que no sostendrían hogaza libre",
+      "categorySpec": "Molde de acero aluminizado antiadherente",
+      "capacityOrSize": "23 x 10 x 10 cm (1 kg de masa)",
+      "powerOrMaterial": "Acero aluminizado corrugado con recubrimiento Americoat",
+      "priceRange": "28 € - 36 €",
+      "keySpecs": [
+        "Superficie corrugada para mejor circulación de aire",
+        "Recubrimiento de silicona sin PTFE ni PFOA",
+        "Paredes rígidas con tapa deslizable incluida",
+        "Distribución térmica uniforme sin quemar esquinas"
+      ],
+      "pros": [
+        "Rescata lotes sobrefermentados o con proteólisis para sacar un excelente pan de molde",
+        "Desmoldado limpio sin necesidad de papel de horno",
+        "Estructura indeformable de grado comercial"
+      ],
+      "cons": [
+        "No apto para lavavajillas",
+        "Si la masa está muy líquida conviene no llenar más de 2/3"
+      ],
+      "analysis": "Cuando la proteólisis o el sobreamasado ya han debilitado la malla proteica, intentar formar una hogaza redonda sobre piedra solo produce un pan plano. Pasar esa misma masa a un molde rígido como el USA Pan Pullman aprovecha el sabor ya desarrollado y sostiene lateralmente la estructura durante la expansión en el horno, convirtiendo un fallo técnico en tostadas perfectamente aprovechables.",
+      "queryES": "USA Pan Pullman molde pan con tapa",
+      "queryUS": "USA Pan Pullman loaf pan with cover"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencia visual y táctil entre falta de amasado, sobreamasado y proteólisis",
+      "level": 2,
+      "paragraphs": [
+        "No toda masa que se rompe al estirarla está rota de forma irreversible. En una masa recién mezclada y falta de amasado, la superficie es rugosa, mate y opaca; al tirar de ella, se parte en bordes irregulares porque las cadenas de glutenina aún no se han alineado.",
+        "En cambio, una masa sobreamasada o degradada por proteólisis presenta el aspecto opuesto: parece húmeda, brillante, pegajosa y resbaladiza al tacto, se desparrama sobre la mesa como un charco y, al intentar hacer la prueba de la membrana, se desgarra en hilachas sin elasticidad alguna."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el comportamiento de la masa en mesa",
+        "headers": [
+          "Síntoma en la masa",
+          "Causa probable",
+          "Temperatura / pH típico",
+          "Tiene arreglo"
+        ],
+        "rows": [
+          [
+            "Rugosa, opaca, tensa y se parte en bloque",
+            "Subamasado o falta de reposo",
+            "22-25 °C / pH normal",
+            "Sí: reposar 20 min y dar pliegues"
+          ],
+          [
+            "Brillante, muy caliente, pegajosa y se deshace",
+            "Sobreamasado mecánico en máquina",
+            "> 27-29 °C",
+            "Parcial: enfriar y pasar a molde"
+          ],
+          [
+            "Muy extensible al inicio y luego sopa ácida sin fuerza",
+            "Proteólisis por masa madre muy ácida",
+            "> 26 °C / pH < 4.0",
+            "No en hogaza libre; sí en molde o focaccia"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Qué ocurre físicamente en el sobreamasado mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Amasar a mano hace prácticamente imposible sobreamasar una masa de trigo normal, pero una amasadora planetaria o de espiral a velocidad media-alta aporta energía cinética constante. Superado el punto óptimo de desarrollo, la fricción rompe los enlaces disulfuro que unen las proteínas y corta las largas cadenas de glutenina.",
+        "Además, el exceso de trabajo incorpora oxígeno en exceso, oxidando los pigmentos carotenoides (la miga queda artificialmente blanca y sosa) y elevando la temperatura de la masa por encima de los 28 °C, lo que acelera todavía más el deterioro estructural."
+      ],
+      "callout": {
+        "label": "Señal de Alarma en Máquina",
+        "text": "Si escuchas que la masa deja de golpear las paredes del bol y empieza a adherirse de nuevo al fondo formando una película líquida, detén la amasadora de inmediato: acabas de cruzar el límite de elasticidad."
+      }
+    },
+    {
+      "heading": "Proteólisis en masa madre: cuando las enzimas devoran el gluten",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si apenas has amasado, puedes encontrarte con una masa desgarrada tras cuatro horas de fermentación en bloque. Aquí el culpable no es el gancho, sino las enzimas proteasas presentes de forma natural en la harina y activadas por la acidez.",
+        "Cuando usas una masa madre muy madura o pasada de punto (con olor intenso a vinagre o acetona) o fermentas en un ambiente muy cálido por encima de 27 °C, el pH cae rápidamente por debajo de 4.2. En ese entorno ácido, las proteasas cortan los enlaces peptídicos del gluten, transformando una masa firme en una crema pegajosa incapaz de retener el gas."
+      ],
+      "bullets": [
+        "Refresca tu masa madre en proporciones 1:3:3 o 1:5:5 y úsala justo en su pico máximo de cúpula, antes de que colapse.",
+        "Evita harinas flojas (W < 180) en fermentaciones largas de más de 12 horas con masa madre.",
+        "Añade la sal desde el inicio (sin autólisis larga) si tu harina tiene mucha actividad enzimática o es integral."
+      ]
+    },
+    {
+      "heading": "Cómo rescatar un lote dañado antes de tirarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si el sobreamasado es incipiente —la masa se nota blanda y caliente pero aún conserva algo de cuerpo—, tápala y llévala 30 minutos a la nevera para frenar las enzimas y devolver firmeza a la grasa y al agua libre. A veces, un descanso en frío y dos pliegues suaves recuperan suficiente tensión.",
+        "Si la red de gluten ya está completamente licuada por proteólisis, no intentes formar una hogaza en banneton porque se pegará al lino y saldrá plana. Vuelca la masa directamente en un molde rectangular engrasado para pan de molde, o extiéndela en una bandeja con abundante aceite de oliva para convertirla en una focaccia crujiente."
+      ]
+    },
+    {
+      "heading": "Prevención en tu rutina diaria de amasado",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar por tiempo fijo en receta es el error más común porque la absorción de la harina y la temperatura de la cocina cambian cada estación. Aprende a leer el aspecto de la masa antes que el cronómetro.",
+        "En amasadora, utiliza velocidades bajas (1 o 2) para mezclar y medias solo durante tramos cortos de 2-3 minutos, intercalando pausas de 10 minutos de reposo. El descanso hidrata las proteínas sin aportar fricción térmica y logra una membrana fina con la mitad de desgaste mecánico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda una amasadora en sobreamasar una masa?",
+      "answer": "Depende de la fuerza de la harina y la velocidad. Una harina floja o de espelta puede romperse en apenas 6-8 minutos a velocidad alta, mientras que una gran fuerza Manitoba soporta 15-18 minutos sin colapsar. Vigila siempre la temperatura (<26 °C) y el despegue del bol."
+    },
+    {
+      "question": "¿La espelta se desgarra más fácil que el trigo común?",
+      "answer": "Sí. Aunque la espelta tiene un porcentaje proteico alto, su proporción de gliadina frente a glutenina es mayor, lo que da masas muy extensibles pero frágiles. Amasa la espelta entre un 30 % y un 40 % menos de tiempo que el trigo y prioriza los pliegues suaves."
+    },
+    {
+      "question": "¿Se puede arreglar añadiendo más harina seca a una masa rota?",
+      "answer": "Añadir harina cruda en mitad de la fermentación solo crea grumos secos sin hidratar y desequilibra la sal y el fermento. Es mucho mejor enfriar la masa y hornearla dentro de un molde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-amasadoras-para-pan-casero-amazon",
+    "kitchenaid-artisan-5ksm175ps-analisis",
+    "ankarsrum-assistent-original-akm-6230-analisis",
+    "bosch-mum5-creationline-analisis"
+  ]
+}
