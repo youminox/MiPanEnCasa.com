@@ -81,6 +81,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-[#d98a3c]">
+                  Titularidad Editorial
+                </Link>
+              </li>
+              <li>
                 <Link href="/contacto/" className="hover:text-[#d98a3c]">
                   Contacto
                 </Link>
@@ -91,8 +96,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 font-mono text-[11px] text-[#b8ae9f]">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Titular: {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.address}) · {LEGAL_OWNER.email}
+            © {new Date().getFullYear()} {SITE_DOMAIN} · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#d98a3c] underline underline-offset-2 hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({LEGAL_OWNER.address} · {LEGAL_OWNER.email})
           </p>
           <p>Español · ISR Automatizado</p>
         </div>

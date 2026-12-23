@@ -8,7 +8,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Aviso Legal",
   description:
-    "Datos identificativos y aviso legal del dominio MiPanEnCasa.com, propiedad de CARLOS LINGAN BORJA.",
+    "Datos identificativos y aviso legal del dominio MiPanEnCasa.com, propiedad de CARLOS EDEN LINGAN BORJA.",
   alternates: { canonical: `${SITE_URL}/aviso-legal/` },
 };
 

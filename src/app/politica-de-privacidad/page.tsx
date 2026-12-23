@@ -9,7 +9,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Política de Privacidad",
   description:
-    "Política de privacidad y tratamiento de datos de MiPanEnCasa.com, propiedad de CARLOS LINGAN BORJA.",
+    "Política de privacidad y tratamiento de datos de MiPanEnCasa.com, propiedad de CARLOS EDEN LINGAN BORJA.",
   alternates: { canonical: `${SITE_URL}/politica-de-privacidad/` },
 };
 
